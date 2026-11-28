@@ -1280,6 +1280,35 @@
             "lesson_date_display": "חמישי, 26.11.2026",
             "num_hours_display": 2
           }
+        },
+        {
+          "name": "13. אליפסה - הגדרה והתחלה",
+          "desc": "<p>אליפסה - צורה באמת לא קשה, ניתן את כל ההגדרות שצריך לדעת, וכמה תרגילים פשוטים.</p>",
+          "id": "2-14",
+          "content": [
+            {
+              "type": "file",
+              "name": "1. סיכום שיעור ופתרונות",
+              "url": "https://drive.google.com/file/d/1mE9KIbY-06Op0EoM-zmNIA8CgUQW1gdl/view",
+              "base_name": "1. סיכום שיעור ופתרונות",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "2. ש.ב",
+              "url": "https://drive.google.com/file/d/1g2cVjdokHK_U-7fJSN0gy7jvSt6-znHr/view",
+              "base_name": "2. ש.ב",
+              "file_extension": ".pdf"
+            }
+          ],
+          "lesson_json": {
+            "lesson_date": "29-11-2026",
+            "due_date": "02-12-2026",
+            "num_hours": 2,
+            "due_date_display": "רביעי, 02.12.2026",
+            "lesson_date_display": "ראשון, 29.11.2026",
+            "num_hours_display": 2
+          }
         }
       ]
     },
