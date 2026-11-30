@@ -1309,6 +1309,42 @@
             "lesson_date_display": "ראשון, 29.11.2026",
             "num_hours_display": 2
           }
+        },
+        {
+          "name": "14. בגרות אנליטית 2026 מועד ב - פרבולה",
+          "desc": "<p>שעה בודדת - נתפור שאלת בגרות פשוטה - קיץ מועד ב 2026 באנליטית.</p>\n<p>יש קצת מקומות גאומטריים.</p>\n<p>אם יהיה זמן, נתחיל שאלה הבאה - קיץ מועד א  2026</p>",
+          "id": "2-15",
+          "content": [
+            {
+              "type": "file",
+              "name": "1. תרגילים",
+              "url": "https://drive.google.com/file/d/1CwOIYGd_Qufrnjd51ycC7vxZDrAoBiCp/view",
+              "base_name": "1. תרגילים",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "2. פרבולה קיץ מועד ב 2026",
+              "url": "https://drive.google.com/file/d/1AeMeejonMgNALaw_B-01v8gtLdRVQ0u_/view",
+              "base_name": "2. פרבולה קיץ מועד ב 2026",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "3. פרבולה קיץ מועד א 2026",
+              "url": "https://drive.google.com/file/d/1DhgbxfaXjCbK5claxPbPIyabtG_Zv7gR/view",
+              "base_name": "3. פרבולה קיץ מועד א 2026",
+              "file_extension": ".pdf"
+            }
+          ],
+          "lesson_json": {
+            "lesson_date": "30-11-2026",
+            "due_date": "30-11-2026",
+            "num_hours": 1,
+            "due_date_display": "שני, 30.11.2026",
+            "lesson_date_display": "שני, 30.11.2026",
+            "num_hours_display": 1
+          }
         }
       ]
     },
@@ -2261,16 +2297,16 @@
                 },
                 {
                   "type": "file",
-                  "name": "2026 - קיץ מועד א - אנליטית פרבולה מעגל מקומות גאומטריים - סעיף ג מקומות גאומטרי אינטואיטיבי וחשוב",
+                  "name": "2026 - קיץ מועד א - אנליטית פרבולה מעגל מקומות גאומטריים - סעיף ג מקומות גאומטרים נחמד",
                   "url": "https://drive.google.com/file/d/12zZBHGxvwSttwcZ2HNBsJs3UQltT4TtE/view",
-                  "base_name": "2026 - קיץ מועד א - אנליטית פרבולה מעגל מקומות גאומטריים - סעיף ג מקומות גאומטרי אינטואיטיבי וחשוב",
+                  "base_name": "2026 - קיץ מועד א - אנליטית פרבולה מעגל מקומות גאומטריים - סעיף ג מקומות גאומטרים נחמד",
                   "file_extension": ".pdf"
                 },
                 {
                   "type": "file",
-                  "name": "2026 - קיץ מועד ב - אנליטית פרבולה מעגל משיקים מקומות גאומטריים - סעיף ה מקומות גאומטרים אינטואיטיבי",
+                  "name": "2026 - קיץ מועד ב - אנליטית פרבולה מעגל משיקים מקומות גאומטריים - סעיף ה מקומות גאומטרים פשוט",
                   "url": "https://drive.google.com/file/d/1k0hTmC-YNSF2uKhl-6aoR9CUBeTnRKti/view",
-                  "base_name": "2026 - קיץ מועד ב - אנליטית פרבולה מעגל משיקים מקומות גאומטריים - סעיף ה מקומות גאומטרים אינטואיטיבי",
+                  "base_name": "2026 - קיץ מועד ב - אנליטית פרבולה מעגל משיקים מקומות גאומטריים - סעיף ה מקומות גאומטרים פשוט",
                   "file_extension": ".pdf"
                 }
               ],

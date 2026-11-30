@@ -330,6 +330,15 @@ DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
 URL:https://erezmath.github.io/class-yud-bet-572-tashpaz.html#2-14
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:2. אנליטית / 14. בגרות אנליטית 2026 מועד ב
+  - פרבולה
+DTSTART;VALUE=DATE:20261130
+UID:lesson-2-15-30-11-2026@erezmath
+DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
+ class-yud-bet-572-tashpaz.html#2-15
+URL:https://erezmath.github.io/class-yud-bet-572-tashpaz.html#2-15
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:10. מבחנים ועבודות / 2. מבחן אוקטובר - א
  נליטית מעגל וחקירת לן
 DTSTART;VALUE=DATE:20261022
