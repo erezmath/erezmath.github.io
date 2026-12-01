@@ -1345,6 +1345,35 @@
             "lesson_date_display": "שני, 30.11.2026",
             "num_hours_display": 1
           }
+        },
+        {
+          "name": "15. אליפסה - כיווץ הזזות וחיתוך",
+          "desc": "<p>שעתיים שיעור - אליפסה עם כיווץ, הזזות, חיתוך עם ישר, סיום הנושא למעט מקומות גאומטרים.</p>",
+          "id": "2-16",
+          "content": [
+            {
+              "type": "file",
+              "name": "1. ש.ב",
+              "url": "https://drive.google.com/file/d/1s0ClUtsW_dPTTr_Vhqp8agDPwD7UVZxN/view",
+              "base_name": "1. ש.ב",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "2. סיכום שיעור ופתרונות",
+              "url": "https://drive.google.com/file/d/19blMMrlyngwqBmGQzJ1i3qEZrgigoWli/view",
+              "base_name": "2. סיכום שיעור ופתרונות",
+              "file_extension": ".pdf"
+            }
+          ],
+          "lesson_json": {
+            "lesson_date": "02-12-2026",
+            "due_date": "02-12-2026",
+            "num_hours": 2,
+            "due_date_display": "רביעי, 02.12.2026",
+            "lesson_date_display": "רביעי, 02.12.2026",
+            "num_hours_display": 2
+          }
         }
       ]
     },
