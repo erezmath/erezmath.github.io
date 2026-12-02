@@ -359,6 +359,15 @@ DESCRIPTION:קישור למשימה באתר:\nhttps://erezmath.github.io/
 URL:https://erezmath.github.io/class-yud-bet-572-tashpaz.html#2-16
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:ש.ב 2. אנליטית / 16. אליפסה ומקומות גאומ
+ טרים - בגרות 2023 קיץ מועד ב
+DTSTART;VALUE=DATE:20261203
+UID:due-2-17-03-12-2026@erezmath
+DESCRIPTION:קישור למשימה באתר:\nhttps://erezmath.github.io/
+ class-yud-bet-572-tashpaz.html#2-17
+URL:https://erezmath.github.io/class-yud-bet-572-tashpaz.html#2-17
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:ש.ב 10. מבחנים ועבודות / 2. מבחן אוקטובר
   - אנליטית מעגל וחקירת לן
 DTSTART;VALUE=DATE:20261028

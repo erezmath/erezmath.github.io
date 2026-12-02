@@ -1375,6 +1375,35 @@
             "lesson_date_display": "רביעי, 02.12.2026",
             "num_hours_display": 2
           }
+        },
+        {
+          "name": "16. אליפסה ומקומות גאומטרים - בגרות 2023 קיץ מועד ב",
+          "desc": "<p>שעה שיעור - בגרות עם אליפסה מעגל ומקומות גאומטרים - בגרות 2023 קיץ מועד ב</p>",
+          "id": "2-17",
+          "content": [
+            {
+              "type": "file",
+              "name": "1. שאלה",
+              "url": "https://drive.google.com/file/d/18_WK7-9gnG1lituejtq6Ao12IFgeLrU3/view",
+              "base_name": "1. שאלה",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "2. פתרון",
+              "url": "https://drive.google.com/file/d/1Xihau5lqB1A6ryLsyiGRN-qUNEH__Cm1/view",
+              "base_name": "2. פתרון",
+              "file_extension": ".pdf"
+            }
+          ],
+          "lesson_json": {
+            "lesson_date": "03-12-2026",
+            "due_date": "03-12-2026",
+            "num_hours": 1,
+            "due_date_display": "חמישי, 03.12.2026",
+            "lesson_date_display": "חמישי, 03.12.2026",
+            "num_hours_display": 1
+          }
         }
       ]
     },
@@ -2309,6 +2338,13 @@
                   "name": "2016 - קיץ מועד א - אנליטית מעגל טרפז מרחק בין ישרים תאלס",
                   "url": "https://drive.google.com/file/d/1EuSYTF2fo9-T56vcLYTfCzNyYxkYNfkA/view",
                   "base_name": "2016 - קיץ מועד א - אנליטית מעגל טרפז מרחק בין ישרים תאלס",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "2023 - קיץ מועד ב - אנליטית אליפסה מעגל ומקומות גאומטרים פשוט",
+                  "url": "https://drive.google.com/file/d/1DQasaViGOhLSl2FRJ8xMjoQ2UP-vJP50/view",
+                  "base_name": "2023 - קיץ מועד ב - אנליטית אליפסה מעגל ומקומות גאומטרים פשוט",
                   "file_extension": ".pdf"
                 },
                 {
