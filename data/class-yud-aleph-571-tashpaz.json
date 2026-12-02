@@ -13,7 +13,8 @@
     "7. חדוא טריגונומטרי",
     "10. עבודות הגשה שבועיות",
     "11. עבודות ומבחנים",
-    "12. בגרויות ופתרונות 571"
+    "12. בגרויות ופתרונות 571",
+    "13. מתכונות מבתי ספר"
   ],
   "topics": [
     {
@@ -1064,9 +1065,9 @@
           ],
           "lesson_json": {
             "lesson_date": "22-11-2026",
-            "due_date": "29-11-2026",
+            "due_date": "14-12-2026",
             "num_hours": 2,
-            "due_date_display": "ראשון, 29.11.2026",
+            "due_date_display": "שני, 14.12.2026",
             "lesson_date_display": "ראשון, 22.11.2026",
             "num_hours_display": 2
           }
@@ -1100,16 +1101,16 @@
           ],
           "lesson_json": {
             "lesson_date": "23-11-2026",
-            "due_date": "29-11-2026",
+            "due_date": "14-12-2026",
             "num_hours": 2,
-            "due_date_display": "ראשון, 29.11.2026",
+            "due_date_display": "שני, 14.12.2026",
             "lesson_date_display": "שני, 23.11.2026",
             "num_hours_display": 2
           }
         },
         {
           "name": "6. חקירת פונקציה טריגונומטרית - חקירה פשוטה",
-          "desc": "<p>חקירות מלאות פשוטות - לשים לב לקיצון קצה</p>",
+          "desc": "<p>חקירות מלאות פשוטות - לשים לב לקיצון קצה</p>\n<p>ש.ב ליום שני אחרי חג החנוכה</p>",
           "id": "6-6",
           "content": [
             {
@@ -1129,9 +1130,9 @@
           ],
           "lesson_json": {
             "lesson_date": "25-11-2026",
-            "due_date": "29-11-2026",
+            "due_date": "14-12-2026",
             "num_hours": 2,
-            "due_date_display": "ראשון, 29.11.2026",
+            "due_date_display": "שני, 14.12.2026",
             "lesson_date_display": "רביעי, 25.11.2026",
             "num_hours_display": 2
           }
@@ -1196,12 +1197,33 @@
               "url": "https://drive.google.com/file/d/1oLZGkwUeWf5pGI-_pPcEFUTa86Argnet/view",
               "base_name": "5. משפטים בגאומטריה לבגרות",
               "file_extension": ".pdf"
+            },
+            {
+              "type": "folder",
+              "name": "6. מתכונת אוסטרובסקי תשפה",
+              "content": [
+                {
+                  "type": "file",
+                  "name": "1. מתכונת 1 אוסטרובסקי תשפה",
+                  "url": "https://drive.google.com/file/d/1kHBop95ftprE0vCiu__3AAwOWl_H_45_/view",
+                  "base_name": "1. מתכונת 1 אוסטרובסקי תשפה",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "2. מתכונת 1 אוסטרובסקי תשפה - פתרון",
+                  "url": "https://drive.google.com/file/d/1uv1i7NPtubv9EKnj_OQTPc9CzzMdSqdS/view",
+                  "base_name": "2. מתכונת 1 אוסטרובסקי תשפה - פתרון",
+                  "file_extension": ".pdf"
+                }
+              ],
+              "file_extension": ""
             }
           ],
           "lesson_json": {
             "lesson_date": "11-10-2026",
-            "due_date": "22-11-2026",
-            "due_date_display": "ראשון, 22.11.2026",
+            "due_date": "13-12-2026",
+            "due_date_display": "ראשון, 13.12.2026",
             "lesson_date_display": "ראשון, 11.10.2026"
           }
         }
@@ -3771,6 +3793,1600 @@
                 }
               ],
               "file_extension": ""
+            }
+          ],
+          "lesson_json": {}
+        }
+      ]
+    },
+    {
+      "name": "13. מתכונות מבתי ספר",
+      "id": "13-מתכונות-מבתי-ספר",
+      "lessons": [
+        {
+          "name": "1. תיכון בית וג'ן וסרור אסעד",
+          "desc": "<p>מתכונות בפועל של סרור אסעד</p>",
+          "id": "10-1",
+          "content": [
+            {
+              "type": "folder",
+              "name": "2022",
+              "content": [
+                {
+                  "type": "file",
+                  "name": "בית ג'אן - 35581 - מתכונת 1 מועד ב",
+                  "url": "https://drive.google.com/file/d/1xfMNXRJqu7IkK_ddBAyo-cKxD068d6wE/view",
+                  "base_name": "בית ג'אן - 35581 - מתכונת 1 מועד ב",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "בית ג'אן - 35581 - מתכונת 1",
+                  "url": "https://drive.google.com/file/d/111ihSRYgb8VxzOTmCcdkC3EQY3FHuHEO/view",
+                  "base_name": "בית ג'אן - 35581 - מתכונת 1",
+                  "file_extension": ".pdf"
+                }
+              ],
+              "file_extension": ""
+            },
+            {
+              "type": "folder",
+              "name": "2023",
+              "content": [
+                {
+                  "type": "file",
+                  "name": "בית וגן-35581-מתכונת 2 מועד ב",
+                  "url": "https://drive.google.com/file/d/1q-uc0n3f76pKbAwfiJ_cnEfivTRkhQGo/view",
+                  "base_name": "בית וגן-35581-מתכונת 2 מועד ב",
+                  "file_extension": ".pdf"
+                }
+              ],
+              "file_extension": ""
+            },
+            {
+              "type": "folder",
+              "name": "2024",
+              "content": [
+                {
+                  "type": "file",
+                  "name": "בית וגן - 35581 - חורף - מתכונת 1",
+                  "url": "https://drive.google.com/file/d/1yhbIzWbGEsC4E8qu8A1ypFQW6ouZ14B3/view",
+                  "base_name": "בית וגן - 35581 - חורף - מתכונת 1",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "בית וגן - 35581 - קיץ - מתכונת 1",
+                  "url": "https://drive.google.com/file/d/1uhBa_18CBzjDEHmBHffeG4ugiQWz1WZ7/view",
+                  "base_name": "בית וגן - 35581 - קיץ - מתכונת 1",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "בית וגן - 35581 - קיץ - מתכונת 2",
+                  "url": "https://drive.google.com/file/d/17mBhxnVSDkVRn7rTGAZiMhAtGLzLBAdH/view",
+                  "base_name": "בית וגן - 35581 - קיץ - מתכונת 2",
+                  "file_extension": ".pdf"
+                }
+              ],
+              "file_extension": ""
+            },
+            {
+              "type": "folder",
+              "name": "2025",
+              "content": [
+                {
+                  "type": "file",
+                  "name": "תיכון בית וגן-35571-מתכונת 1 כולל תשובות",
+                  "url": "https://drive.google.com/file/d/1iCy9FvSny1Yln7qHn0YhStg2VQ5GGmDz/view",
+                  "base_name": "תיכון בית וגן-35571-מתכונת 1 כולל תשובות",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "תיכון בית וגן-35571-מתכונת 2 כולל תשובות",
+                  "url": "https://drive.google.com/file/d/13uafC-ZDTA5TBZIgAcLcY2A7gRFcxv_r/view",
+                  "base_name": "תיכון בית וגן-35571-מתכונת 2 כולל תשובות",
+                  "file_extension": ".pdf"
+                }
+              ],
+              "file_extension": ""
+            },
+            {
+              "type": "folder",
+              "name": "2026",
+              "content": [
+                {
+                  "type": "file",
+                  "name": "תיכון בית ג'ן - 35571",
+                  "url": "https://drive.google.com/file/d/15FUK35XzNLwdqofqYIiITi395KPqi4sq/view",
+                  "base_name": "תיכון בית ג'ן - 35571",
+                  "file_extension": ".pdf"
+                }
+              ],
+              "file_extension": ""
+            }
+          ],
+          "lesson_json": {}
+        },
+        {
+          "name": "4. מתכונות בתי ספר - תשפו",
+          "desc": "",
+          "id": "10-2",
+          "content": [
+            {
+              "type": "file",
+              "name": "אביב - מתכונת 1 - 571 תשפו",
+              "url": "https://drive.google.com/file/d/1F9O9E_gxkaItls4fqbJ7w9Dr_yokVobG/view",
+              "base_name": "אביב - מתכונת 1 - 571 תשפו",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "אולפנת צביה הרצליה-35571-מתכונת",
+              "url": "https://drive.google.com/file/d/1SR6RaqGfDMstahFlNvkw1fFFOdgEIS8Z/view",
+              "base_name": "אולפנת צביה הרצליה-35571-מתכונת",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "אוסטרובסקי רעננה-35571-מתכונת 1 כולל פתרון מלא",
+              "url": "https://drive.google.com/file/d/1Fzc9ucIoJ3JTLu_Unmu9UuB0JaiCOy2a/view",
+              "base_name": "אוסטרובסקי רעננה-35571-מתכונת 1 כולל פתרון מלא",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "אוסטרובסקי רעננה-35571-מתכונת 2 כולל פתרון מלא",
+              "url": "https://drive.google.com/file/d/1D9F9SzCd-PV2avjg-dL-1EUDWhG3EbvC/view",
+              "base_name": "אוסטרובסקי רעננה-35571-מתכונת 2 כולל פתרון מלא",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "אליאנס-35571-מתכונת 1 עם פתרון מלא",
+              "url": "https://drive.google.com/file/d/1Ff9Vis5mi8l3N2ywEsyol_gqwEc5Tqd_/view",
+              "base_name": "אליאנס-35571-מתכונת 1 עם פתרון מלא",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "אליאנס-35571-מתכונת 2 עם פתרון מלא",
+              "url": "https://drive.google.com/file/d/1ihTCObufvI7wNMWHsbem2LAvcK5438h2/view",
+              "base_name": "אליאנס-35571-מתכונת 2 עם פתרון מלא",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "אמית מודיעין בנות-35571-מתכונת 1",
+              "url": "https://drive.google.com/file/d/1MZmBTUdxuGk1Lb9-axt2ZAVvxVSLv3-a/view",
+              "base_name": "אמית מודיעין בנות-35571-מתכונת 1",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "אפי כהן-35571-מתכונת כולל פתרון מלא",
+              "url": "https://drive.google.com/file/d/1OKhqNKkon3n3C0ATmBJt346rY7sVQMJr/view",
+              "base_name": "אפי כהן-35571-מתכונת כולל פתרון מלא",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "בית גן-35571-מתכונת 1 כולל תשובות סופיות",
+              "url": "https://drive.google.com/file/d/1vVoEq-y2V4swwpyWZbD56xO5AtgILl0U/view",
+              "base_name": "בית גן-35571-מתכונת 1 כולל תשובות סופיות",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "בן גוריון נס ציונה-35571-מתכונת 1",
+              "url": "https://drive.google.com/file/d/1O3GmCva9uoVaEf9r-w3KZL4vk1h93yX0/view",
+              "base_name": "בן גוריון נס ציונה-35571-מתכונת 1",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "גימנסיה הרצליה תלא אביב-35571-מתכונת 1 כולל פתרון מלא",
+              "url": "https://drive.google.com/file/d/1nDD5qmzvb3C5mty2pL4KLSUAC5N7-CHd/view",
+              "base_name": "גימנסיה הרצליה תלא אביב-35571-מתכונת 1 כולל פתרון מלא",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "גלילי כפר סבא-35571-מתכונת 1",
+              "url": "https://drive.google.com/file/d/1fqm7toQmOtxYvIZbNb9-9oz1h3PaApoK/view",
+              "base_name": "גלילי כפר סבא-35571-מתכונת 1",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "גלילי כפר סבא-35571-מתכונת מועד מיוחד",
+              "url": "https://drive.google.com/file/d/1AZVTrGPsf9Q0pXXeSFEfhPbkqTM69aw0/view",
+              "base_name": "גלילי כפר סבא-35571-מתכונת מועד מיוחד",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "דה שליט רחובות-35571-מתכונת 1 כולל פתרון מלא",
+              "url": "https://drive.google.com/file/d/14b3KI97CZaWt6RXiEWBMN_dnRv-u20xk/view",
+              "base_name": "דה שליט רחובות-35571-מתכונת 1 כולל פתרון מלא",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "היובל הרצליה-35571-מתכונת 1",
+              "url": "https://drive.google.com/file/d/1LMgfQ4iQgk6Ban1CpYBHESiuTIeUvCsa/view",
+              "base_name": "היובל הרצליה-35571-מתכונת 1",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "היובל הרצליה-35571-מתכונת נבצרים",
+              "url": "https://drive.google.com/file/d/1ihVNl59UPfCnDY9QohNqeA3VlHSILA7l/view",
+              "base_name": "היובל הרצליה-35571-מתכונת נבצרים",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "הכפר הירוק - מבחן שלישי 19.2.26 - כולל פתרון ומחוון",
+              "url": "https://drive.google.com/file/d/1xaXYNUK_RUtvWrMz-cKpmnna6S1UsKZJ/view",
+              "base_name": "הכפר הירוק - מבחן שלישי 19.2.26 - כולל פתרון ומחוון",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "הכפר הירוק - מתכונת 1 - 571 תשפו",
+              "url": "https://drive.google.com/file/d/1tb8zLJ28x0h_4tf615L4m0oYLtSHlGmD/view",
+              "base_name": "הכפר הירוק - מתכונת 1 - 571 תשפו",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "הראשונים הרצליה-35571-מתכונת 1 כולל פתרון מלא",
+              "url": "https://drive.google.com/file/d/1TV4oV_PuBzU-hPF-_u1f89nACccYOlSs/view",
+              "base_name": "הראשונים הרצליה-35571-מתכונת 1 כולל פתרון מלא",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "יצחק נבון יבנה-35571-מתכונת 1 כולל פתרון מלא",
+              "url": "https://drive.google.com/file/d/1CJ7_wSfdZEZGKi6uqCprAh1TFIAQ09Ry/view",
+              "base_name": "יצחק נבון יבנה-35571-מתכונת 1 כולל פתרון מלא",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "כדורי-35571-מתכונת 2",
+              "url": "https://drive.google.com/file/d/1nUSM6XBqcmsMWEWeG44Tyqzi6mPd4rVz/view",
+              "base_name": "כדורי-35571-מתכונת 2",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "מחוז מרכז-35571-מתכונת לדוגמא כולל פתרון מלא",
+              "url": "https://drive.google.com/file/d/1Y5NGYVewZVUTcHW3O0cckLoKBl-IFWmF/view",
+              "base_name": "מחוז מרכז-35571-מתכונת לדוגמא כולל פתרון מלא",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "מטרו ווסט רעננה-35571-מתכונת כולל פתרון מלא",
+              "url": "https://drive.google.com/file/d/1HTx--dEsyjm-90kWbBdp1hx_VRTzqkbN/view",
+              "base_name": "מטרו ווסט רעננה-35571-מתכונת כולל פתרון מלא",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "מקיף ז באר שבע-35571-מיני מתכונת",
+              "url": "https://drive.google.com/file/d/1H-dg3_JcrEDF3R4VXgbBHlHZpt5rNzzf/view",
+              "base_name": "מקיף ז באר שבע-35571-מיני מתכונת",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "עתיד רזיאל הרצליה-35571-מתכונת כולל פתרון מלא",
+              "url": "https://drive.google.com/file/d/1RZBFU1nubwuVCkZ3Wyk7JivY8x2aozra/view",
+              "base_name": "עתיד רזיאל הרצליה-35571-מתכונת כולל פתרון מלא",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "עתיד רזיאל הרצליה-35571-קדם מתכונת פברואר כולל פתרון מלא",
+              "url": "https://drive.google.com/file/d/1-81uqhSPnHDEmbEWGagVfHIdt4cd04E-/view",
+              "base_name": "עתיד רזיאל הרצליה-35571-קדם מתכונת פברואר כולל פתרון מלא",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "צייטלין תל אביב-35571-מתכונת 1 כולל תשובות סופיות",
+              "url": "https://drive.google.com/file/d/1W7yOxKHiZbzni7Mrma8rRNtQUcjS2bvw/view",
+              "base_name": "צייטלין תל אביב-35571-מתכונת 1 כולל תשובות סופיות",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "קריית חינוך דרור-35571-מתכונת 1 כולל תשובות סופיות",
+              "url": "https://drive.google.com/file/d/1ms0qEZbJsWv-lw08jKF4dMR3UbrFCtPe/view",
+              "base_name": "קריית חינוך דרור-35571-מתכונת 1 כולל תשובות סופיות",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "קריית חינוך דרור-35571-מתכונת 2 כולל תשובות סופיות",
+              "url": "https://drive.google.com/file/d/1cKXaPNbfkdaOysUpNZcCuGN_QM7mWV9W/view",
+              "base_name": "קריית חינוך דרור-35571-מתכונת 2 כולל תשובות סופיות",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "שחקים ראש העין-35571-מתכונת 1",
+              "url": "https://drive.google.com/file/d/1mF1TjlOu5I7PlHWt-30q2Avvzo4df0mS/view",
+              "base_name": "שחקים ראש העין-35571-מתכונת 1",
+              "file_extension": ".pdf"
+            }
+          ],
+          "lesson_json": {}
+        },
+        {
+          "name": "6. מתכונות בתי ספר - תשפה",
+          "desc": "",
+          "id": "10-3",
+          "content": [
+            {
+              "type": "file",
+              "name": "אולפנת צביה הרצליה-35571-מתכונת 1",
+              "url": "https://drive.google.com/file/d/1knRJ99C-M6E2yQK4w33Xwkt4jBg10vxN/view",
+              "base_name": "אולפנת צביה הרצליה-35571-מתכונת 1",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "אוסטרובסקי רעננה-35571-מתכונת 1 כולל פתרון מלא",
+              "url": "https://drive.google.com/file/d/1sJA0wtbL2YE7C_SmwTyZU4yoqtamAXZg/view",
+              "base_name": "אוסטרובסקי רעננה-35571-מתכונת 1 כולל פתרון מלא",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "אוסטרובסקי רעננה-35571-מתכונת 2 כולל פתרון מלא",
+              "url": "https://drive.google.com/file/d/10VhRMKfkCQ8vCsH1X6-Vx8uxTIkIaUBn/view",
+              "base_name": "אוסטרובסקי רעננה-35571-מתכונת 2 כולל פתרון מלא",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "אורט פרס יקנעם - 35571 - מתכונת 1 כולל פתרון מלא",
+              "url": "https://drive.google.com/file/d/1WIezgFe6IBs0vssnUcE1WNbpcLXpdTAm/view",
+              "base_name": "אורט פרס יקנעם - 35571 - מתכונת 1 כולל פתרון מלא",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "אורט שלהבת שוהם-35571-מתכונת 1",
+              "url": "https://drive.google.com/file/d/10FMI1OgXzm9sBABg6hBXzNEYfbH-8Gyn/view",
+              "base_name": "אורט שלהבת שוהם-35571-מתכונת 1",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "אזורי רמת הנגב-35571-מתכונת 2",
+              "url": "https://drive.google.com/file/d/1N6PryRND58Y07GwQoo6iGIdMdIQD5-fd/view",
+              "base_name": "אזורי רמת הנגב-35571-מתכונת 2",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "אלון רמת השרון-35571-מתכונת 2",
+              "url": "https://drive.google.com/file/d/1n3CGxJJCCPVY9lUGKx_FNVfUNXwbCOx6/view",
+              "base_name": "אלון רמת השרון-35571-מתכונת 2",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "אמית מודיעין-35571-מתכונת 1 כולל תשובות סופיות",
+              "url": "https://drive.google.com/file/d/1Rq140VW-z2QQM3XK6r2oGAj8e2PEtbU3/view",
+              "base_name": "אמית מודיעין-35571-מתכונת 1 כולל תשובות סופיות",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "אמית מודיעין-35571-מתכונת 2 כולל תשובות סופיות",
+              "url": "https://drive.google.com/file/d/1-XM8c6pQqn7YKDlmtt2lX50LQcMyvciO/view",
+              "base_name": "אמית מודיעין-35571-מתכונת 2 כולל תשובות סופיות",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "אמית מודיעין-35571-מתכונת 3",
+              "url": "https://drive.google.com/file/d/1k2G_Ny935rrr6neBGdD57b2pbY8JGP0p/view",
+              "base_name": "אמית מודיעין-35571-מתכונת 3",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "בגין רמת גן-35571-מתכונת 1",
+              "url": "https://drive.google.com/file/d/19J1_3Hv3ozl9g_oyogVWoK3YFqWYkHJ4/view",
+              "base_name": "בגין רמת גן-35571-מתכונת 1",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "בן צבי קריית אונו-35571-מבחן מסכם",
+              "url": "https://drive.google.com/file/d/1zWfTyiOWZyCUIH9E3iTJCNhLWzeLvBKx/view",
+              "base_name": "בן צבי קריית אונו-35571-מבחן מסכם",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "בני עקיבא נתניה-35571-מתכונת 1",
+              "url": "https://drive.google.com/file/d/1tcQWAIAzh6d0Cyw6mxdZq8STDKzF3Q6W/view",
+              "base_name": "בני עקיבא נתניה-35571-מתכונת 1",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "גימנסיה הרצליה תל אביב-35571-מתכונת 1",
+              "url": "https://drive.google.com/file/d/1dWkpq7X1GWTKPsdwFX7YFqdPGstcwq85/view",
+              "base_name": "גימנסיה הרצליה תל אביב-35571-מתכונת 1",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "גימנסיה הרצליה תל אביב-35571-מתכונת 2",
+              "url": "https://drive.google.com/file/d/1GsTtElPB67gPocOyt1msWVgKjvQkW7zc/view",
+              "base_name": "גימנסיה הרצליה תל אביב-35571-מתכונת 2",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "גימנסיה ריאלית ראשון לציון-35571-מתכונת 1",
+              "url": "https://drive.google.com/file/d/19u_sinaSQrFqczANBIQAstDx1QEAxx1j/view",
+              "base_name": "גימנסיה ריאלית ראשון לציון-35571-מתכונת 1",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "דה שליט רחובות-35571-מתכונת 1",
+              "url": "https://drive.google.com/file/d/1a0Tkgiz--BOFBA2ezfzpvPRrj-YKAUR-/view",
+              "base_name": "דה שליט רחובות-35571-מתכונת 1",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "היובל הרצליה-35571-מתכונת 1",
+              "url": "https://drive.google.com/file/d/1TRXlNXnwqdZiXNPtonHule_IS77dr7Sl/view",
+              "base_name": "היובל הרצליה-35571-מתכונת 1",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "הראשונים הרצליה-35571-מתכונת 1 כולל פתרון מלא",
+              "url": "https://drive.google.com/file/d/1_ck6tdgcc0P-hb6k2QdnRTI_0DZIZT1R/view",
+              "base_name": "הראשונים הרצליה-35571-מתכונת 1 כולל פתרון מלא",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "הראשונים הרצליה-35571-מתכונת 2",
+              "url": "https://drive.google.com/file/d/1EN4ULDdbzotrQvLOslyR8P9VpA98WiRA/view",
+              "base_name": "הראשונים הרצליה-35571-מתכונת 2",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "חורף השרון-35571-מתכונת נבצרים",
+              "url": "https://drive.google.com/file/d/1fbutmsotnjdyyw-FCnpnMj4Ns8TTiCQg/view",
+              "base_name": "חורף השרון-35571-מתכונת נבצרים",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "ליידי דיוויס תל אביב-35571-מתכונת 1 כולל פתרון מלא",
+              "url": "https://drive.google.com/file/d/1o7IwLh_dBTxnzSRDPo0WQUMgG0Qo3pfc/view",
+              "base_name": "ליידי דיוויס תל אביב-35571-מתכונת 1 כולל פתרון מלא",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "מחוז מרכז - טרום מתכונת 571 - רמה קלה - כולל פתרונות מלאים",
+              "url": "https://drive.google.com/file/d/1z8dlPSv28AHaCkCLr3d7DPeHzSCU6juf/view",
+              "base_name": "מחוז מרכז - טרום מתכונת 571 - רמה קלה - כולל פתרונות מלאים",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "מטרו ווסט רעננה-35571-מתכונת 1 כולל פתרון מלא",
+              "url": "https://drive.google.com/file/d/1uDC9Lwt-GN9md-F-3_-zu8-SAEYZ5DFj/view",
+              "base_name": "מטרו ווסט רעננה-35571-מתכונת 1 כולל פתרון מלא",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "מטרו ווסט רעננה-35571-מתכונת 2 כולל פתרון מלא",
+              "url": "https://drive.google.com/file/d/1WyM8STrS6UKdh1FNJ80rFmrWYxeIojxo/view",
+              "base_name": "מטרו ווסט רעננה-35571-מתכונת 2 כולל פתרון מלא",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "מקווה ישראל דתי חולון-35571-מתכונת 1",
+              "url": "https://drive.google.com/file/d/1hAV5uVdOjIUGc-uX5rnQy3Sf1RQFLWBP/view",
+              "base_name": "מקווה ישראל דתי חולון-35571-מתכונת 1",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "מקיף בית וגן-35571-מתכונת 1 כולל תשובות סופיות",
+              "url": "https://drive.google.com/file/d/18Q82rtOpvRjQ92RNp3f2qMNQJ8tqheOJ/view",
+              "base_name": "מקיף בית וגן-35571-מתכונת 1 כולל תשובות סופיות",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "עירוני ה תל אביב-35571-מתכונת 1",
+              "url": "https://drive.google.com/file/d/14oz6fq0l9GRQvvwQAPSpCl3eMSsxUv9p/view",
+              "base_name": "עירוני ה תל אביב-35571-מתכונת 1",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "קרית חינוך בן גוריון נס ציונה-35571-מתכונת 1",
+              "url": "https://drive.google.com/file/d/1zK9IV40paShgLY09Yj5es7hmo4u3eD_D/view",
+              "base_name": "קרית חינוך בן גוריון נס ציונה-35571-מתכונת 1",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "רוטברג רמת השרון-35571-מתכונת 1",
+              "url": "https://drive.google.com/file/d/1g6ZrOjyXGBwpdti6fwOOFR2PN8c3EtAW/view",
+              "base_name": "רוטברג רמת השרון-35571-מתכונת 1",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "רוטברג רמת השרון-35571-מתכונת 2",
+              "url": "https://drive.google.com/file/d/1Sr1_shC0c7I0nHfpQbr57oDagXbvX0kQ/view",
+              "base_name": "רוטברג רמת השרון-35571-מתכונת 2",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "תיכון אביב רעננה-35571-מתכונת 1",
+              "url": "https://drive.google.com/file/d/1GDNBRvgZwvSm4OzgQICQakZyL2gCII4B/view",
+              "base_name": "תיכון אביב רעננה-35571-מתכונת 1",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "תיכון אביב רעננה-35571-מתכונת 2",
+              "url": "https://drive.google.com/file/d/1l_fB-sqEv2VjkEwja1B0OGBjl3x1JNiE/view",
+              "base_name": "תיכון אביב רעננה-35571-מתכונת 2",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "תיכון אלון רמת השרון-35571-טרום מתכונת",
+              "url": "https://drive.google.com/file/d/1BWNYcvyr3VvaibCmWIW2ua1Qjh_pVyxW/view",
+              "base_name": "תיכון אלון רמת השרון-35571-טרום מתכונת",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "תיכון בית וגן-35571-מתכונת 1 כולל תשובות",
+              "url": "https://drive.google.com/file/d/1KJJN-8J2bk9lHrYg9rzhSoxDglso2H63/view",
+              "base_name": "תיכון בית וגן-35571-מתכונת 1 כולל תשובות",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "תיכון בית וגן-35571-מתכונת 2 כולל תשובות",
+              "url": "https://drive.google.com/file/d/1b-qLFgml5q7Pe_DQ9AI3Lsk2yU55v2tY/view",
+              "base_name": "תיכון בית וגן-35571-מתכונת 2 כולל תשובות",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "תיכונט תל אביב-35571-מתכונת 1",
+              "url": "https://drive.google.com/file/d/1BiK2AEyvTqg-qBRCkz0HH7FfzJfG6rpG/view",
+              "base_name": "תיכונט תל אביב-35571-מתכונת 1",
+              "file_extension": ".pdf"
+            }
+          ],
+          "lesson_json": {}
+        },
+        {
+          "name": "7. מתכונות בתי ספר - תשפד",
+          "desc": "",
+          "id": "10-4",
+          "content": [
+            {
+              "type": "folder",
+              "name": "571 - קיץ",
+              "content": [
+                {
+                  "type": "file",
+                  "name": "גימנסיה הרצליה תל אביב - 35571 - מתכונת 2 כולל תשובות",
+                  "url": "https://drive.google.com/file/d/196H0LSfVpS_KQjxUJV89SoanV4NaIgyi/view",
+                  "base_name": "גימנסיה הרצליה תל אביב - 35571 - מתכונת 2 כולל תשובות",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "יצחק נבון יבנה - 35571 - מתכונת 1 כולל פתרון מלא",
+                  "url": "https://drive.google.com/file/d/1EawBZKOBUBfElUBC6DfRQbvYCiiUvemo/view",
+                  "base_name": "יצחק נבון יבנה - 35571 - מתכונת 1 כולל פתרון מלא",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "יצחק נבון יבנה - 35571 - מתכונת 2 כולל פתרון מלא",
+                  "url": "https://drive.google.com/file/d/1pMy5qPh6cZ09vZvpUyyhvfM7njukFL9F/view",
+                  "base_name": "יצחק נבון יבנה - 35571 - מתכונת 2 כולל פתרון מלא",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "רמון גדרה - 35571 - מתכונת 1 כולל פתרון מלא",
+                  "url": "https://drive.google.com/file/d/1YchzQlu7krU0iFmtSs8PoSot_w29azLb/view",
+                  "base_name": "רמון גדרה - 35571 - מתכונת 1 כולל פתרון מלא",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "רמון גדרה - 35571 - מתכונת 2 כולל פתרון מלא",
+                  "url": "https://drive.google.com/file/d/1pZddzZAy2q1af4WjHqR0lHBBQfeUBcQa/view",
+                  "base_name": "רמון גדרה - 35571 - מתכונת 2 כולל פתרון מלא",
+                  "file_extension": ".pdf"
+                }
+              ],
+              "file_extension": ""
+            },
+            {
+              "type": "folder",
+              "name": "581 - חורף",
+              "content": [
+                {
+                  "type": "file",
+                  "name": "בר אילן - 35581 - מתכונת 1",
+                  "url": "https://drive.google.com/file/d/1S6FRzoGmBCEYVU5rLQsjBXaa01HBSLrA/view",
+                  "base_name": "בר אילן - 35581 - מתכונת 1",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "קצרין - 35581 - מתכונת 1 פתרון מלא",
+                  "url": "https://drive.google.com/file/d/1_YfrnREZ9rC_mEBeL403-Sr-DBg504A0/view",
+                  "base_name": "קצרין - 35581 - מתכונת 1 פתרון מלא",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "קצרין - 35581 - מתכונת 1",
+                  "url": "https://drive.google.com/file/d/1GuS1oSSn8SlIY8ZVWxu2XCqj2aLU_EPX/view",
+                  "base_name": "קצרין - 35581 - מתכונת 1",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "תיכון לא ידוע-35581-מתכונת 2 עם תשובות סופיות",
+                  "url": "https://drive.google.com/file/d/1EPBgzrIRApW21YeNh1IeE0esSpjlZKo2/view",
+                  "base_name": "תיכון לא ידוע-35581-מתכונת 2 עם תשובות סופיות",
+                  "file_extension": ".pdf"
+                }
+              ],
+              "file_extension": ""
+            },
+            {
+              "type": "folder",
+              "name": "581 - קיץ",
+              "content": [
+                {
+                  "type": "file",
+                  "name": "2024-רוני-רוט",
+                  "url": "https://drive.google.com/file/d/18IyQuj0QdYQhXQcHjh7EmDM8Bk0Cfn69/view",
+                  "base_name": "2024-רוני-רוט",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "אביב רעננה - 35581 - מתכונת 1 ",
+                  "url": "https://drive.google.com/file/d/1oVJwy8jd0v_f3VV-martOEwQ1ubjA8mc/view",
+                  "base_name": "אביב רעננה - 35581 - מתכונת 1 ",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "אביב רעננה - 35581 - מתכונת 2 כולל פתרון מלא",
+                  "url": "https://drive.google.com/file/d/1m96ldJSmSU_8af9N-9aEjbPPnL-aKB-s/view",
+                  "base_name": "אביב רעננה - 35581 - מתכונת 2 כולל פתרון מלא",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "אולפנת צביה הרצליה - 35581 - מתכונת 1",
+                  "url": "https://drive.google.com/file/d/1VaQ--J5B8Fchj-ZXUIlBubMaPCNpGypt/view",
+                  "base_name": "אולפנת צביה הרצליה - 35581 - מתכונת 1",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "אולפנת צביה הרצליה - 35581 - מתכונת 2",
+                  "url": "https://drive.google.com/file/d/1s5oXA_7_5ts5du_hYxAWGVlPRrsFtzds/view",
+                  "base_name": "אולפנת צביה הרצליה - 35581 - מתכונת 2",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "אוסטרובסקי רעננה - 35581 - מתכונת 2 כולל פתרון מלא",
+                  "url": "https://drive.google.com/file/d/1Ioo2nMwoy59JrBsWmpBDnd7OH4zg07jy/view",
+                  "base_name": "אוסטרובסקי רעננה - 35581 - מתכונת 2 כולל פתרון מלא",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "אורט יובלי אריאל - 35581 - מתכונת 1 כולל פתרון מלא",
+                  "url": "https://drive.google.com/file/d/1ZO4a5VMcnh-HWajXBFzT-ghWUfJjR3T1/view",
+                  "base_name": "אורט יובלי אריאל - 35581 - מתכונת 1 כולל פתרון מלא",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "אורט יובלי אריאל - 35581 - מתכונת 2",
+                  "url": "https://drive.google.com/file/d/1XlOooosL6t4A8hr3WtUm1N7wfV8MFXNo/view",
+                  "base_name": "אורט יובלי אריאל - 35581 - מתכונת 2",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "אורט יובלי אריאל - 35581 - מתכונת מועד מיוחד",
+                  "url": "https://drive.google.com/file/d/1s7u8lbGRCf-V31VjbHGa4jKtqH4IWmme/view",
+                  "base_name": "אורט יובלי אריאל - 35581 - מתכונת מועד מיוחד",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "אליאנס -  35581 - תשפד - מתכונת 1 ופתרון",
+                  "url": "https://drive.google.com/file/d/1p_NMgqKJXzlYfQmXM8TWubhT-Hr7k6hd/view",
+                  "base_name": "אליאנס -  35581 - תשפד - מתכונת 1 ופתרון",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "אליאנס -  35581 - תשפד - מתכונת 2 ופתרון",
+                  "url": "https://drive.google.com/file/d/1C2EIKAgJbouM0fICmBnXhUwRRtWqmE0z/view",
+                  "base_name": "אליאנס -  35581 - תשפד - מתכונת 2 ופתרון",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "אליאנס תל אביב - 35581 - מתכונת 1",
+                  "url": "https://drive.google.com/file/d/1aEfrX6bGruwOWB3k364402-ClTjSGU-y/view",
+                  "base_name": "אליאנס תל אביב - 35581 - מתכונת 1",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "אליאנס תל אביב - 35581 - מתכונת 2",
+                  "url": "https://drive.google.com/file/d/1wh2x_HFzBIwWgkayapkYew6gCS3BWoL7/view",
+                  "base_name": "אליאנס תל אביב - 35581 - מתכונת 2",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "בגין ראש העין - 35581 - מתכונת 1",
+                  "url": "https://drive.google.com/file/d/1ZbRHrc7P2wRD6CyP7t2XQPamg_-Bqh00/view",
+                  "base_name": "בגין ראש העין - 35581 - מתכונת 1",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "בליך רמת גן - 35581 - מתכונת 1",
+                  "url": "https://drive.google.com/file/d/1ctwBbMFIDbgr08fiQy8j624OZGngTAB8/view",
+                  "base_name": "בליך רמת גן - 35581 - מתכונת 1",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "בן צבי קריית אונו - 35581 - מתכונת 1 עם פתרון מלא",
+                  "url": "https://drive.google.com/file/d/1QtIHELhB1VPU_gtJpnVCl5QHN4iV4xhN/view",
+                  "base_name": "בן צבי קריית אונו - 35581 - מתכונת 1 עם פתרון מלא",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "בן צבי קריית אונו - 35581 - מתכונת 2 עם פתרון מלא",
+                  "url": "https://drive.google.com/file/d/1EHgFgFtzntpOfyiBl1d6S7Um4ejN6CUx/view",
+                  "base_name": "בן צבי קריית אונו - 35581 - מתכונת 2 עם פתרון מלא",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "בן צבי קריית אונו - 35581 - סימולציה כולל תשובות",
+                  "url": "https://drive.google.com/file/d/1wpahCFKJJriZYX9fsd6sl8x-lnuTo66E/view",
+                  "base_name": "בן צבי קריית אונו - 35581 - סימולציה כולל תשובות",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "בר אילן - 35581 - מתכונת 1",
+                  "url": "https://drive.google.com/file/d/1l5tcW77vzOTOJMSXqX3EZwTckaNl0iLR/view",
+                  "base_name": "בר אילן - 35581 - מתכונת 1",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "בר אילן - 35581 - מתכונת 2",
+                  "url": "https://drive.google.com/file/d/1Dr6ubxCmYUgKxwBk80s5Bp_xiVKIxuHX/view",
+                  "base_name": "בר אילן - 35581 - מתכונת 2",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "בר אילן - 35581 - מתכונת 3 עם תשובות סופיות",
+                  "url": "https://drive.google.com/file/d/1TEhhmcWBpKmy08gYwWsWNG9XxI2bJQ7R/view",
+                  "base_name": "בר אילן - 35581 - מתכונת 3 עם תשובות סופיות",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "בר אילן - 35581 - מתכונת 3",
+                  "url": "https://drive.google.com/file/d/11ZSwo0A8iISzEf4Y9_bfTuPwA0jCVtHj/view",
+                  "base_name": "בר אילן - 35581 - מתכונת 3",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "גלילי כפר סבא - 35581 - מתכונת 1 כולל פתרון מלא",
+                  "url": "https://drive.google.com/file/d/1O8j0iuU5Te2VJNqetk8sc-KNXFMjHfl2/view",
+                  "base_name": "גלילי כפר סבא - 35581 - מתכונת 1 כולל פתרון מלא",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "דה שליט רחובות - 35581 - מתכונת",
+                  "url": "https://drive.google.com/file/d/1Yr2bGPzr64e8SNsOM83b4MmkZxYsqgvJ/view",
+                  "base_name": "דה שליט רחובות - 35581 - מתכונת",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "הדר גנים - 35581 - מתכונת 1",
+                  "url": "https://drive.google.com/file/d/1C0fhMf_K9nukbYvwRUxU86yM-53ZSo9E/view",
+                  "base_name": "הדר גנים - 35581 - מתכונת 1",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "הדר גנים - 35581 - מתכונת 2",
+                  "url": "https://drive.google.com/file/d/17hbhp5Z9hRMaTtG2IIl2BWGHiYtMiMjD/view",
+                  "base_name": "הדר גנים - 35581 - מתכונת 2",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "הראשונים הרצליה - 35581 - מתכונת 1 - פתרון",
+                  "url": "https://drive.google.com/file/d/1Sgd-AdFEcM1SNHmFg55NUIlCp0-gtOAF/view",
+                  "base_name": "הראשונים הרצליה - 35581 - מתכונת 1 - פתרון",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "הראשונים הרצליה - 35581 - מתכונת 1",
+                  "url": "https://drive.google.com/file/d/1WQ9P3_7R_Mm0pWZ4foXc8b9OZnPWlBU_/view",
+                  "base_name": "הראשונים הרצליה - 35581 - מתכונת 1",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "הראשונים הרצליה - 35581 - מתכונת 2 פתרון מלא",
+                  "url": "https://drive.google.com/file/d/1zYf1kq4EEtnRPJWdc4ip5evVtAv75m9G/view",
+                  "base_name": "הראשונים הרצליה - 35581 - מתכונת 2 פתרון מלא",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "הראשונים הרצליה - 35581 - מתכונת 2",
+                  "url": "https://drive.google.com/file/d/1tbkZZyranRR79oXdwNdAnTDX6-_A5fGO/view",
+                  "base_name": "הראשונים הרצליה - 35581 - מתכונת 2",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "ישיבת מקור חיים - 35581 - מתכונת 3",
+                  "url": "https://drive.google.com/file/d/1nqdMnz14Xd_h5a-KGPz5-fUwEXLzuj1z/view",
+                  "base_name": "ישיבת מקור חיים - 35581 - מתכונת 3",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "כדורי - 35581 - מבחן מסכם",
+                  "url": "https://drive.google.com/file/d/1StrO-baALzdIJ2i6ditggjH-1RVM_XjV/view",
+                  "base_name": "כדורי - 35581 - מבחן מסכם",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "כדורי - 35581 - מתכונת 1",
+                  "url": "https://drive.google.com/file/d/1b3dEwWH-UYe7iWPjAn_ElXE9vYUc-d8I/view",
+                  "base_name": "כדורי - 35581 - מתכונת 1",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "כדורי - 35581 - מתכונת 2",
+                  "url": "https://drive.google.com/file/d/1i5Dzt0M-odnZ8ear3B4aCXZbtBd3SQbZ/view",
+                  "base_name": "כדורי - 35581 - מתכונת 2",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "מטרו ווסט רעננה  - 35581 - מתכונת 2 כולל פתרון מלא",
+                  "url": "https://drive.google.com/file/d/1pqdjeYu60J7nA6l1MAXFn5pc9LpKRmpE/view",
+                  "base_name": "מטרו ווסט רעננה  - 35581 - מתכונת 2 כולל פתרון מלא",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "מטרו ווסט רעננה - 35581 - מתכונת 1 כולל פתרון מלא",
+                  "url": "https://drive.google.com/file/d/1rGUPdHdHxeg4mxGNbpz7sECgL7PiBbM2/view",
+                  "base_name": "מטרו ווסט רעננה - 35581 - מתכונת 1 כולל פתרון מלא",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "מיתרים רעננה - 35581 - מתכונת 1",
+                  "url": "https://drive.google.com/file/d/1coa-ah2a5oLj3kDG7j4LuibQ70rDYEVI/view",
+                  "base_name": "מיתרים רעננה - 35581 - מתכונת 1",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "מעיין השחר עמק חפר - 35581 - מתכונת 1",
+                  "url": "https://drive.google.com/file/d/1AXNfw-lR_r2qXItkgqEUSU19JLZNJllF/view",
+                  "base_name": "מעיין השחר עמק חפר - 35581 - מתכונת 1",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "מתכונת 1 יא 581 תשפד - עירוני ד",
+                  "url": "https://drive.google.com/file/d/1mx7FjQXbKd6MqZZLmF1CZMloWOwX4fCN/view",
+                  "base_name": "מתכונת 1 יא 581 תשפד - עירוני ד",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "סרור אסעד - 35581 - סימולציה",
+                  "url": "https://drive.google.com/file/d/1kcO_ISMa9LLcP5WtOhecQ44D5z2UJ3Pd/view",
+                  "base_name": "סרור אסעד - 35581 - סימולציה",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "עודד קדימה צורן - 35581 - מתכונת מועד מיוחד כולל תשובות",
+                  "url": "https://drive.google.com/file/d/1WJuhQHY-YWgdCclMWNLzX3Sqr4YtddvH/view",
+                  "base_name": "עודד קדימה צורן - 35581 - מתכונת מועד מיוחד כולל תשובות",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "עירוני ה תל אביב - 35581 - מתכונת 1",
+                  "url": "https://drive.google.com/file/d/1Fv0YBlBoa3KxQyl6DDYpjsd2Hn21vVAb/view",
+                  "base_name": "עירוני ה תל אביב - 35581 - מתכונת 1",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "עתיד רזיאל - 35581 - מתכונת 1 כולל פתרון מלא",
+                  "url": "https://drive.google.com/file/d/1VTNBTEiW0S6aaGPruMqbai3J9w_1Q8Cn/view",
+                  "base_name": "עתיד רזיאל - 35581 - מתכונת 1 כולל פתרון מלא",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "עתיד רזיאל - 35581 - מתכונת 2 כולל פתרון מלא",
+                  "url": "https://drive.google.com/file/d/1_p2EC7oXVLE1cF-tmpTGQwVKametO1s0/view",
+                  "base_name": "עתיד רזיאל - 35581 - מתכונת 2 כולל פתרון מלא",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "קוגל חולון - 35581 - מתכונת 1 כולל פתרון מלא",
+                  "url": "https://drive.google.com/file/d/1zmu0KAmn81hIS0F3UkSDJentU2uHmJ6_/view",
+                  "base_name": "קוגל חולון - 35581 - מתכונת 1 כולל פתרון מלא",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "רבין כפר סבא - 35581 - מתכונת 1",
+                  "url": "https://drive.google.com/file/d/10-ADAsjtQOWDdte5z5zzO1L4LlDcWX2Y/view",
+                  "base_name": "רבין כפר סבא - 35581 - מתכונת 1",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "רוטברג רמת השרון - 35581 - מתכונת 1",
+                  "url": "https://drive.google.com/file/d/1zwMm9FX8IX7SowDYpky7BQEhUhavHOCv/view",
+                  "base_name": "רוטברג רמת השרון - 35581 - מתכונת 1",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "תיכון אוסטרובסקי רעננה - 35581 - מתכונת 1 - פתרונות",
+                  "url": "https://drive.google.com/file/d/1QCKyoYiES2l93mBX9XF_IHLSiEfK5Pvz/view",
+                  "base_name": "תיכון אוסטרובסקי רעננה - 35581 - מתכונת 1 - פתרונות",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "תיכון אוסטרובסקי רעננה - 35581 - מתכונת 1",
+                  "url": "https://drive.google.com/file/d/1jqxphh7uAUaQgHaC9og4-lIIGT5jH098/view",
+                  "base_name": "תיכון אוסטרובסקי רעננה - 35581 - מתכונת 1",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "תיכון אוסטרובסקי רעננה - 35581 - מתכונת 2 - פתרונות",
+                  "url": "https://drive.google.com/file/d/1hcHMomAFlOEYxHf14khbAENNjdSN9DHg/view",
+                  "base_name": "תיכון אוסטרובסקי רעננה - 35581 - מתכונת 2 - פתרונות",
+                  "file_extension": ".pdf"
+                }
+              ],
+              "file_extension": ""
+            }
+          ],
+          "lesson_json": {}
+        },
+        {
+          "name": "8. מתכונות בתי ספר - תשפג",
+          "desc": "",
+          "id": "10-5",
+          "content": [
+            {
+              "type": "file",
+              "name": "35581-מתכונת 1 עם פתרון מלא",
+              "url": "https://drive.google.com/file/d/1UZKicNzPfnwUsef5X5W7HInOJRtvnw5r/view",
+              "base_name": "35581-מתכונת 1 עם פתרון מלא",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "35581-מתכונת 2 עם פתרון מלא",
+              "url": "https://drive.google.com/file/d/1xxaN3ZPlLj1hx4JvzqIa-YGUbBVu8RiI/view",
+              "base_name": "35581-מתכונת 2 עם פתרון מלא",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "35581-מתכונת 3 עם פתרון מלא",
+              "url": "https://drive.google.com/file/d/1tSaMcGW7FT8mJT0ouNLlhsdD2iZp8UEz/view",
+              "base_name": "35581-מתכונת 3 עם פתרון מלא",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "35581-מתכונת 4 עם פתרון מלא",
+              "url": "https://drive.google.com/file/d/1nQ_BCSyZ0XJ2uMH0zNK2x7v_DFRd8kvl/view",
+              "base_name": "35581-מתכונת 4 עם פתרון מלא",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "35581-מתכונת 5 עם פתרון מלא",
+              "url": "https://drive.google.com/file/d/1IYNbbXrnU95xrMPDYnoVEedyHw0z89De/view",
+              "base_name": "35581-מתכונת 5 עם פתרון מלא",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "35581-מתכונת 6 עם פתרון מלא",
+              "url": "https://drive.google.com/file/d/19sNJU0bo42EJpVFpuFtu8amCXnfYaDkq/view",
+              "base_name": "35581-מתכונת 6 עם פתרון מלא",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "35581-מתכונת 7 עם פתרון מלא",
+              "url": "https://drive.google.com/file/d/1eZtqxo0AqFGCxdCb6o5qDlw71glGMwaI/view",
+              "base_name": "35581-מתכונת 7 עם פתרון מלא",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "35581-מתכונת 8 עם פתרון מלא",
+              "url": "https://drive.google.com/file/d/1tj_4a-DFPmlmgvTMBRn358QqkAjQeXbE/view",
+              "base_name": "35581-מתכונת 8 עם פתרון מלא",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "אביב רעננה-35581-מתכונת 1",
+              "url": "https://drive.google.com/file/d/19USHiHuO4iPt3KbivBsaoNi3_1BVgVWl/view",
+              "base_name": "אביב רעננה-35581-מתכונת 1",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "אביב רעננה-35581-מתכונת 2",
+              "url": "https://drive.google.com/file/d/1ZUCphTquooNqlrg8c2s6rWdKtnXJV9MJ/view",
+              "base_name": "אביב רעננה-35581-מתכונת 2",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "אולפנת אוריה-35581-מתכונת 1",
+              "url": "https://drive.google.com/file/d/13ngxa7o7PwFoTt5CGdlAGE6elWzx--MU/view",
+              "base_name": "אולפנת אוריה-35581-מתכונת 1",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "אולפנת צביה הרצליה-35581-מתכונת 2.docx",
+              "url": "https://drive.google.com/file/d/1D-9uKoX-u_C6obEwBUV8WEjiURBhdxO_/view",
+              "base_name": "אולפנת צביה הרצליה-35581-מתכונת 2",
+              "file_extension": ".docx"
+            },
+            {
+              "type": "file",
+              "name": "אולפנת צביה-35581-מתכונת 1.docx",
+              "url": "https://drive.google.com/file/d/18hdEgT1khjOSCiEZtnte59WY118Xbtbf/view",
+              "base_name": "אולפנת צביה-35581-מתכונת 1",
+              "file_extension": ".docx"
+            },
+            {
+              "type": "file",
+              "name": "אוסטרובסקי רעננה-35581-מתכונת 1 פתרון",
+              "url": "https://drive.google.com/file/d/1dnBuV92VTfbhFJedoIrW-JwlmyhIk10f/view",
+              "base_name": "אוסטרובסקי רעננה-35581-מתכונת 1 פתרון",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "אוסטרובסקי רעננה-35581-מתכונת 1",
+              "url": "https://drive.google.com/file/d/1KXC7iHux0gxzb9-s42PMlahz9NrA5TkQ/view",
+              "base_name": "אוסטרובסקי רעננה-35581-מתכונת 1",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "אורט אביתר בית שאן-35581-מתכונת 1-כולל פתרונות",
+              "url": "https://drive.google.com/file/d/15LlF27ycri6H3cZTdZGFCEexWYT2LlmP/view",
+              "base_name": "אורט אביתר בית שאן-35581-מתכונת 1-כולל פתרונות",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "אורט אביתר בית שאן-35581-מתכונת 2",
+              "url": "https://drive.google.com/file/d/122jvDMmYPyriuxLulTHydyg-QT46GQc_/view",
+              "base_name": "אורט אביתר בית שאן-35581-מתכונת 2",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "אורט רחובות-35581-מתכונת 2",
+              "url": "https://drive.google.com/file/d/1_FtxQ8Jc83Z_OcPwc8Jod70S_heDuNNn/view",
+              "base_name": "אורט רחובות-35581-מתכונת 2",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "אורט רחובות-35581-מתכונת 3",
+              "url": "https://drive.google.com/file/d/1dhGDvCTk4OmMaqv4irgSVBpCtLrUDEep/view",
+              "base_name": "אורט רחובות-35581-מתכונת 3",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "אליאנס חיפה-35581-מתכונת 1.docx",
+              "url": "https://drive.google.com/file/d/17fs0Y9nfBkpVi7W5YwdGrugbqp2LPMnc/view",
+              "base_name": "אליאנס חיפה-35581-מתכונת 1",
+              "file_extension": ".docx"
+            },
+            {
+              "type": "file",
+              "name": "אמית מודיעין-35581-מתכונת 1.docx",
+              "url": "https://drive.google.com/file/d/1Tr_BKHZK-Pai-SDzMROQTcvv3ZKYnAPS/view",
+              "base_name": "אמית מודיעין-35581-מתכונת 1",
+              "file_extension": ".docx"
+            },
+            {
+              "type": "file",
+              "name": "אסיף משגב-35581-מתכונת 2 - כולל פתרון מלא",
+              "url": "https://drive.google.com/file/d/1Ov_tqwNu4YwezpJzhiOS8_o3a8j7m1Cq/view",
+              "base_name": "אסיף משגב-35581-מתכונת 2 - כולל פתרון מלא",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "ארכימדס-35581-מתכונת",
+              "url": "https://drive.google.com/file/d/18hMjRBK4bOMokSlG9ExK3bHeaTD_w-rq/view",
+              "base_name": "ארכימדס-35581-מתכונת",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "ארכימדס-35581-פתרון מלא",
+              "url": "https://drive.google.com/file/d/1XfzPa8fjIzWCuK-6A4yySqZmtOdGaIKv/view",
+              "base_name": "ארכימדס-35581-פתרון מלא",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "בגין ראש העין-35581-מבחן מסכם",
+              "url": "https://drive.google.com/file/d/1Yq07nS_hpCHHbL6MaaCJg-h7Ih7DmB9L/view",
+              "base_name": "בגין ראש העין-35581-מבחן מסכם",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "בית וגן-35581-מתכונת 2 מועד ב",
+              "url": "https://drive.google.com/file/d/1zPyzjHpA1odIBvKiYoeGn6IydDtBUkzz/view",
+              "base_name": "בית וגן-35581-מתכונת 2 מועד ב",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "בני עקיבא גבעת שמואל-35581-מתכונת 1",
+              "url": "https://drive.google.com/file/d/1I3gnxQCbBBGlXumXQNbdCyoCHn9H0CxK/view",
+              "base_name": "בני עקיבא גבעת שמואל-35581-מתכונת 1",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "בר אילן-35581-מתכונת 1 פתרון מלא",
+              "url": "https://drive.google.com/file/d/1CQUzIfSI8yoeWl8ZUsZMstJoOH3vsDVg/view",
+              "base_name": "בר אילן-35581-מתכונת 1 פתרון מלא",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "בר אילן-35581-מתכונת 1",
+              "url": "https://drive.google.com/file/d/1MIzP8LkYOH7oRqxZI__SDXPLKi6IYvSx/view",
+              "base_name": "בר אילן-35581-מתכונת 1",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "בר אילן-35581-מתכונת 2 פתרון מלא",
+              "url": "https://drive.google.com/file/d/1uj0CzHlEVmDowegwccsoVbOQ4BqsvTAR/view",
+              "base_name": "בר אילן-35581-מתכונת 2 פתרון מלא",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "בר אילן-35581-מתכונת 2",
+              "url": "https://drive.google.com/file/d/1w5sFbPmxppUje1XiflFtE22bg_0ycnyj/view",
+              "base_name": "בר אילן-35581-מתכונת 2",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "בר אילן-35581-מתכונת 3 פתרון מלא",
+              "url": "https://drive.google.com/file/d/11gbes8kcVHB3wmbF3jamNzKoNyLhUMMW/view",
+              "base_name": "בר אילן-35581-מתכונת 3 פתרון מלא",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "בר אילן-35581-מתכונת 3",
+              "url": "https://drive.google.com/file/d/16B_q8phOSoQXW6Y54eDVqYqassPygL4G/view",
+              "base_name": "בר אילן-35581-מתכונת 3",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "גימנסיה דרכא קרית מלאכי-35581-מתכונת 2",
+              "url": "https://drive.google.com/file/d/1Or-g_0cZhqOymr__4nmDRmcfUKUfc5qo/view",
+              "base_name": "גימנסיה דרכא קרית מלאכי-35581-מתכונת 2",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "גימנסיה הרצליה-35581-מתכונת 1",
+              "url": "https://drive.google.com/file/d/1h7mP6pnOSn6xK9bx3c7SXO5MyrkJ0rrk/view",
+              "base_name": "גימנסיה הרצליה-35581-מתכונת 1",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "דה שליט-35581-מתכונת 1",
+              "url": "https://drive.google.com/file/d/1LVDuJwPGnJkDgokrneJDlh8iIVpm8JhO/view",
+              "base_name": "דה שליט-35581-מתכונת 1",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "הדרים הוד השרון-35581-מבחן מסכם",
+              "url": "https://drive.google.com/file/d/1lP6Ln95ovSNWaWDFLU7INoogViJzYdpi/view",
+              "base_name": "הדרים הוד השרון-35581-מבחן מסכם",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "היובל הרצליה-35581-מתכונת 1",
+              "url": "https://drive.google.com/file/d/1plUnxna25YEvrkcvLM7eMGmaRzoOanOu/view",
+              "base_name": "היובל הרצליה-35581-מתכונת 1",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "הימלפרב-35581-מתכונת 1",
+              "url": "https://drive.google.com/file/d/1wJ3v9Td-5F_Kyl7GE1NGtttbF0ogZLA_/view",
+              "base_name": "הימלפרב-35581-מתכונת 1",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "הכפר הירוק -35581-מתכונת 1.docx",
+              "url": "https://drive.google.com/file/d/1Uv_X-5exh-0WIin4tVZUS2517WTQBD0A/view",
+              "base_name": "הכפר הירוק -35581-מתכונת 1",
+              "file_extension": ".docx"
+            },
+            {
+              "type": "file",
+              "name": "הר וגיא-35581-מתכונת 2",
+              "url": "https://drive.google.com/file/d/1yVrgexa8VTaa9YGXUGVtJLbTC7eWnOob/view",
+              "base_name": "הר וגיא-35581-מתכונת 2",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "הראשונים הרצליה-35581-מתכונת 1 כולל פתרון מלא",
+              "url": "https://drive.google.com/file/d/1nNKw4DCh_oTH4nnlrt-_6jGHPX-7ItTB/view",
+              "base_name": "הראשונים הרצליה-35581-מתכונת 1 כולל פתרון מלא",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "הראשונים הרצליה-35581-מתכונת 2",
+              "url": "https://drive.google.com/file/d/1aVGhYFA16ZIc7GkGsajWPobQxepGsRL8/view",
+              "base_name": "הראשונים הרצליה-35581-מתכונת 2",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "הריאלי חיפה-35581-מבחן מסכם",
+              "url": "https://drive.google.com/file/d/1o030BmGyKTPO7-iAIUb3dapmZZBnTCPY/view",
+              "base_name": "הריאלי חיפה-35581-מבחן מסכם",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "השקמים הוד השרון-35581-מתכונת 1",
+              "url": "https://drive.google.com/file/d/1DkUDfo9EdYXgLPkhnhaMdRhQlFRtT-4J/view",
+              "base_name": "השקמים הוד השרון-35581-מתכונת 1",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "יגאל אלון ראשון לציון-35581-מתכונת 2 כולל תשובות",
+              "url": "https://drive.google.com/file/d/1EqwkQlSXym0b_0txgGLLSFYXkrZVpQyn/view",
+              "base_name": "יגאל אלון ראשון לציון-35581-מתכונת 2 כולל תשובות",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "כרמל זבולון-35581-מתכונת 1",
+              "url": "https://drive.google.com/file/d/14jFZyx80GFQrOlL6XbFG04Es8IdweFOj/view",
+              "base_name": "כרמל זבולון-35581-מתכונת 1",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "כרמל זבולון-35581-תשובות סופיות.jpg",
+              "url": "https://drive.google.com/file/d/1sqOBrYCaaMaol-0UF6OsV5AKPuscOpcE/view",
+              "base_name": "כרמל זבולון-35581-תשובות סופיות",
+              "file_extension": ".jpg"
+            },
+            {
+              "type": "file",
+              "name": "ליאו באק חיפה-35581-מתכונת 1 מועד מיוחד",
+              "url": "https://drive.google.com/file/d/1Zq7azLSz7Fbcdo4zs0jCRPHv_HLy2JTj/view",
+              "base_name": "ליאו באק חיפה-35581-מתכונת 1 מועד מיוחד",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "ליאו באק חיפה-35581-מתכונת 1",
+              "url": "https://drive.google.com/file/d/18Ztgu5arVjWyPrES6pHIuwDehKCb4xpR/view",
+              "base_name": "ליאו באק חיפה-35581-מתכונת 1",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "לידה ירושלים-35581-מתכונת 1- כולל תשובות.docx",
+              "url": "https://drive.google.com/file/d/1xmTDvy0tgZFJ7HT4mo5nJs2Do0iMMNc7/view",
+              "base_name": "לידה ירושלים-35581-מתכונת 1- כולל תשובות",
+              "file_extension": ".docx"
+            },
+            {
+              "type": "file",
+              "name": "לידה ירושלים-35581-מתכונת 1-פתרון מלא",
+              "url": "https://drive.google.com/file/d/1gZiMOHXZUkZj6mleHMOa97Zahaofp7Bz/view",
+              "base_name": "לידה ירושלים-35581-מתכונת 1-פתרון מלא",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "מטרו ווסט רעננה-35581-מתכונת 1 כולל פתרון מלא",
+              "url": "https://drive.google.com/file/d/1blaOqPdv2QPsqSeU0iiWb8d63LXkNCF6/view",
+              "base_name": "מטרו ווסט רעננה-35581-מתכונת 1 כולל פתרון מלא",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "מטרו ווסט רעננה-35581-מתכונת 2 כולל פתרון מלא",
+              "url": "https://drive.google.com/file/d/1adASy66g4fEOGZEzlrj9hOgNxdjb2Hwv/view",
+              "base_name": "מטרו ווסט רעננה-35581-מתכונת 2 כולל פתרון מלא",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "נועם בנים-35581-מתכונת 1",
+              "url": "https://drive.google.com/file/d/1w9vqQv4EmEWXKUE4C_PGp8k3Mlf2lpMn/view",
+              "base_name": "נועם בנים-35581-מתכונת 1",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "עירוני ה תל אביב-35581 -מתכונת 1",
+              "url": "https://drive.google.com/file/d/1WDVBEI-34LvPNOUzvlDpgWuvQo33yfHj/view",
+              "base_name": "עירוני ה תל אביב-35581 -מתכונת 1",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "עירוני ה_ תל אביב-35581-מתכונת 2",
+              "url": "https://drive.google.com/file/d/1438VA5SKzSCRM4pgihiF-YQd-yGPFT_o/view",
+              "base_name": "עירוני ה_ תל אביב-35581-מתכונת 2",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "עתיד תיכון למדעים לוד-35581-מתכונת 1 כולל פתרון מלא",
+              "url": "https://drive.google.com/file/d/1Hw3_8PjKNEtbQRRgTHCbNW0OwD-VWW9O/view",
+              "base_name": "עתיד תיכון למדעים לוד-35581-מתכונת 1 כולל פתרון מלא",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "צביה אלישיב לוד-35581-מתכונת 2 כולל תשובות",
+              "url": "https://drive.google.com/file/d/1c0yLmNgGDcONXE0rQmfod4evZIpqTMk-/view",
+              "base_name": "צביה אלישיב לוד-35581-מתכונת 2 כולל תשובות",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "קורצ_ק באר שבע-35581-מתכונת 1",
+              "url": "https://drive.google.com/file/d/1nxpxkdEN2dKF4waM0Glq2cdeARQCE5QR/view",
+              "base_name": "קורצ_ק באר שבע-35581-מתכונת 1",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "קורצ_ק באר שבע-35581-מתכונת 2",
+              "url": "https://drive.google.com/file/d/1zV4bgH2pAVGVWYiezoQiLH8LFFxHT8aB/view",
+              "base_name": "קורצ_ק באר שבע-35581-מתכונת 2",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "רוטברג רמת השרון-35581-מתכונת 1",
+              "url": "https://drive.google.com/file/d/1drHXlRj_vGTzVd1MT_G2h1o7TZBWfis3/view",
+              "base_name": "רוטברג רמת השרון-35581-מתכונת 1",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "ריאלית ראשון לציון-35581-מתכונת 1",
+              "url": "https://drive.google.com/file/d/1bp7KwdRzQctvX1MWt7YgAWUs7RGYHr_s/view",
+              "base_name": "ריאלית ראשון לציון-35581-מתכונת 1",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "ריאלית ראשון לציון-35581-מתכונת 2",
+              "url": "https://drive.google.com/file/d/1c-IbfVUFBNayckeIZhgSxIw4oeHQbiI_/view",
+              "base_name": "ריאלית ראשון לציון-35581-מתכונת 2",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "רמת הנגב-35581-מתכונת 1 עם תשובות.docx",
+              "url": "https://drive.google.com/file/d/1Xb5kckP_rOJRR4sOFnP2i84Nx-b3OEqB/view",
+              "base_name": "רמת הנגב-35581-מתכונת 1 עם תשובות",
+              "file_extension": ".docx"
+            },
+            {
+              "type": "file",
+              "name": "רמת הנגב-35581-מתכונת 2 עם תשובות.docx",
+              "url": "https://drive.google.com/file/d/1iiSKIN7FLsXGqncUZEiY1JEJSnDkloMJ/view",
+              "base_name": "רמת הנגב-35581-מתכונת 2 עם תשובות",
+              "file_extension": ".docx"
+            },
+            {
+              "type": "file",
+              "name": "רמת הנגב-35581-מתכונת 3 עם תשובות.docx",
+              "url": "https://drive.google.com/file/d/1LSeXBQg-2IfLir2Y7UUEZPYZvQgmz_85/view",
+              "base_name": "רמת הנגב-35581-מתכונת 3 עם תשובות",
+              "file_extension": ".docx"
+            },
+            {
+              "type": "file",
+              "name": "רמת הנגב-35581-מתכונת 4 עם תשובות.docx",
+              "url": "https://drive.google.com/file/d/1BR4ulUSHzCk6Ppd5IcESp9GCBLqz3MMr/view",
+              "base_name": "רמת הנגב-35581-מתכונת 4 עם תשובות",
+              "file_extension": ".docx"
+            },
+            {
+              "type": "file",
+              "name": "תיכון לא ידוע-35581-מתכונת 1",
+              "url": "https://drive.google.com/file/d/1pwORkp8jQHAXiPAoenHXDL64PAUDM3I6/view",
+              "base_name": "תיכון לא ידוע-35581-מתכונת 1",
+              "file_extension": ".pdf"
+            }
+          ],
+          "lesson_json": {}
+        },
+        {
+          "name": "10. אוסטרובסקי ואפי כהן",
+          "desc": "<p>מבחנים עולים ברמת הקושי, כוללים גם מחוון ופתרונות מלאים</p>",
+          "id": "10-6",
+          "content": [
+            {
+              "type": "file",
+              "name": "1. מבחן ראשון 5",
+              "url": "https://drive.google.com/file/d/1JgrhMrj-7l0NxodVeamW9TdxtKIg3IFz/view",
+              "base_name": "1. מבחן ראשון 5",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "1. מבחן שני יא 5",
+              "url": "https://drive.google.com/file/d/186HqyQDf_CIVjnkRHfjuxfaR1RvCthgL/view",
+              "base_name": "1. מבחן שני יא 5",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "1. פתרון ומחוון מבחן ראשון 5",
+              "url": "https://drive.google.com/file/d/12FL8r9agmUkjIByqbEJLfDDW3aj-RNq2/view",
+              "base_name": "1. פתרון ומחוון מבחן ראשון 5",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "2. פתרון המבחן יא 5",
+              "url": "https://drive.google.com/file/d/1Sg-U_R6lzVELHijvKSrPOBgbn99iqMUk/view",
+              "base_name": "2. פתרון המבחן יא 5",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "3. מבחן שלישי יא 5",
+              "url": "https://drive.google.com/file/d/1tRISfKj6wkqA_AU1jN1IWvgrnk2DWY73/view",
+              "base_name": "3. מבחן שלישי יא 5",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "3. פתרון מבחן שלישי יא 5",
+              "url": "https://drive.google.com/file/d/14zE0qcj-sd4HidoUw98q51e-x_xgzLTg/view",
+              "base_name": "3. פתרון מבחן שלישי יא 5",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "4. מתכונת 1 אוסטרובסקי - פתרון",
+              "url": "https://drive.google.com/file/d/1zpH6M_mEWHbtKvJvN6nnMU7hpAeW_HLG/view",
+              "base_name": "4. מתכונת 1 אוסטרובסקי - פתרון",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "4. מתכונת 1 אוסטרובסקי",
+              "url": "https://drive.google.com/file/d/1kZoNWuuNYmjPPfOyrEJ-bq8Qbmv9OhcK/view",
+              "base_name": "4. מתכונת 1 אוסטרובסקי",
+              "file_extension": ".pdf"
             }
           ],
           "lesson_json": {}

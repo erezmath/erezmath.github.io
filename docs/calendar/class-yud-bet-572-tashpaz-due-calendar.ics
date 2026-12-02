@@ -352,8 +352,8 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ש.ב 2. אנליטית / 15. אליפסה - כיווץ הזזות
   וחיתוך
-DTSTART;VALUE=DATE:20261202
-UID:due-2-16-02-12-2026@erezmath
+DTSTART;VALUE=DATE:20261213
+UID:due-2-16-13-12-2026@erezmath
 DESCRIPTION:קישור למשימה באתר:\nhttps://erezmath.github.io/
  class-yud-bet-572-tashpaz.html#2-16
 URL:https://erezmath.github.io/class-yud-bet-572-tashpaz.html#2-16
