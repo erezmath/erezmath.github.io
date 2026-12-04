@@ -55,6 +55,13 @@
               "content": [
                 {
                   "type": "file",
+                  "name": "הערכת_קושי_בגרויות_572_גמיני.xlsx",
+                  "url": "https://drive.google.com/file/d/1unIKtxRhTBFUydoLNxP0e6dLGgHIQ9na/view",
+                  "base_name": "הערכת_קושי_בגרויות_572_גמיני",
+                  "file_extension": ".xlsx"
+                },
+                {
+                  "type": "file",
                   "name": "ריכוז בגרויות 572 אנליטית",
                   "url": "https://drive.google.com/file/d/1UcV6cgEgNxA6jk_FWU81IJkOkuTG0k8A/view",
                   "base_name": "ריכוז בגרויות 572 אנליטית",

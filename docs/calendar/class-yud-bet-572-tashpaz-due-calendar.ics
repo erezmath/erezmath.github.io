@@ -368,12 +368,20 @@ DESCRIPTION:קישור למשימה באתר:\nhttps://erezmath.github.io/
 URL:https://erezmath.github.io/class-yud-bet-572-tashpaz.html#2-17
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ש.ב 10. מבחנים ועבודות / 2. מבחן אוקטובר
-  - אנליטית מעגל וחקירת לן
-DTSTART;VALUE=DATE:20261028
-UID:due-4-2-28-10-2026@erezmath
+SUMMARY:ש.ב 9. עבודות / 1. עבודת חנוכה
+DTSTART;VALUE=DATE:20261212
+UID:due-4-1-12-12-2026@erezmath
 DESCRIPTION:קישור למשימה באתר:\nhttps://erezmath.github.io/
- class-yud-bet-572-tashpaz.html#4-2
-URL:https://erezmath.github.io/class-yud-bet-572-tashpaz.html#4-2
+ class-yud-bet-572-tashpaz.html#4-1
+URL:https://erezmath.github.io/class-yud-bet-572-tashpaz.html#4-1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ש.ב 10. מבחנים / 2. מבחן אוקטובר - אנליטי
+ ת מעגל וחקירת לן
+DTSTART;VALUE=DATE:20261028
+UID:due-5-2-28-10-2026@erezmath
+DESCRIPTION:קישור למשימה באתר:\nhttps://erezmath.github.io/
+ class-yud-bet-572-tashpaz.html#5-2
+URL:https://erezmath.github.io/class-yud-bet-572-tashpaz.html#5-2
 END:VEVENT
 END:VCALENDAR
