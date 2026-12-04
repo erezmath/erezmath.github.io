@@ -1494,9 +1494,16 @@
               "content": [
                 {
                   "type": "file",
-                  "name": "2. פתרון",
-                  "url": "https://drive.google.com/file/d/14T53lKvbEigQDAXIfsISKLhKJM3R78kk/view",
-                  "base_name": "2. פתרון",
+                  "name": "2023 - קיץ מועד ב - אנליטית אליפסה מעגל ומקומות גאומטרים פשוט",
+                  "url": "https://drive.google.com/file/d/1xq9avEqrV0D4g3Cl6h4xsG3Y0N9uHp4j/view",
+                  "base_name": "2023 - קיץ מועד ב - אנליטית אליפסה מעגל ומקומות גאומטרים פשוט",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "2025 - חורף - אנליטית פרבולה ומעגל - שאלה לא קשה",
+                  "url": "https://drive.google.com/file/d/1tuQYJoQhF2SoOw3nl7XRgiYfEtIaeuLX/view",
+                  "base_name": "2025 - חורף - אנליטית פרבולה ומעגל - שאלה לא קשה",
                   "file_extension": ".pdf"
                 }
               ],
@@ -2425,9 +2432,9 @@
                 },
                 {
                   "type": "file",
-                  "name": "2025 - חורף - אנליטית פרבולה ומעגל",
-                  "url": "https://drive.google.com/file/d/1lXBbXN_zAD_Nc2mVZ1foJ2680zOmd2vD/view",
-                  "base_name": "2025 - חורף - אנליטית פרבולה ומעגל",
+                  "name": "2025 - חורף - אנליטית פרבולה ומעגל - שאלה לא קשה",
+                  "url": "https://drive.google.com/file/d/1VFBMtNR9zdlteVMb4ejmHqt2ZlzXUzFH/view",
+                  "base_name": "2025 - חורף - אנליטית פרבולה ומעגל - שאלה לא קשה",
                   "file_extension": ".pdf"
                 },
                 {
