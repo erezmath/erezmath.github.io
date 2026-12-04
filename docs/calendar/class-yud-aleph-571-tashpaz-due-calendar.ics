@@ -253,11 +253,20 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ש.ב 10. עבודות הגשה שבועיות / 1. הגשות ש
  בועיות
-DTSTART;VALUE=DATE:20261213
-UID:due-7-1-13-12-2026@erezmath
+DTSTART;VALUE=DATE:20261022
+UID:due-7-1-22-10-2026@erezmath
 DESCRIPTION:קישור למשימה באתר:\nhttps://erezmath.github.io/
  class-yud-aleph-571-tashpaz.html#7-1
 URL:https://erezmath.github.io/class-yud-aleph-571-tashpaz.html#7-1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ש.ב 10. עבודות הגשה שבועיות / 2. עבודת ח
+ נוכה
+DTSTART;VALUE=DATE:20261212
+UID:due-7-2-12-12-2026@erezmath
+DESCRIPTION:קישור למשימה באתר:\nhttps://erezmath.github.io/
+ class-yud-aleph-571-tashpaz.html#7-2
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpaz.html#7-2
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ש.ב 11. עבודות ומבחנים / 0. עבודת הקיץ

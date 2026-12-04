@@ -1197,34 +1197,40 @@
               "url": "https://drive.google.com/file/d/1oLZGkwUeWf5pGI-_pPcEFUTa86Argnet/view",
               "base_name": "5. משפטים בגאומטריה לבגרות",
               "file_extension": ".pdf"
-            },
-            {
-              "type": "folder",
-              "name": "6. מתכונת אוסטרובסקי תשפה",
-              "content": [
-                {
-                  "type": "file",
-                  "name": "1. מתכונת 1 אוסטרובסקי תשפה",
-                  "url": "https://drive.google.com/file/d/1kHBop95ftprE0vCiu__3AAwOWl_H_45_/view",
-                  "base_name": "1. מתכונת 1 אוסטרובסקי תשפה",
-                  "file_extension": ".pdf"
-                },
-                {
-                  "type": "file",
-                  "name": "2. מתכונת 1 אוסטרובסקי תשפה - פתרון",
-                  "url": "https://drive.google.com/file/d/1uv1i7NPtubv9EKnj_OQTPc9CzzMdSqdS/view",
-                  "base_name": "2. מתכונת 1 אוסטרובסקי תשפה - פתרון",
-                  "file_extension": ".pdf"
-                }
-              ],
-              "file_extension": ""
             }
           ],
           "lesson_json": {
             "lesson_date": "11-10-2026",
-            "due_date": "13-12-2026",
-            "due_date_display": "ראשון, 13.12.2026",
+            "due_date": "22-10-2026",
+            "due_date_display": "חמישי, 22.10.2026",
             "lesson_date_display": "ראשון, 11.10.2026"
+          }
+        },
+        {
+          "name": "2. עבודת חנוכה",
+          "desc": "<p>להגשה סרוק עם camscanner עם דף שער כמו הגשות שבועיות</p>\n<p>לווטסאפ עד שבת בערב, אפשר גם לפני מתי שאתם רוצים</p>\n<hr />\n<p>2 אופציות לעבודת חנוכה:</p>\n<hr />\n<p>אופציה 1:</p>\n<p>למי שרוצה לחזור על כל הנושאים:\nלעשות את כל השאלות של המתכונת (כולל כל 4 הקצרות) למעט שאלה 3, שאלה 7 רשות - תכלס אתם מסוגלים כבר לעשות.</p>\n<hr />\n<p>אופציה 2:</p>\n<p>למי שרוצה להתמקד:\nבחרו 2 נושאים ספציפיים שאתם רוצים להשתפר בהם(לא שאלות קצרות), ותתאמנו עליהם, לדוגמא רק גאומטריה+חדוא.</p>\n<p>להתאמן מתוך שאלות בגרות שלא הגשתם.<br />\nלהגיש סה\"כ 6 שאלות לבחירתכם</p>",
+          "id": "7-2",
+          "content": [
+            {
+              "type": "file",
+              "name": "1. מתכונת 1 אוסטרובסקי תשפה",
+              "url": "https://drive.google.com/file/d/1S7MSaKEHtvedzwPH0tBewEw_Qakc6KLq/view",
+              "base_name": "1. מתכונת 1 אוסטרובסקי תשפה",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "2. מתכונת 1 אוסטרובסקי תשפה - פתרון",
+              "url": "https://drive.google.com/file/d/1J4oWBXrFP8wpQ9b1rrKGkWVKGRlVA_1o/view",
+              "base_name": "2. מתכונת 1 אוסטרובסקי תשפה - פתרון",
+              "file_extension": ".pdf"
+            }
+          ],
+          "lesson_json": {
+            "lesson_date": "04-12-2026",
+            "due_date": "12-12-2026",
+            "due_date_display": "שבת, 12.12.2026",
+            "lesson_date_display": "שישי, 04.12.2026"
           }
         }
       ]

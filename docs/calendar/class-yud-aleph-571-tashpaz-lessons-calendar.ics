@@ -259,6 +259,15 @@ DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
 URL:https://erezmath.github.io/class-yud-aleph-571-tashpaz.html#7-1
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:10. עבודות הגשה שבועיות / 2. עבודת חנוכ
+ ה
+DTSTART;VALUE=DATE:20261204
+UID:lesson-7-2-04-12-2026@erezmath
+DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
+ class-yud-aleph-571-tashpaz.html#7-2
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpaz.html#7-2
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:11. עבודות ומבחנים / 0. עבודת הקיץ
 DTSTART;VALUE=DATE:20260620
 UID:lesson-8-1-20-06-2026@erezmath
