@@ -357,6 +357,15 @@ DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
 URL:https://erezmath.github.io/class-yud-bet-572-tashpaz.html#2-17
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:2. אנליטית / 17. מקומות גאומטריים - הישר
+  והמעגל
+DTSTART;VALUE=DATE:20261213
+UID:lesson-2-18-13-12-2026@erezmath
+DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
+ class-yud-bet-572-tashpaz.html#2-18
+URL:https://erezmath.github.io/class-yud-bet-572-tashpaz.html#2-18
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:9. עבודות / 1. עבודת חנוכה
 DTSTART;VALUE=DATE:20261204
 UID:lesson-4-1-04-12-2026@erezmath

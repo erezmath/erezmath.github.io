@@ -36,6 +36,13 @@
           "content": [
             {
               "type": "file",
+              "name": "חוברת בגרויות 572 אילון פרץ - 2021-2026",
+              "url": "https://drive.google.com/file/d/1iHZ4mnTnpCe9CTj2X5mwnFDOtxzGOuuO/view",
+              "base_name": "חוברת בגרויות 572 אילון פרץ - 2021-2026",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
               "name": "חוברת בגרויות 582 2025 ממורקר",
               "url": "https://drive.google.com/file/d/1WIepP6TLVk-oAXMrIHoOT35qtwISgg0H/view",
               "base_name": "חוברת בגרויות 582 2025 ממורקר",
@@ -55,9 +62,23 @@
               "content": [
                 {
                   "type": "file",
-                  "name": "הערכת_קושי_בגרויות_572_גמיני.xlsx",
+                  "name": "הערכת קושי בגרויות 572 גמיני - אנליטית",
+                  "url": "https://drive.google.com/file/d/16Pho-tQaSM8iSAc-nwou-SK0jMpUoEyY/view",
+                  "base_name": "הערכת קושי בגרויות 572 גמיני - אנליטית",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "הערכת קושי בגרויות 572 גמיני - חקירה מעריכיות",
+                  "url": "https://drive.google.com/file/d/1JPgGrjiCKj5fGydE5YPs5XAWnY_Gw8zp/view",
+                  "base_name": "הערכת קושי בגרויות 572 גמיני - חקירה מעריכיות",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "הערכת קושי בגרויות 572 גמיני.xlsx",
                   "url": "https://drive.google.com/file/d/1unIKtxRhTBFUydoLNxP0e6dLGgHIQ9na/view",
-                  "base_name": "הערכת_קושי_בגרויות_572_גמיני",
+                  "base_name": "הערכת קושי בגרויות 572 גמיני",
                   "file_extension": ".xlsx"
                 },
                 {
@@ -268,6 +289,48 @@
                   "name": "2020 - מועד חורף - תשובות סופיות",
                   "url": "https://drive.google.com/file/d/1yTYFNjNUeRMXcgiBV21jTvhtGSsNzV6j/view",
                   "base_name": "2020 - מועד חורף - תשובות סופיות",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "2020 - קיץ מועד א - פתרון",
+                  "url": "https://drive.google.com/file/d/1WCje4_KGSEUOIwSpO4Bd5iITDdslSpUV/view",
+                  "base_name": "2020 - קיץ מועד א - פתרון",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "2020 - קיץ מועד א - שאלון",
+                  "url": "https://drive.google.com/file/d/1yjFtQBg3lOFKoc9ElpsKHMiiZxmcRD1E/view",
+                  "base_name": "2020 - קיץ מועד א - שאלון",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "2020 - קיץ מועד א - תשובות סופיות",
+                  "url": "https://drive.google.com/file/d/1ehBfKtdf98IsvpJdJXq3CzRAVwAW-m5B/view",
+                  "base_name": "2020 - קיץ מועד א - תשובות סופיות",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "2020 - קיץ מועד ב - פתרון",
+                  "url": "https://drive.google.com/file/d/1_qhp7GHE0yxJkeWBNszL-ObjwNTfQcl0/view",
+                  "base_name": "2020 - קיץ מועד ב - פתרון",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "2020 - קיץ מועד ב - שאלון",
+                  "url": "https://drive.google.com/file/d/1z3n-SF5Xg_FajsYI3hMPPsDb9Cvgd7s7/view",
+                  "base_name": "2020 - קיץ מועד ב - שאלון",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "2020 - קיץ מועד ב - תשובות סופיות",
+                  "url": "https://drive.google.com/file/d/1Aom5BgGxajhxIncz42GHcN-u6C-7oPJY/view",
+                  "base_name": "2020 - קיץ מועד ב - תשובות סופיות",
                   "file_extension": ".pdf"
                 }
               ],
