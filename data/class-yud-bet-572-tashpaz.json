@@ -837,6 +837,28 @@
             "lesson_date_display": "שני, 23.11.2026",
             "num_hours_display": 1
           }
+        },
+        {
+          "name": "25. הכנה קצרה למבחן דצמבר - דף שייצר גמיני",
+          "desc": "<p>הכנה למבחן דצמבר - שילוב של שאלות קצרות, מתאים לשעת שיעור על כל החדוא של שאלון 572</p>",
+          "id": "1-25",
+          "content": [
+            {
+              "type": "file",
+              "name": "דף_עבודה_חזרה_שאלון_572",
+              "url": "https://drive.google.com/file/d/1n-TzUubl50XPLT3VYl3HkGtBkOUpxUxM/view",
+              "base_name": "דף_עבודה_חזרה_שאלון_572",
+              "file_extension": ".pdf"
+            }
+          ],
+          "lesson_json": {
+            "lesson_date": "14-12-2026",
+            "due_date": "14-12-2026",
+            "num_hours": 1,
+            "due_date_display": "שני, 14.12.2026",
+            "lesson_date_display": "שני, 14.12.2026",
+            "num_hours_display": 1
+          }
         }
       ]
     },

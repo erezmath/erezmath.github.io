@@ -1138,7 +1138,7 @@
           }
         },
         {
-          "name": "7. בגרות 2022 מועד א - חור ופונקציה מצומצמת",
+          "name": "7. חקירת פונקציה טריגונומטרית - בגרות 2022 מועד א - חור ופונקציה מצומצמת",
           "desc": "<p>שיעור בודד - אני אפתור בכיתה בעיקר - מי שמרגיש מספיק בטוח יכול להתחיל לבד.</p>\n<p>נקודות שחשוב לשים לב - תמיד \"לשחק\" עם הפונקציה עם זהויות כדי להגיע אולי למשהו פשוט יותר. </p>\n<p>כאן - חורים ופונקציה מצומצמת, וגם איך חור משפיע על חיתוך - היה גם במבחן.</p>",
           "id": "6-7",
           "content": [
@@ -1167,9 +1167,101 @@
           }
         },
         {
-          "name": "8. חקירת פונקציות טריגונומטריות - קדם אנליזה וטרנספורמציות",
-          "desc": "<p>שרטוט בסיסי, נגזרות, ושימוש גם בזהויות</p>",
+          "name": "8. חקירת פונקציה טריגונומטרית עם פרמטרים - בני גורן וארכימדס",
+          "desc": "<p>4 שעות שיעור.</p>\n<p>חקירה ברמה כמעט בגרות - קצת מבני גורן בעיקר ארכימדס.</p>",
           "id": "6-8",
+          "content": [
+            {
+              "type": "file",
+              "name": "1. ש.ב",
+              "url": "https://drive.google.com/file/d/1Zavr224NHbbZpTYb-BgScIiwYBzasFdi/view",
+              "base_name": "1. ש.ב",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "folder",
+              "name": "2. פתרונות",
+              "content": [
+                {
+                  "type": "file",
+                  "name": "1. בני גורן ב2 עמ 231 שאלה 29",
+                  "url": "https://drive.google.com/file/d/1zuFvqinJj-nmaGuwVU36-hdH9oy3B49F/view",
+                  "base_name": "1. בני גורן ב2 עמ 231 שאלה 29",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "2. ארכימדס עמ 229 שאלה 13",
+                  "url": "https://drive.google.com/file/d/1Mr_zOtH8j2gDQzBvyYNk0tXITW65mH4g/view",
+                  "base_name": "2. ארכימדס עמ 229 שאלה 13",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "3. ארכימדס עמ 226 שאלה 6",
+                  "url": "https://drive.google.com/file/d/1ceUHJ5mf1nnJN2wNA1SrcpCYBffN5BCV/view",
+                  "base_name": "3. ארכימדס עמ 226 שאלה 6",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "4. ארכימדס עמ 230 שאלה 15",
+                  "url": "https://drive.google.com/file/d/1nU2YAuZEYEK4DSOylnlW7f5v70q7jA7a/view",
+                  "base_name": "4. ארכימדס עמ 230 שאלה 15",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "5. ארכימדס עמ 230 שאלה 16",
+                  "url": "https://drive.google.com/file/d/1QFoZz91IXbvpOZl2gkM_BYXIg47XYAIA/view",
+                  "base_name": "5. ארכימדס עמ 230 שאלה 16",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "6. בני גורן ב2 עמ 230 שאלה 27",
+                  "url": "https://drive.google.com/file/d/1wr3sTNR3L6mHhdNmps55oWMkRsk4yzip/view",
+                  "base_name": "6. בני גורן ב2 עמ 230 שאלה 27",
+                  "file_extension": ".pdf"
+                }
+              ],
+              "file_extension": ""
+            },
+            {
+              "type": "folder",
+              "name": "3. תרגילי רשות נוספים",
+              "content": [
+                {
+                  "type": "file",
+                  "name": "1. תרגילים מבני גורן",
+                  "url": "https://drive.google.com/file/d/1LbvK9WiwablCW3bJDnrRCJdY-HFnXAa7/view",
+                  "base_name": "1. תרגילים מבני גורן",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "2. תרגילים מארכימדס",
+                  "url": "https://drive.google.com/file/d/1PG1htdTrukU_X_zLGelRhlzOrXGx_PYs/view",
+                  "base_name": "2. תרגילים מארכימדס",
+                  "file_extension": ".pdf"
+                }
+              ],
+              "file_extension": ""
+            }
+          ],
+          "lesson_json": {
+            "lesson_date": "14-12-2026",
+            "due_date": "16-12-2026",
+            "num_hours": 4,
+            "due_date_display": "רביעי, 16.12.2026",
+            "lesson_date_display": "שני, 14.12.2026",
+            "num_hours_display": 4
+          }
+        },
+        {
+          "name": "9. חקירת פונקציות טריגונומטריות - קדם אנליזה וטרנספורמציות",
+          "desc": "<p>שרטוט בסיסי, נגזרות, ושימוש גם בזהויות</p>",
+          "id": "6-9",
           "content": [
             {
               "type": "file",

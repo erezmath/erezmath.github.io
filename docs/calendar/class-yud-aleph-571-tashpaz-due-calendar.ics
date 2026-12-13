@@ -251,13 +251,24 @@ DESCRIPTION:קישור למשימה באתר:\nhttps://erezmath.github.io/
 URL:https://erezmath.github.io/class-yud-aleph-571-tashpaz.html#6-6
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ש.ב 7. חדוא טריגונומטרי / 7. בגרות 2022 מו
- עד א - חור ופונקציה מצומצמת
+SUMMARY:ש.ב 7. חדוא טריגונומטרי / 7. חקירת פונק
+ ציה טריגונומטרית - בגרות 2022 מועד א - חור ו
+ פונקציה מצומצמת
 DTSTART;VALUE=DATE:20261213
 UID:due-6-7-13-12-2026@erezmath
 DESCRIPTION:קישור למשימה באתר:\nhttps://erezmath.github.io/
  class-yud-aleph-571-tashpaz.html#6-7
 URL:https://erezmath.github.io/class-yud-aleph-571-tashpaz.html#6-7
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ש.ב 7. חדוא טריגונומטרי / 8. חקירת פונק
+ ציה טריגונומטרית עם פרמטרים - בני גורן וא
+ רכימדס
+DTSTART;VALUE=DATE:20261216
+UID:due-6-8-16-12-2026@erezmath
+DESCRIPTION:קישור למשימה באתר:\nhttps://erezmath.github.io/
+ class-yud-aleph-571-tashpaz.html#6-8
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpaz.html#6-8
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ש.ב 10. עבודות הגשה שבועיות / 1. הגשות ש

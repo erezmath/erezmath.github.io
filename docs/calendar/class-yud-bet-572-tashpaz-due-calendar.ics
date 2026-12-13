@@ -222,6 +222,15 @@ DESCRIPTION:קישור למשימה באתר:\nhttps://erezmath.github.io/
 URL:https://erezmath.github.io/class-yud-bet-572-tashpaz.html#1-24
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:ש.ב 1. חדוא / 25. הכנה קצרה למבחן דצמבר - 
+ דף שייצר גמיני
+DTSTART;VALUE=DATE:20261214
+UID:due-1-25-14-12-2026@erezmath
+DESCRIPTION:קישור למשימה באתר:\nhttps://erezmath.github.io/
+ class-yud-bet-572-tashpaz.html#1-25
+URL:https://erezmath.github.io/class-yud-bet-572-tashpaz.html#1-25
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:ש.ב 2. אנליטית / 1. הנקודה - נוסחת מרחק\, 
  נוסחת אמצע קטע\, שימוש בפרמטר - ש.ב לחופשת 
  סוכות
