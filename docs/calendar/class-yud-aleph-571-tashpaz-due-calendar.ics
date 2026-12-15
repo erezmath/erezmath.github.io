@@ -271,6 +271,15 @@ DESCRIPTION:קישור למשימה באתר:\nhttps://erezmath.github.io/
 URL:https://erezmath.github.io/class-yud-aleph-571-tashpaz.html#6-8
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:ש.ב 7. חדוא טריגונומטרי / 9. חקירה מבגר
+ ויות 2022 ו-2024
+DTSTART;VALUE=DATE:20261220
+UID:due-6-9-20-12-2026@erezmath
+DESCRIPTION:קישור למשימה באתר:\nhttps://erezmath.github.io/
+ class-yud-aleph-571-tashpaz.html#6-9
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpaz.html#6-9
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:ש.ב 10. עבודות הגשה שבועיות / 1. הגשות ש
  בועיות
 DTSTART;VALUE=DATE:20261022

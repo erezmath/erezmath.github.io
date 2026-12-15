@@ -375,6 +375,15 @@ DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
 URL:https://erezmath.github.io/class-yud-bet-572-tashpaz.html#2-18
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:2. אנליטית / 18. מקומות גיאומטריים - פרב
+ ולה ואליפסה
+DTSTART;VALUE=DATE:20261216
+UID:lesson-2-19-16-12-2026@erezmath
+DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
+ class-yud-bet-572-tashpaz.html#2-19
+URL:https://erezmath.github.io/class-yud-bet-572-tashpaz.html#2-19
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:9. עבודות / 1. עבודת חנוכה
 DTSTART;VALUE=DATE:20261204
 UID:lesson-4-1-04-12-2026@erezmath

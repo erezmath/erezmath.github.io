@@ -1259,19 +1259,54 @@
           }
         },
         {
-          "name": "9. חקירת פונקציות טריגונומטריות - קדם אנליזה וטרנספורמציות",
-          "desc": "<p>שרטוט בסיסי, נגזרות, ושימוש גם בזהויות</p>",
+          "name": "9. חקירה מבגרויות 2022 ו-2024",
+          "desc": "<p>ש.ב 3 שאלות בחקירת טריגו - נתחיל בכיתה</p>",
           "id": "6-9",
           "content": [
             {
               "type": "file",
-              "name": "1. ש.ב קדם אנליזה",
-              "url": "https://drive.google.com/file/d/1rMUQakIeEnAG6bw8yIxKSyTsa4ghNxCU/view",
-              "base_name": "1. ש.ב קדם אנליזה",
+              "name": "1. ש.ב מבגרויות",
+              "url": "https://drive.google.com/file/d/1vhHtWy1gDDBs2yYxpoAZZv5tdhfa_9J1/view",
+              "base_name": "1. ש.ב מבגרויות",
               "file_extension": ".pdf"
+            },
+            {
+              "type": "folder",
+              "name": "2. פתרונות",
+              "content": [
+                {
+                  "type": "file",
+                  "name": "2022 - קיץ מועד ב - חקירה טריגונומטרית",
+                  "url": "https://drive.google.com/file/d/143wz1bffL14DunD2ETMVKis61nvEbVGe/view",
+                  "base_name": "2022 - קיץ מועד ב - חקירה טריגונומטרית",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "2024 - חורף - חקירה טריגונומטרית",
+                  "url": "https://drive.google.com/file/d/1-pioFxX-NPpPhOqUxiplVaAB6m0SPVvf/view",
+                  "base_name": "2024 - חורף - חקירה טריגונומטרית",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "2024 - קיץ מועד ב - חקירה טריגונומטרית",
+                  "url": "https://drive.google.com/file/d/1KkrzFk70stZxJOYbpANivChjwKpGfQwP/view",
+                  "base_name": "2024 - קיץ מועד ב - חקירה טריגונומטרית",
+                  "file_extension": ".pdf"
+                }
+              ],
+              "file_extension": ""
             }
           ],
-          "lesson_json": {}
+          "lesson_json": {
+            "lesson_date": "16-12-2026",
+            "due_date": "20-12-2026",
+            "num_hours": 2,
+            "due_date_display": "ראשון, 20.12.2026",
+            "lesson_date_display": "רביעי, 16.12.2026",
+            "num_hours_display": 2
+          }
         }
       ]
     },

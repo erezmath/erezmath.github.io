@@ -1456,6 +1456,41 @@
             "lesson_date_display": "ראשון, 13.12.2026",
             "num_hours_display": 2
           }
+        },
+        {
+          "name": "18. מקומות גיאומטריים - פרבולה ואליפסה",
+          "desc": "<p>מקומות גאומטריים - פרבולה ואליפסה.</p>\n<p>שיעור לא קשה בלי ש.ב כי למחרת יש מבחן במתמטיקה</p>",
+          "id": "2-19",
+          "content": [
+            {
+              "type": "file",
+              "name": "1. סיכום שיעור ופתרונות",
+              "url": "https://drive.google.com/file/d/1b9xLDN8baSJalv1Un_KEXpmHYN3BzBOo/view",
+              "base_name": "1. סיכום שיעור ופתרונות",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "2. ש.ב",
+              "url": "https://drive.google.com/file/d/1Kvykb3qcy-Z2z7SENv6B9vkIS8v35MWh/view",
+              "base_name": "2. ש.ב",
+              "file_extension": ".pdf"
+            }
+          ],
+          "lesson_json": {
+            "lesson_date": "16-12-2026",
+            "due_date": "16-12-2026",
+            "num_hours": 2,
+            "external_links": [
+              {
+                "url": "https://sites.google.com/hityash.org.il/erezmath/full-page-embed",
+                "title": "המחשה שלי של כל הפתרונות"
+              }
+            ],
+            "due_date_display": "רביעי, 16.12.2026",
+            "lesson_date_display": "רביעי, 16.12.2026",
+            "num_hours_display": 2
+          }
         }
       ]
     },
