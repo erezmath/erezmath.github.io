@@ -32,6 +32,16 @@ DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
 URL:https://erezmath.github.io/class-yud-aleph-571-tashpaz.html#1-4
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:1. אינדוקציה / 4. אינדוקציה עם סעיף ב - 
+ חישובי סכומים ומציאת פרמטרים\, ותרגול למ
+ בחן נובמבר
+DTSTART;VALUE=DATE:20261220
+UID:lesson-1-5-20-12-2026@erezmath
+DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
+ class-yud-aleph-571-tashpaz.html#1-5
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpaz.html#1-5
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:1. שאלות קצרות / 1. הצגת מבנה הבגרות וה
  גשות\, שאלות קצרות מבגרות 2022 מועד ב
 DTSTART;VALUE=DATE:20261011

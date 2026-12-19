@@ -139,6 +139,35 @@
             "lesson_date_display": "ראשון, 01.11.2026",
             "num_hours_display": 1
           }
+        },
+        {
+          "name": "4. אינדוקציה עם סעיף ב - חישובי סכומים ומציאת פרמטרים, ותרגול למבחן נובמבר",
+          "desc": "<p>תתחילו בכיתה שעה אחת, סיימו בבית</p>\n<p>ש.ב - כל סעיפי הסכומים.</p>\n<p>רשות ואימון למבחן - הוכיחו את האינדוקציה עצמה.</p>",
+          "id": "1-5",
+          "content": [
+            {
+              "type": "file",
+              "name": "1. אינדוקציה -שאלות סיכום יואל גבע",
+              "url": "https://drive.google.com/file/d/1NSFXHBJ93AmoN0xaFdiXsdCZvO4wf3eV/view",
+              "base_name": "1. אינדוקציה -שאלות סיכום יואל גבע",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "2. פתרונות תרגילי כיתה",
+              "url": "https://drive.google.com/file/d/1wdB3XeB8U3oRFjv-UCwS21LiMEHvmxRJ/view",
+              "base_name": "2. פתרונות תרגילי כיתה",
+              "file_extension": ".pdf"
+            }
+          ],
+          "lesson_json": {
+            "lesson_date": "20-12-2026",
+            "due_date": "23-12-2026",
+            "num_hours": 1,
+            "due_date_display": "רביעי, 23.12.2026",
+            "lesson_date_display": "ראשון, 20.12.2026",
+            "num_hours_display": 1
+          }
         }
       ]
     },

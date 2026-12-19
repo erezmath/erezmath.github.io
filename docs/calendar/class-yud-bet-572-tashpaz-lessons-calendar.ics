@@ -384,20 +384,30 @@ DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
 URL:https://erezmath.github.io/class-yud-bet-572-tashpaz.html#2-19
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:3. מרוכבים / 1. תצוגה אלגברית - מבוא\, הג
+ דרה\, חיבור\, חיסור\, כפל\, חזקה\, משוואות פש
+ וטות\, חילוק\, מספר צמוד
+DTSTART;VALUE=DATE:20261220
+UID:lesson-3-1-20-12-2026@erezmath
+DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
+ class-yud-bet-572-tashpaz.html#3-1
+URL:https://erezmath.github.io/class-yud-bet-572-tashpaz.html#3-1
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:9. עבודות / 1. עבודת חנוכה
 DTSTART;VALUE=DATE:20261204
-UID:lesson-4-1-04-12-2026@erezmath
+UID:lesson-5-1-04-12-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-bet-572-tashpaz.html#4-1
-URL:https://erezmath.github.io/class-yud-bet-572-tashpaz.html#4-1
+ class-yud-bet-572-tashpaz.html#5-1
+URL:https://erezmath.github.io/class-yud-bet-572-tashpaz.html#5-1
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:10. מבחנים / 2. מבחן אוקטובר - אנליטית מ
  עגל וחקירת לן
 DTSTART;VALUE=DATE:20261022
-UID:lesson-5-2-22-10-2026@erezmath
+UID:lesson-6-2-22-10-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-bet-572-tashpaz.html#5-2
-URL:https://erezmath.github.io/class-yud-bet-572-tashpaz.html#5-2
+ class-yud-bet-572-tashpaz.html#6-2
+URL:https://erezmath.github.io/class-yud-bet-572-tashpaz.html#6-2
 END:VEVENT
 END:VCALENDAR

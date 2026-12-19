@@ -7,6 +7,7 @@
   "tags": [
     "1. חדוא",
     "2. אנליטית",
+    "3. מרוכבים",
     "8. דפי נוסחאות ומשפטים",
     "9. עבודות",
     "10. מבחנים",
@@ -1495,13 +1496,55 @@
       ]
     },
     {
+      "name": "3. מרוכבים",
+      "id": "3-מרוכבים",
+      "lessons": [
+        {
+          "name": "1. תצוגה אלגברית - מבוא, הגדרה, חיבור, חיסור, כפל, חזקה, משוואות פשוטות, חילוק, מספר צמוד",
+          "desc": "<p>מרוכבים - שיעור פתיחה, אלגברית מאוד קל.</p>",
+          "id": "3-1",
+          "content": [
+            {
+              "type": "file",
+              "name": "1. סיכום",
+              "url": "https://drive.google.com/file/d/1NvA9icIz3IDGVo4jIUd7lpi8VRKbOMHI/view",
+              "base_name": "1. סיכום",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "2. ש.ב",
+              "url": "https://drive.google.com/file/d/1BfnIf1nu5COG68K4TUf6ups9QFhABuTa/view",
+              "base_name": "2. ש.ב",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "3. פתרונות",
+              "url": "https://drive.google.com/file/d/1IyqPmPPfsB6-Ah9L0Aa8RGdrQJK1DZlc/view",
+              "base_name": "3. פתרונות",
+              "file_extension": ".pdf"
+            }
+          ],
+          "lesson_json": {
+            "lesson_date": "20-12-2026",
+            "due_date": "23-12-2026",
+            "num_hours": 2,
+            "due_date_display": "רביעי, 23.12.2026",
+            "lesson_date_display": "ראשון, 20.12.2026",
+            "num_hours_display": 2
+          }
+        }
+      ]
+    },
+    {
       "name": "8. דפי נוסחאות ומשפטים",
       "id": "8-דפי-נוסחאות-ומשפטים",
       "lessons": [
         {
           "name": "1. גאומטריה",
           "desc": "",
-          "id": "3-1",
+          "id": "4-1",
           "content": [
             {
               "type": "file",
@@ -1516,7 +1559,7 @@
         {
           "name": "2. דף נוסחאות 5 יחל לבגרות",
           "desc": "",
-          "id": "3-2",
+          "id": "4-2",
           "content": [
             {
               "type": "file",
@@ -1537,7 +1580,7 @@
         {
           "name": "1. עבודת חנוכה",
           "desc": "<p>להגשה סרוק עם camscanner</p>\n<p>לווטסאפ עד שבת בערב, אפשר גם לפני מתי שאתם רוצים</p>\n<hr />\n<p>סה\"כ 4 שאלות בגרות - אחת מכל הנושאים שיהיו במבחן.</p>\n<hr />\n<p>לגבי המבחן:</p>\n<p>מאוד ממליץ להתכונן <em>הרבה</em> מהבגרויות האלו במהלך השבוע, במיוחד בנושאים שקשה לכם - כמעט את כולן, כי יש מבחן בחמישי</p>\n<p>במבחן תצטרכו לבחור 3 מתוך 4 שאלות</p>\n<p>נושאים: אנליטית פרבולה, אנליטית אליפסה, חקירת לן, חקירת אי.</p>\n<p>אני אבחר למבחן שאלה מהבגרויות האלה מאנליטית, ושאלה מהבגרויות האלה בחדוא. 2 שאלות נוספות לא אומר מאיפה אקח.</p>\n<p>אפרסם גם תרגילים נוספים בהמשך.</p>",
-          "id": "4-1",
+          "id": "5-1",
           "content": [
             {
               "type": "file",
@@ -1612,7 +1655,7 @@
         {
           "name": "1. מבחן תחילת שנה - משוואות לוגים וחקירת e",
           "desc": "",
-          "id": "5-1",
+          "id": "6-1",
           "content": [
             {
               "type": "file",
@@ -1690,7 +1733,7 @@
         {
           "name": "2. מבחן אוקטובר - אנליטית מעגל וחקירת לן",
           "desc": "",
-          "id": "5-2",
+          "id": "6-2",
           "content": [
             {
               "type": "folder",
@@ -1800,7 +1843,7 @@
         {
           "name": "0. דף נוסחאות 5 יחל לבגרות",
           "desc": "",
-          "id": "6-1",
+          "id": "7-1",
           "content": [
             {
               "type": "file",
@@ -1815,7 +1858,7 @@
         {
           "name": "1. חוברת בגרויות יואל גבע",
           "desc": "",
-          "id": "6-2",
+          "id": "7-2",
           "content": [
             {
               "type": "file",
@@ -1837,7 +1880,7 @@
         {
           "name": "3. בגרויות 572 לפי נושאים",
           "desc": "",
-          "id": "6-3",
+          "id": "7-3",
           "content": [
             {
               "type": "folder",
@@ -1950,7 +1993,7 @@
         {
           "name": "4. בגרויות ופתרונות 572 לפי שנים",
           "desc": "",
-          "id": "6-4",
+          "id": "7-4",
           "content": [
             {
               "type": "folder",
@@ -2552,7 +2595,7 @@
         {
           "name": "5. פתרונות שלי לבגרויות",
           "desc": "",
-          "id": "6-5",
+          "id": "7-5",
           "content": [
             {
               "type": "folder",
@@ -2570,6 +2613,27 @@
                   "name": "2016 - קיץ מועד א - אנליטית מעגל טרפז מרחק בין ישרים תאלס",
                   "url": "https://drive.google.com/file/d/1EuSYTF2fo9-T56vcLYTfCzNyYxkYNfkA/view",
                   "base_name": "2016 - קיץ מועד א - אנליטית מעגל טרפז מרחק בין ישרים תאלס",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "2021 - קיץ מועד ב - אנליטית פרבולה וסעיף מקומות גאומטריים קל",
+                  "url": "https://drive.google.com/file/d/13ZU8wID9y-mmnjVk5Dotz3Eh7cQFLUG6/view",
+                  "base_name": "2021 - קיץ מועד ב - אנליטית פרבולה וסעיף מקומות גאומטריים קל",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "2023 - חורף - אליפסה - נראית מפחיד, קלה ומעט אלגברה",
+                  "url": "https://drive.google.com/file/d/1yNTLAEidUpDcdmu-Jy7CE-PSexHPxw6Q/view",
+                  "base_name": "2023 - חורף - אליפסה - נראית מפחיד, קלה ומעט אלגברה",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "2023 - קיץ מועד א - אנליטית אליפסה ופרבולה משולב",
+                  "url": "https://drive.google.com/file/d/1Fk6NhwOFQ6OvKyFQaaE83Nswanqsy3lI/view",
+                  "base_name": "2023 - קיץ מועד א - אנליטית אליפסה ופרבולה משולב",
                   "file_extension": ".pdf"
                 },
                 {
@@ -2614,6 +2678,13 @@
               "type": "folder",
               "name": "חקירה לוג",
               "content": [
+                {
+                  "type": "file",
+                  "name": "2021 - קיץ מועד א - חקירה לן - סעיף חשיבה טרנספורמציית לן",
+                  "url": "https://drive.google.com/file/d/1LUK6j2a34hUuj_4LqXeQYO2nyCjLHZSa/view",
+                  "base_name": "2021 - קיץ מועד א - חקירה לן - סעיף חשיבה טרנספורמציית לן",
+                  "file_extension": ".pdf"
+                },
                 {
                   "type": "file",
                   "name": "2024 - חורף - חקירה לן - שאלה מאוד מאתגרת בגלל התחלה לא שגרתית",
@@ -2682,6 +2753,13 @@
                   "name": "2022 - חורף - חקירה מעריכית - עוד לא פתרתי, לכיתה - מציאת פרמטר",
                   "url": "https://drive.google.com/file/d/1Z_UCQ7HeadX51goxjPpkvY9b0oEfNHnt/view",
                   "base_name": "2022 - חורף - חקירה מעריכית - עוד לא פתרתי, לכיתה - מציאת פרמטר",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "2024 - חורף - חקירה מעריכית - חקירת 2 פונקציות טכני, וסעיפי חשיבה אינטגרלים",
+                  "url": "https://drive.google.com/file/d/13FHS6xmec36o0SIEeGaTzKu_eZjXI_5-/view",
+                  "base_name": "2024 - חורף - חקירה מעריכית - חקירת 2 פונקציות טכני, וסעיפי חשיבה אינטגרלים",
                   "file_extension": ".pdf"
                 },
                 {
@@ -2763,7 +2841,7 @@
         {
           "name": "6. מפות חשיבה - יובל אמיתי",
           "desc": "",
-          "id": "6-6",
+          "id": "7-6",
           "content": [
             {
               "type": "file",
@@ -2882,7 +2960,7 @@
         {
           "name": "4. מתכונות בתי ספר - תשפו",
           "desc": "",
-          "id": "7-1",
+          "id": "8-1",
           "content": [
             {
               "type": "file",
@@ -2995,7 +3073,7 @@
         {
           "name": "5 מתכונות בתי ספר - תשפה",
           "desc": "",
-          "id": "7-2",
+          "id": "8-2",
           "content": [
             {
               "type": "folder",
@@ -3269,7 +3347,7 @@
         {
           "name": "6. מתכונות בתי ספר - תשפד",
           "desc": "",
-          "id": "7-3",
+          "id": "8-3",
           "content": [
             {
               "type": "folder",
@@ -3697,7 +3775,7 @@
         {
           "name": "7. מתכונות בתי ספר - תשפג 582",
           "desc": "",
-          "id": "7-4",
+          "id": "8-4",
           "content": [
             {
               "type": "file",
@@ -3943,7 +4021,7 @@
         {
           "name": "10. מריאן גול ארכימדס",
           "desc": "",
-          "id": "7-5",
+          "id": "8-5",
           "content": [
             {
               "type": "folder",
@@ -4090,7 +4168,7 @@
         {
           "name": "תרגול ארכימדס",
           "desc": "",
-          "id": "8-1",
+          "id": "9-1",
           "content": [
             {
               "type": "file",
