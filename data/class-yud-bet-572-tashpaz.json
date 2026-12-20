@@ -1534,6 +1534,35 @@
             "lesson_date_display": "ראשון, 20.12.2026",
             "num_hours_display": 2
           }
+        },
+        {
+          "name": "2. תצוגה אלגברית - המשך המספר המרוכב וקצת תרגול אלגברי",
+          "desc": "<p>מתקדם קצת - שעה בודדת, הרבה לא היו בשיעור הקודם אז נותן להדביק את הפער.</p>",
+          "id": "3-2",
+          "content": [
+            {
+              "type": "file",
+              "name": "1. סיכום שיעור",
+              "url": "https://drive.google.com/file/d/18LqsyCPMb0Nml87VTz01HZEQFdHWN968/view",
+              "base_name": "1. סיכום שיעור",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "2. ש.ב נוספים",
+              "url": "https://drive.google.com/file/d/16Zl8BsL_01WBbLHVoVr5iM5auhVOHNe6/view",
+              "base_name": "2. ש.ב נוספים",
+              "file_extension": ".pdf"
+            }
+          ],
+          "lesson_json": {
+            "lesson_date": "21-12-2026",
+            "due_date": "23-12-2026",
+            "num_hours": 1,
+            "due_date_display": "רביעי, 23.12.2026",
+            "lesson_date_display": "שני, 21.12.2026",
+            "num_hours_display": 1
+          }
         }
       ]
     },

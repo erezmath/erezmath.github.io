@@ -394,6 +394,15 @@ DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
 URL:https://erezmath.github.io/class-yud-bet-572-tashpaz.html#3-1
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:3. מרוכבים / 2. תצוגה אלגברית - המשך המס
+ פר המרוכב וקצת תרגול אלגברי
+DTSTART;VALUE=DATE:20261221
+UID:lesson-3-2-21-12-2026@erezmath
+DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
+ class-yud-bet-572-tashpaz.html#3-2
+URL:https://erezmath.github.io/class-yud-bet-572-tashpaz.html#3-2
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:9. עבודות / 1. עבודת חנוכה
 DTSTART;VALUE=DATE:20261204
 UID:lesson-5-1-04-12-2026@erezmath

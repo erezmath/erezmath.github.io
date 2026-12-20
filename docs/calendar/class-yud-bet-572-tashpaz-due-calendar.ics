@@ -405,6 +405,15 @@ DESCRIPTION:קישור למשימה באתר:\nhttps://erezmath.github.io/
 URL:https://erezmath.github.io/class-yud-bet-572-tashpaz.html#3-1
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:ש.ב 3. מרוכבים / 2. תצוגה אלגברית - המשך 
+ המספר המרוכב וקצת תרגול אלגברי
+DTSTART;VALUE=DATE:20261223
+UID:due-3-2-23-12-2026@erezmath
+DESCRIPTION:קישור למשימה באתר:\nhttps://erezmath.github.io/
+ class-yud-bet-572-tashpaz.html#3-2
+URL:https://erezmath.github.io/class-yud-bet-572-tashpaz.html#3-2
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:ש.ב 9. עבודות / 1. עבודת חנוכה
 DTSTART;VALUE=DATE:20261212
 UID:due-5-1-12-12-2026@erezmath

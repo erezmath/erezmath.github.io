@@ -1980,9 +1980,16 @@
                 },
                 {
                   "type": "file",
-                  "name": "2019 - חורף - חקירה טריגונומטרית",
+                  "name": "2018 - חורף - חקירה טריגונומטרית - הזזות זהויות ואינטגרל פונקציה אי זוגית",
+                  "url": "https://drive.google.com/file/d/11pxLSsX7w9lfW8ughTlZ45aL7nlD-sCN/view",
+                  "base_name": "2018 - חורף - חקירה טריגונומטרית - הזזות זהויות ואינטגרל פונקציה אי זוגית",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "2019 - חורף - חקירה טריגונומטרית - הזזות ואינטגרל הזזה",
                   "url": "https://drive.google.com/file/d/1Vl3s4CjRAAec36Si77VgUb51cchyy3Nf/view",
-                  "base_name": "2019 - חורף - חקירה טריגונומטרית",
+                  "base_name": "2019 - חורף - חקירה טריגונומטרית - הזזות ואינטגרל הזזה",
                   "file_extension": ".pdf"
                 },
                 {
@@ -2015,16 +2022,23 @@
                 },
                 {
                   "type": "file",
-                  "name": "2024 - חורף - חקירה טריגונומטרית",
-                  "url": "https://drive.google.com/file/d/15tJa5wVZfAH4d_vLX7ak0ChICOhkyv7y/view",
-                  "base_name": "2024 - חורף - חקירה טריגונומטרית",
+                  "name": "2023 - חורף - חקירה טריגונומטרית - שרטוט ללא נגזרת, אינטגרל פשוט",
+                  "url": "https://drive.google.com/file/d/1vgTwfC9RGYHERlSKrjYOmUd-HjHINHD5/view",
+                  "base_name": "2023 - חורף - חקירה טריגונומטרית - שרטוט ללא נגזרת, אינטגרל פשוט",
                   "file_extension": ".pdf"
                 },
                 {
                   "type": "file",
-                  "name": "2024 - קיץ מועד ב - חקירה טריגונומטרית",
+                  "name": "2024 - חורף - חקירה טריגונומטרית - אינטגרל אי שוויון תלוי קעירות",
+                  "url": "https://drive.google.com/file/d/15tJa5wVZfAH4d_vLX7ak0ChICOhkyv7y/view",
+                  "base_name": "2024 - חורף - חקירה טריגונומטרית - אינטגרל אי שוויון תלוי קעירות",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "2024 - קיץ מועד ב - חקירה טריגונומטרית - סעיף חשיבה מעניין באמצע",
                   "url": "https://drive.google.com/file/d/1apJLN0d6bCvrb1dR3rhgC0IUSyBksGW9/view",
-                  "base_name": "2024 - קיץ מועד ב - חקירה טריגונומטרית",
+                  "base_name": "2024 - קיץ מועד ב - חקירה טריגונומטרית - סעיף חשיבה מעניין באמצע",
                   "file_extension": ".pdf"
                 }
               ],
