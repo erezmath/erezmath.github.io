@@ -1,0 +1,2812 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>20 תרגילים ופתרונות להשוואת שטחים ללא אינטגרלים – שאלון 571</title>
+
+  <!-- פונט עברי נקי וקריא -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- הגדרות MathJax 3 לרינדור SVG חד וחלק בהדפסה וב-PDF -->
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['$$', '$$']]
+      },
+      svg: {
+        fontCache: 'none'
+      },
+      startup: {
+        typeset: true
+      }
+    };
+  </script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+
+  <style>
+    :root {
+      --bg: #ffffff;
+      --ink: #0f172a;
+      --ink-muted: #475569;
+      --border: #cbd5e1;
+      --border-soft: #e2e8f0;
+      --s1-fill: rgba(37, 99, 235, 0.22);
+      --s1-stroke: #1d4ed8;
+      --s2-fill: rgba(220, 38, 38, 0.20);
+      --s2-stroke: #b91c1c;
+      --s3-fill: rgba(22, 163, 74, 0.20);
+      --s3-stroke: #15803d;
+      --s4-fill: rgba(126, 34, 206, 0.18);
+      --s4-stroke: #7e22ce;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: 'Heebo', Arial, Helvetica, sans-serif;
+      font-size: 16.5px;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page-wrapper {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 28px 20px 60px;
+    }
+
+    /* כותרת המסמך */
+    header.doc-header {
+      border-bottom: 2px solid #0f172a;
+      padding-bottom: 18px;
+      margin-bottom: 24px;
+    }
+
+    .doc-badge {
+      display: inline-block;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #1d4ed8;
+      border: 1.5px solid #1d4ed8;
+      border-radius: 6px;
+      padding: 2px 10px;
+      margin-bottom: 10px;
+    }
+
+    h1.doc-title {
+      font-size: 1.95rem;
+      font-weight: 800;
+      margin: 0 0 8px;
+      line-height: 1.3;
+      color: #0f172a;
+    }
+
+    .doc-subtitle {
+      margin: 0 0 8px;
+      color: var(--ink-muted);
+      font-size: 1rem;
+    }
+
+    .doc-credit {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin-top: 6px;
+    }
+
+    /* בידוד נוסחאות LTR כדי שהמינוס והמספרים יוצגו תמיד נכון */
+    .math-ltr, mjx-container {
+      direction: ltr;
+      unicode-bidi: isolate;
+    }
+    mjx-container[display="true"] {
+      display: block !important;
+      text-align: center !important;
+      margin: 12px 0 !important;
+      overflow-x: auto;
+    }
+    mjx-container:not([display="true"]) {
+      display: inline-block !important;
+      margin: 0 2px;
+      vertical-align: middle;
+    }
+
+    /* סרגל בקרה (מוסתר בהדפסה) */
+    .controls-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 16px;
+      margin-bottom: 26px;
+      background: #f8fafc;
+    }
+
+    .filter-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .filter-label {
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+      margin-left: 6px;
+    }
+
+    button.ctrl-btn {
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--ink);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    button.ctrl-btn:hover {
+      border-color: #64748b;
+      background: #f1f5f9;
+    }
+
+    button.ctrl-btn.active {
+      background: #0f172a;
+      color: #ffffff;
+      border-color: #0f172a;
+    }
+
+    button.ctrl-btn.primary {
+      background: #1d4ed8;
+      color: #ffffff;
+      border-color: #1d4ed8;
+    }
+
+    button.ctrl-btn.primary:hover {
+      background: #1e40af;
+    }
+
+    button.ctrl-btn.success {
+      background: #15803d;
+      color: #ffffff;
+      border-color: #15803d;
+    }
+
+    button.ctrl-btn.success:hover {
+      background: #166534;
+    }
+
+    .actions-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    /* כותרות חלקים */
+    section.part-section {
+      margin-bottom: 34px;
+    }
+
+    h2.part-title {
+      font-size: 1.38rem;
+      font-weight: 800;
+      color: #0f172a;
+      border-right: 5px solid #1d4ed8;
+      padding: 4px 14px 4px 0;
+      margin: 26px 0 18px;
+      background: #ffffff;
+    }
+
+    /* כרטיס תרגיל */
+    article.ex-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px 22px;
+      margin-bottom: 22px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .ex-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      border-bottom: 1px solid var(--border-soft);
+      padding-bottom: 10px;
+      margin-bottom: 14px;
+    }
+
+    .ex-title {
+      font-size: 1.18rem;
+      font-weight: 800;
+      color: #0f172a;
+      margin: 0;
+    }
+
+    .ex-num {
+      display: inline-block;
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 0.9rem;
+      font-weight: 700;
+      padding: 2px 10px;
+      border-radius: 6px;
+      margin-left: 8px;
+    }
+
+    button.toggle-sol-btn {
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--ink-muted);
+      cursor: pointer;
+    }
+
+    button.toggle-sol-btn:hover {
+      background: #f1f5f9;
+      color: #0f172a;
+    }
+
+    .ex-problem {
+      margin-bottom: 14px;
+      font-size: 1rem;
+    }
+
+    .ex-problem ul {
+      margin: 6px 0 6px;
+      padding-right: 22px;
+    }
+
+    .ex-solution {
+      border-top: 1px dashed var(--border);
+      padding-top: 14px;
+      margin-top: 12px;
+    }
+
+    .ex-solution.collapsed {
+      display: none;
+    }
+
+    .sol-badge {
+      display: inline-block;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: #15803d;
+      border: 1.5px solid #15803d;
+      border-radius: 5px;
+      padding: 1px 9px;
+      margin-bottom: 8px;
+    }
+
+    .sol-steps {
+      margin: 6px 0 10px;
+      padding-right: 22px;
+    }
+
+    .sol-steps li {
+      margin-bottom: 6px;
+    }
+
+    .sol-conclusion {
+      display: inline-block;
+      margin-top: 6px;
+      padding: 5px 12px;
+      border: 1.5px solid #0f172a;
+      border-radius: 6px;
+      font-weight: 700;
+      background: #f8fafc;
+    }
+
+    /* אזור שרטוטים */
+    .graphs-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      justify-content: center;
+      margin: 16px 0 6px;
+    }
+
+    .graph-box {
+      flex: 1 1 320px;
+      max-width: 560px;
+      border: 1px solid var(--border-soft);
+      border-radius: 8px;
+      padding: 10px 10px 8px;
+      background: #ffffff;
+      text-align: center;
+    }
+
+    .graphs-row.triple .graph-box {
+      flex: 1 1 260px;
+      max-width: 310px;
+    }
+
+    .graph-caption {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: #334155;
+      margin-bottom: 4px;
+    }
+
+    .graph-box svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+
+    .problem-graphs-row {
+      margin: 14px 0 4px;
+    }
+
+    .problem-graph-box {
+      max-width: 440px;
+      padding: 8px 10px 6px;
+      border-color: var(--border-soft);
+    }
+
+    .graph-legend {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px 16px;
+      margin-top: 6px;
+      font-size: 0.82rem;
+      color: #334155;
+      padding-top: 6px;
+      border-top: 1px solid #f1f5f9;
+    }
+
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .legend-swatch {
+      width: 14px;
+      height: 10px;
+      border-radius: 2px;
+      display: inline-block;
+    }
+
+    /* סליידר אינטראקטיבי לתרגיל 20 */
+    .interactive-lab {
+      margin-top: 18px;
+      padding: 16px;
+      border: 1.5px solid #1d4ed8;
+      border-radius: 10px;
+      background: #f8fafc;
+    }
+
+    .lab-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .lab-title {
+      font-weight: 800;
+      font-size: 1rem;
+      color: #1d4ed8;
+    }
+
+    .slider-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .slider-wrap input[type="range"] {
+      width: 220px;
+      direction: ltr;
+      cursor: pointer;
+    }
+
+    .lab-status {
+      font-weight: 800;
+      padding: 4px 12px;
+      border-radius: 6px;
+      border: 1.5px solid #0f172a;
+      background: #ffffff;
+      font-size: 0.95rem;
+    }
+
+    footer.doc-footer {
+      border-top: 1.5px solid var(--border);
+      margin-top: 34px;
+      padding-top: 14px;
+      text-align: center;
+      color: var(--ink-muted);
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+
+    /* התאמה מלאה להדפסה ול-PDF (שאלות בלבד / שאלות ופתרונות) */
+    @page {
+      size: A4;
+      margin: 12mm 13mm;
+    }
+
+    @media print {
+      body {
+        font-size: 11pt;
+        line-height: 1.5;
+        background: #ffffff !important;
+      }
+      .page-wrapper {
+        max-width: 100%;
+        padding: 0;
+        margin: 0;
+        display: block !important;
+      }
+      section.part-section {
+        display: block;
+        margin-bottom: 16px;
+      }
+      header.doc-header {
+        padding-bottom: 10px;
+        margin-bottom: 14px;
+        break-after: avoid !important;
+        page-break-after: avoid !important;
+      }
+      h1.doc-title {
+        font-size: 1.45rem;
+        margin-bottom: 4px;
+      }
+      .doc-subtitle {
+        font-size: 0.9rem;
+        margin-bottom: 4px;
+      }
+      .no-print,
+      .controls-bar,
+      .toggle-sol-btn,
+      .interactive-lab {
+        display: none !important;
+      }
+      h2.part-title {
+        font-size: 1.18rem;
+        margin: 14px 0 10px;
+        break-after: avoid !important;
+        page-break-after: avoid !important;
+      }
+      article.ex-card {
+        display: block !important;
+        border: 1px solid #94a3b8;
+        padding: 12px 15px;
+        margin-bottom: 12px;
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
+      }
+      .ex-header {
+        padding-bottom: 6px;
+        margin-bottom: 8px;
+        break-after: avoid !important;
+        page-break-after: avoid !important;
+      }
+      .ex-problem {
+        margin-bottom: 8px;
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
+      }
+      .graphs-row,
+      .graph-box,
+      .sol-conclusion {
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
+      }
+      .graphs-row {
+        margin: 8px 0 2px;
+        gap: 10px;
+      }
+      .graph-box {
+        border: 1px solid #cbd5e1;
+        padding: 6px 8px 4px;
+      }
+      .problem-graph-box {
+        max-width: 340px;
+      }
+      .problem-graph-box svg {
+        max-height: 165px;
+        width: auto;
+        max-width: 100%;
+      }
+      .graph-box svg {
+        max-height: 185px;
+        width: auto;
+        max-width: 100%;
+      }
+
+      /* מצב הדפסה: שאלות בלבד (כולל שרטוטים, ללא חיתוך שאלות) */
+      body.print-mode-questions .ex-solution,
+      body.print-mode-questions .ex-solution.collapsed {
+        display: none !important;
+      }
+      body.print-mode-questions .ex-problem {
+        margin-bottom: 0;
+      }
+      body.print-mode-questions article.ex-card {
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
+      }
+
+      /* מצב הדפסה: שאלות ופתרונות מלאים */
+      body.print-mode-all .ex-solution,
+      body.print-mode-all .ex-solution.collapsed {
+        display: block !important;
+      }
+      body.print-mode-all article.ex-card.allow-split-in-full-print {
+        break-inside: auto !important;
+        page-break-inside: auto !important;
+      }
+      body.print-mode-all article.ex-card.allow-split-in-full-print .ex-solution {
+        break-inside: auto;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .page-wrapper {
+        padding: 16px 12px 40px;
+      }
+      h1.doc-title {
+        font-size: 1.5rem;
+      }
+      article.ex-card {
+        padding: 14px 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-wrapper">
+    <header class="doc-header">
+      <div class="doc-badge">שאלון 571 · מתמטיקה 5 יח״ל</div>
+      <h1 class="doc-title">20 תרגילים ופתרונות להשוואת שטחים ללא שימוש באינטגרלים</h1>
+      <p class="doc-subtitle">
+        פתרונות מלאים ומנומקים בסגנון בגרות (מונוטוניות, סימטריה, הזזות ומתיחות, קעירות, מיתרים, משיקים וחסימות) בליווי שרטוטים מתמטיים מדויקים.
+      </p>
+      <div class="doc-credit">הוכן על ידי רגינה צ'ולסקי</div>
+    </header>
+
+    <!-- סרגל סינון ופעולות (מוסתר בהדפסה) -->
+    <div class="controls-bar no-print">
+      <div class="filter-group">
+        <span class="filter-label">סינון חלק:</span>
+        <button class="ctrl-btn active" data-filter="all">הכל (20)</button>
+        <button class="ctrl-btn" data-filter="A">א׳ (1–4)</button>
+        <button class="ctrl-btn" data-filter="B">ב׳ (5–8)</button>
+        <button class="ctrl-btn" data-filter="C">ג׳ (9–12)</button>
+        <button class="ctrl-btn" data-filter="D">ד׳ (13–16)</button>
+        <button class="ctrl-btn" data-filter="E">ה׳ (17–18)</button>
+        <button class="ctrl-btn" data-filter="F">ו׳ (19–20)</button>
+      </div>
+      <div class="actions-group">
+        <button class="ctrl-btn" id="toggleAllBtn">הצג את כל הפתרונות</button>
+        <button class="ctrl-btn primary" id="printQuestionsBtn">הדפסה / PDF – שאלות בלבד</button>
+        <button class="ctrl-btn success" id="printAllBtn">הדפסה / PDF – שאלות ופתרונות</button>
+      </div>
+    </div>
+
+    <!-- ======================= חלק א׳ ======================= -->
+    <section class="part-section" data-part="A">
+      <h2 class="part-title">חלק א׳: מונוטוניות והשוואת שטחים שווי-רוחב</h2>
+
+      <!-- תרגיל 1 -->
+      <article class="ex-card">
+        <div class="ex-header">
+          <h3 class="ex-title"><span class="ex-num">תרגיל 1</span>פונקציית שורש עם פרמטר</h3>
+          <button class="toggle-sol-btn">הצג פתרון</button>
+        </div>
+        <div class="ex-problem">
+          נתונה הפונקציה \(f(x)=\sqrt{x^2+5}\) לכל \(x\ge 0\), ויהי \(a>1\) פרמטר.
+          <ul>
+            <li>\(S_1\) הוא השטח הכלוא בין גרף \(f(x)\), ציר ה-\(x\), והישרים \(x=a-1\) ו-\(x=a\).</li>
+            <li>\(S_2\) הוא השטח הכלוא בין גרף \(f(x)\), ציר ה-\(x\), והישרים \(x=a\) ו-\(x=a+1\).</li>
+          </ul>
+          קבעו איזה שטח גדול יותר, \(S_1\) או \(S_2\), לכל \(a>1\), ונמקו.
+          <div class="graphs-row problem-graphs-row">
+            <div class="graph-box problem-graph-box">
+              <div class="graph-caption">שרטוט הפונקציה <span class="math-ltr">\(f(x)=\sqrt{x^2+5}\)</span> בתחום <span class="math-ltr">\(x\ge 0\)</span></div>
+              <div class="svg-mount" id="q1"></div>
+            </div>
+          </div>
+        </div>
+        <div class="ex-solution collapsed">
+          <span class="sol-badge">פתרון מלא</span>
+          <ol class="sol-steps">
+            <li><strong>חיוביות:</strong> לכל \(x\ge 0\) מתקיים \(x^2+5\ge 5>0\), ולכן \(f(x)>0\) בכל תחום ההגדרה (שני השטחים נמצאים מעל ציר ה-\(x\)).</li>
+            <li><strong>מונוטוניות:</strong> נגזור את הפונקציה:
+              $$f'(x)=\frac{2x}{2\sqrt{x^2+5}}=\frac{x}{\sqrt{x^2+5}}$$
+              לכל \(x>0\) מתקיים \(f'(x)>0\), ולכן \(f(x)\) עולה ממש בתחום \([0,\infty)\).
+            </li>
+            <li><strong>חסימה במלבנים סביב \(x=a\):</strong> מאחר ש-\(a>1\), מתקיים \(0<a-1<a<a+1\), ורוחב כל אחד משני הקטעים הוא \(1\):
+              <ul>
+                <li>בקטע \([a-1,a)\): בגלל העלייה הממש מתקיים \(0<f(x)<f(a)\), לכן \(S_1\) מוכל ממש במלבן ברוחב \(1\) ובגובה \(f(a)\), כלומר \(S_1 < 1\cdot f(a) = f(a)\).</li>
+                <li>בקטע \((a,a+1]\): בגלל העלייה הממש מתקיים \(f(x)>f(a)\), לכן \(S_2\) מכיל ממש מלבן ברוחב \(1\) ובגובה \(f(a)\), כלומר \(S_2 > 1\cdot f(a) = f(a)\).</li>
+              </ul>
+            </li>
+          </ol>
+          <div class="sol-conclusion">מסקנה: \(S_1 < f(a) < S_2\), ולכן \(S_2 > S_1\) לכל \(a>1\).</div>
+          <div class="graphs-row">
+            <div class="graph-box" id="g1-box">
+              <div class="graph-caption">המחשה עבור <span class="math-ltr">\(a=2\)</span>: מלבן חוסם ל-<span class="math-ltr">\(S_1\)</span> מול מלבן חסום ב-<span class="math-ltr">\(S_2\)</span></div>
+              <div class="svg-mount" id="g1"></div>
+              <div class="graph-legend">
+                <span class="legend-item"><span class="legend-swatch" style="background:var(--s1-fill);border:1.5px solid var(--s1-stroke);"></span>\(S_1\)</span>
+                <span class="legend-item"><span class="legend-swatch" style="background:var(--s2-fill);border:1.5px solid var(--s2-stroke);"></span>\(S_2\)</span>
+                <span class="legend-item"><span class="legend-swatch" style="background:transparent;border:1.5px dashed #1d4ed8;"></span>מלבן בגובה \(f(a)\)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- תרגיל 2 -->
+      <article class="ex-card">
+        <div class="ex-header">
+          <h3 class="ex-title"><span class="ex-num">תרגיל 2</span>פונקציה רציונלית וקטעים מופרדים</h3>
+          <button class="toggle-sol-btn">הצג פתרון</button>
+        </div>
+        <div class="ex-problem">
+          נתונה הפונקציה \(f(x)=\frac{6}{x^2+2}\), ויהי \(k\ge 0\) פרמטר.
+          <ul>
+            <li>\(S_1\) הוא השטח הכלוא בין גרף \(f(x)\), ציר ה-\(x\), והישרים \(x=k\) ו-\(x=k+1\).</li>
+            <li>\(S_2\) הוא השטח הכלוא בין גרף \(f(x)\), ציר ה-\(x\), והישרים \(x=k+2\) ו-\(x=k+3\).</li>
+          </ul>
+          קבעו איזה שטח גדול יותר, \(S_1\) או \(S_2\), לכל \(k\ge 0\), ונמקו.
+          <div class="graphs-row problem-graphs-row">
+            <div class="graph-box problem-graph-box">
+              <div class="graph-caption">שרטוט הפונקציה <span class="math-ltr">\(f(x)=\frac{6}{x^2+2}\)</span> בתחום <span class="math-ltr">\(x\ge 0\)</span></div>
+              <div class="svg-mount" id="q2"></div>
+            </div>
+          </div>
+        </div>
+        <div class="ex-solution collapsed">
+          <span class="sol-badge">פתרון מלא</span>
+          <ol class="sol-steps">
+            <li><strong>חיוביות:</strong> לכל \(x\) ממשי מתקיים \(x^2+2\ge 2>0\), ולכן \(f(x)=\frac{6}{x^2+2}>0\).</li>
+            <li><strong>מונוטוניות:</strong> נגזור את הפונקציה:
+              $$f'(x)=\frac{0\cdot(x^2+2)-6\cdot 2x}{(x^2+2)^2}=\frac{-12x}{(x^2+2)^2}$$
+              לכל \(x>0\) מתקיים \(f'(x)<0\), ולכן \(f(x)\) יורדת ממש בתחום \([0,\infty)\).
+            </li>
+            <li><strong>חסימת שטחים:</strong> מאחר ש-\(0\le k<k+1<k+2<k+3\) ורוחב כל קטע הוא \(1\):
+              <ul>
+                <li>בקטע \([k,k+1)\): \(f(x)>f(k+1) \implies S_1 > 1\cdot f(k+1)=f(k+1)\).</li>
+                <li>עקב הירידה הממש מתקיים \(f(k+1)>f(k+2)\).</li>
+                <li>בקטע \((k+2,k+3]\): \(f(x)<f(k+2) \implies S_2 < 1\cdot f(k+2)=f(k+2)\).</li>
+              </ul>
+            </li>
+          </ol>
+          <div class="sol-conclusion">מסקנה: \(S_1 > f(k+1) > f(k+2) > S_2\), ולכן \(S_1 > S_2\) לכל \(k\ge 0\).</div>
+          <div class="graphs-row">
+            <div class="graph-box">
+              <div class="graph-caption">המחשה עבור <span class="math-ltr">\(k=0.5\)</span>: מלבן חסום ב-<span class="math-ltr">\(S_1\)</span> מול מלבן חוסם ל-<span class="math-ltr">\(S_2\)</span></div>
+              <div class="svg-mount" id="g2"></div>
+              <div class="graph-legend">
+                <span class="legend-item"><span class="legend-swatch" style="background:var(--s1-fill);border:1.5px solid var(--s1-stroke);"></span>\(S_1\) על \([k,k+1]\)</span>
+                <span class="legend-item"><span class="legend-swatch" style="background:var(--s2-fill);border:1.5px solid var(--s2-stroke);"></span>\(S_2\) על \([k+2,k+3]\)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- תרגיל 3 -->
+      <article class="ex-card">
+        <div class="ex-header">
+          <h3 class="ex-title"><span class="ex-num">תרגיל 3</span>פונקציה טריגונומטרית</h3>
+          <button class="toggle-sol-btn">הצג פתרון</button>
+        </div>
+        <div class="ex-problem">
+          נתונה הפונקציה \(f(x)=2\sin(x)+1\) בתחום \(0\le x\le\frac{\pi}{2}\).
+          <ul>
+            <li>\(S_1\) הוא השטח הכלוא בין גרף \(f(x)\), ציר ה-\(x\), והישרים \(x=0\) ו-\(x=\frac{\pi}{6}\).</li>
+            <li>\(S_2\) הוא השטח הכלוא בין גרף \(f(x)\), ציר ה-\(x\), והישרים \(x=\frac{\pi}{3}\) ו-\(x=\frac{\pi}{2}\).</li>
+          </ul>
+          קבעו איזה שטח גדול יותר, \(S_1\) או \(S_2\), ונמקו.
+          <div class="graphs-row problem-graphs-row">
+            <div class="graph-box problem-graph-box">
+              <div class="graph-caption">שרטוט הפונקציה <span class="math-ltr">\(f(x)=2\sin(x)+1\)</span> בתחום <span class="math-ltr">\(0\le x\le\frac{\pi}{2}\)</span></div>
+              <div class="svg-mount" id="q3"></div>
+            </div>
+          </div>
+        </div>
+        <div class="ex-solution collapsed">
+          <span class="sol-badge">פתרון מלא</span>
+          <ol class="sol-steps">
+            <li><strong>חיוביות:</strong> בתחום \([0,\frac{\pi}{2}]\) מתקיים \(\sin(x)\ge 0\), לכן \(f(x)=2\sin(x)+1\ge 1>0\).</li>
+            <li><strong>מונוטוניות:</strong> \(f'(x)=2\cos(x)\). לכל \(x\in[0,\frac{\pi}{2})\) מתקיים \(\cos(x)>0\), לכן \(f(x)\) עולה ממש בתחום \([0,\frac{\pi}{2}]\).</li>
+            <li><strong>השוואה במלבנים:</strong> שני הקטעים שווי-רוחב ורוחבם \(\frac{\pi}{6}\):
+              <ul>
+                <li>בקטע \([0,\frac{\pi}{6})\): \(f(x)<f\left(\frac{\pi}{6}\right)=2\cdot\frac{1}{2}+1=2\), לכן \(S_1 < \frac{\pi}{6}\cdot 2=\frac{\pi}{3}\).</li>
+                <li>בקטע \(\left(\frac{\pi}{3},\frac{\pi}{2}\right]\): \(f(x)>f\left(\frac{\pi}{3}\right)=2\cdot\frac{\sqrt{3}}{2}+1=\sqrt{3}+1\approx 2.732>2\), לכן \(S_2 > \frac{\pi}{6}(\sqrt{3}+1) > \frac{\pi}{3}\).</li>
+              </ul>
+            </li>
+          </ol>
+          <div class="sol-conclusion">מסקנה: \(S_1 < \frac{\pi}{3} < S_2\), ולכן \(S_2 > S_1\).</div>
+          <div class="graphs-row">
+            <div class="graph-box">
+              <div class="graph-caption"><span class="math-ltr">\(f(x)=2\sin(x)+1\)</span> בתחום <span class="math-ltr">\([0,\pi/2]\)</span></div>
+              <div class="svg-mount" id="g3"></div>
+              <div class="graph-legend">
+                <span class="legend-item"><span class="legend-swatch" style="background:var(--s1-fill);border:1.5px solid var(--s1-stroke);"></span>\(S_1\) (חסום בגובה \(2\))</span>
+                <span class="legend-item"><span class="legend-swatch" style="background:var(--s2-fill);border:1.5px solid var(--s2-stroke);"></span>\(S_2\) (מעל גובה \(\sqrt{3}+1\))</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- תרגיל 4 -->
+      <article class="ex-card">
+        <div class="ex-header">
+          <h3 class="ex-title"><span class="ex-num">תרגיל 4</span>שטח בין שתי עקומות (מונוטוניות של פונקציית הפרש)</h3>
+          <button class="toggle-sol-btn">הצג פתרון</button>
+        </div>
+        <div class="ex-problem">
+          נתונות הפונקציות \(f(x)=x+3\) ו-\(g(x)=\sqrt{x+1}\) בתחום \(x\ge 0\).
+          <ul>
+            <li>\(S_1\) הוא השטח הכלוא בין הגרפים של \(f(x)\) ו-\(g(x)\) והישרים \(x=0\) ו-\(x=1\).</li>
+            <li>\(S_2\) הוא השטח הכלוא בין הגרפים של \(f(x)\) ו-\(g(x)\) והישרים \(x=3\) ו-\(x=4\).</li>
+          </ul>
+          הוכיחו כי \(S_2 > S_1\).
+          <div class="graphs-row problem-graphs-row">
+            <div class="graph-box problem-graph-box">
+              <div class="graph-caption">שרטוט הפונקציות <span class="math-ltr">\(f(x)=x+3\)</span> ו-<span class="math-ltr">\(g(x)=\sqrt{x+1}\)</span> בתחום <span class="math-ltr">\(x\ge 0\)</span></div>
+              <div class="svg-mount" id="q4"></div>
+            </div>
+          </div>
+        </div>
+        <div class="ex-solution collapsed">
+          <span class="sol-badge">פתרון מלא</span>
+          <ol class="sol-steps">
+            <li><strong>הגדרת פונקציית ההפרש:</strong> \(h(x)=f(x)-g(x)=x+3-\sqrt{x+1}\) בתחום \(x\ge 0\).</li>
+            <li><strong>מונוטוניות ההפרש:</strong> נגזור את \(h(x)\):
+              $$h'(x)=1-\frac{1}{2\sqrt{x+1}}$$
+              לכל \(x\ge 0\) מתקיים \(\sqrt{x+1}\ge 1 \implies \frac{1}{2\sqrt{x+1}}\le\frac{1}{2} \implies h'(x)\ge\frac{1}{2}>0\). לכן \(h(x)\) עולה ממש ב-\([0,\infty)\).
+            </li>
+            <li><strong>חיוביות:</strong> \(h(0)=3-1=2>0\), ומכיוון ש-\(h\) עולה ממש, מתקיים \(h(x)>0\) (כלומר \(f(x)>g(x)\)) לכל \(x\ge 0\).</li>
+            <li><strong>חסימת שטחים (רוחב כל קטע הוא \(1\)):</strong>
+              <ul>
+                <li>בקטע \([0,1)\): \(h(x)<h(1)=4-\sqrt{2}\approx 2.586 \implies S_1 < 1\cdot(4-\sqrt{2})=4-\sqrt{2}\).</li>
+                <li>בקטע \((3,4]\): \(h(x)>h(3)=6-\sqrt{4}=4 \implies S_2 > 1\cdot 4=4\).</li>
+              </ul>
+            </li>
+          </ol>
+          <div class="sol-conclusion">מסקנה: \(S_1 < 4-\sqrt{2} < 4 < S_2\), ולכן \(S_2 > S_1\).</div>
+          <div class="graphs-row">
+            <div class="graph-box">
+              <div class="graph-caption">גרפי <span class="math-ltr">\(f(x)=x+3\)</span> ו-<span class="math-ltr">\(g(x)=\sqrt{x+1}\)</span></div>
+              <div class="svg-mount" id="g4a"></div>
+            </div>
+            <div class="graph-box">
+              <div class="graph-caption">פונקציית ההפרש <span class="math-ltr">\(h(x)=f(x)-g(x)\)</span></div>
+              <div class="svg-mount" id="g4b"></div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ======================= חלק ב׳ ======================= -->
+    <section class="part-section" data-part="B">
+      <h2 class="part-title">חלק ב׳: סימטריה, זוגיות ואי-זוגיות</h2>
+
+      <!-- תרגיל 5 -->
+      <article class="ex-card">
+        <div class="ex-header">
+          <h3 class="ex-title"><span class="ex-num">תרגיל 5</span>פונקציה זוגית + צמצום שטח משותף</h3>
+          <button class="toggle-sol-btn">הצג פתרון</button>
+        </div>
+        <div class="ex-problem">
+          נתונה הפונקציה \(f(x)=\frac{x^2+4}{x^2+1}\).
+          <ul>
+            <li>\(S_1\) הוא השטח הכלוא בין גרף \(f(x)\), ציר ה-\(x\), והישרים \(x=-3\) ו-\(x=-1\).</li>
+            <li>\(S_2\) הוא השטח הכלוא בין גרף \(f(x)\), ציר ה-\(x\), והישרים \(x=0\) ו-\(x=2\).</li>
+          </ul>
+          קבעו איזה שטח גדול יותר, \(S_1\) או \(S_2\), ונמקו.
+          <div class="graphs-row problem-graphs-row">
+            <div class="graph-box problem-graph-box">
+              <div class="graph-caption">שרטוט הפונקציה <span class="math-ltr">\(f(x)=\frac{x^2+4}{x^2+1}\)</span></div>
+              <div class="svg-mount" id="q5"></div>
+            </div>
+          </div>
+        </div>
+        <div class="ex-solution collapsed">
+          <span class="sol-badge">פתרון מלא</span>
+          <ol class="sol-steps">
+            <li><strong>חיוביות:</strong> המונה \(x^2+4\) והמכנה \(x^2+1\) חיוביים לכל \(x\), לכן \(f(x)>0\).</li>
+            <li><strong>זוגיות:</strong> \(f(-x)=\frac{(-x)^2+4}{(-x)^2+1}=\frac{x^2+4}{x^2+1}=f(x)\). גרף הפונקציה סימטרי ביחס לציר ה-\(y\), ולכן השטח \(S_1\) על \([-3,-1]\) שווה לשטח הסימטרי \(S_1'\) על \([1,3]\).</li>
+            <li><strong>חיסור שטח משותף:</strong> נסמן ב-\(S_{\text{shared}}\) את השטח הכלוא מתחת ל-\(f\) בקטע המשותף \([1,2]\). אזי:
+              $$S_1 = S_1' = S_{\text{shared}} + S_{[2,3]}, \qquad S_2 = S_{[0,1]} + S_{\text{shared}}$$
+              לכן ההשוואה בין \(S_1\) ל-\(S_2\) שקולה להשוואה בין \(S_{[0,1]}\) ל-\(S_{[2,3]}\).
+            </li>
+            <li><strong>מונוטוניות ב-\([0,\infty)\):</strong> נכתוב \(f(x)=1+\frac{3}{x^2+1}\) ונגזור:
+              $$f'(x)=\frac{-6x}{(x^2+1)^2}<0 \quad (x>0)$$
+              לכן \(f\) יורדת ממש ב-\([0,\infty)\).
+            </li>
+            <li><strong>חסימת הקטעים שווי-הרוחב (רוחב \(1\)):</strong>
+              <ul>
+                <li>ב-\([0,1)\): \(f(x)>f(1)=\frac{5}{2}=2.5 \implies S_{[0,1]} > 2.5\).</li>
+                <li>ב-\((2,3]\): \(f(x)<f(2)=\frac{8}{5}=1.6 \implies S_{[2,3]} < 1.6\).</li>
+              </ul>
+            </li>
+          </ol>
+          <div class="sol-conclusion">מסקנה: \(S_{[0,1]} > 2.5 > 1.6 > S_{[2,3]}\), ולכן \(S_2 > S_1\).</div>
+          <div class="graphs-row">
+            <div class="graph-box">
+              <div class="graph-caption">שיקוף <span class="math-ltr">\(S_1\)</span> ל-<span class="math-ltr">\([1,3]\)</span> וביטול השטח המשותף על <span class="math-ltr">\([1,2]\)</span></div>
+              <div class="svg-mount" id="g5"></div>
+              <div class="graph-legend">
+                <span class="legend-item"><span class="legend-swatch" style="background:var(--s1-fill);border:1.5px solid var(--s1-stroke);"></span>\(S_1\) (ושיקופו)</span>
+                <span class="legend-item"><span class="legend-swatch" style="background:var(--s4-fill);border:1.5px solid var(--s4-stroke);"></span>שטח משותף \([1,2]\)</span>
+                <span class="legend-item"><span class="legend-swatch" style="background:var(--s2-fill);border:1.5px solid var(--s2-stroke);"></span>\(S_{[0,1]}\)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- תרגיל 6 -->
+      <article class="ex-card">
+        <div class="ex-header">
+          <h3 class="ex-title"><span class="ex-num">תרגיל 6</span>פונקציה אי-זוגית מוזזת אנכית</h3>
+          <button class="toggle-sol-btn">הצג פתרון</button>
+        </div>
+        <div class="ex-problem">
+          נתונה הפונקציה \(f(x)=\frac{x^3}{x^2+1}+4\).
+          <ul>
+            <li>\(S_1\) הוא השטח הכלוא בין גרף \(f(x)\), ציר ה-\(x\), והישרים \(x=-2\) ו-\(x=2\).</li>
+            <li>\(S_2\) הוא שטח המלבן הכלוא בין הישר \(y=4\), ציר ה-\(x\), והישרים \(x=-2\) ו-\(x=2\).</li>
+          </ul>
+          הסבירו מדוע \(f(x)>0\) לכל \(x\in[-2,2]\), וקבעו מהו היחס בין \(S_1\) ל-\(S_2\).
+          <div class="graphs-row problem-graphs-row">
+            <div class="graph-box problem-graph-box">
+              <div class="graph-caption">שרטוט הפונקציה <span class="math-ltr">\(f(x)=\frac{x^3}{x^2+1}+4\)</span></div>
+              <div class="svg-mount" id="q6"></div>
+            </div>
+          </div>
+        </div>
+        <div class="ex-solution collapsed">
+          <span class="sol-badge">פתרון מלא</span>
+          <ol class="sol-steps">
+            <li><strong>הוכחת חיוביות ב-\([-2,2]\):</strong> נסמן \(g(x)=\frac{x^3}{x^2+1}\), כך ש-\(f(x)=g(x)+4\). נגזור:
+              $$f'(x)=g'(x)=\frac{3x^2(x^2+1)-x^3\cdot 2x}{(x^2+1)^2}=\frac{x^2(x^2+3)}{(x^2+1)^2}\ge 0$$
+              הנגזרת חיובית לכל \(x\neq 0\) ומתאפסת רק בנקודה בודדת \(x=0\), לכן \(f\) עולה ממש בכל התחום. מכאן שהמינימום של \(f\) ב-\([-2,2]\) מתקבל בקצה השמאלי:
+              $$f(-2)=\frac{-8}{5}+4=2.4>0$$
+              ולכן \(f(x)\ge 2.4>0\) לכל \(x\in[-2,2]\).
+            </li>
+            <li><strong>אי-זוגיות וסימטריה מרכזית:</strong> נבדוק את \(g(x)\):
+              $$g(-x)=\frac{(-x)^3}{(-x)^2+1}=\frac{-x^3}{x^2+1}=-g(x)$$
+              לכן \(g\) אי-זוגית, וגרף \(f(x)=g(x)+4\) סימטרי בסיבוב של \(180^\circ\) ביחס לנקודה \((0,4)\).
+            </li>
+            <li><strong>קיזוז עודף וגרעון:</strong> לכל \(t\in(0,2]\):
+              <ul>
+                <li>ב-\([0,2]\): \(g(t)>0\), לכן \(f(t)>4\) וגובה העודף מעל המלבן הוא \(f(t)-4=g(t)\).</li>
+                <li>ב-\([-2,0]\): \(g(-t)=-g(t)<0\), לכן \(f(-t)<4\) וגובה הגרעון מתחת למלבן הוא \(4-f(-t)=-g(-t)=g(t)\).</li>
+              </ul>
+              לפיכך שטח העודף ב-\([0,2]\) חופף ושווה בדיוק לשטח הגרעון ב-\([-2,0]\).
+            </li>
+          </ol>
+          <div class="sol-conclusion">מסקנה: \(S_1 = S_2 = 4\cdot 4 = 16\), כלומר היחס ביניהם הוא \(1:1\).</div>
+          <div class="graphs-row">
+            <div class="graph-box">
+              <div class="graph-caption">גרעון ב-<span class="math-ltr">\([-2,0]\)</span> מול עודף חופף ב-<span class="math-ltr">\([0,2]\)</span> סביב <span class="math-ltr">\((0,4)\)</span></div>
+              <div class="svg-mount" id="g6"></div>
+              <div class="graph-legend">
+                <span class="legend-item"><span class="legend-swatch" style="background:var(--s2-fill);border:1.5px solid var(--s2-stroke);"></span>גרעון מתחת ל-\(y=4\)</span>
+                <span class="legend-item"><span class="legend-swatch" style="background:var(--s3-fill);border:1.5px solid var(--s3-stroke);"></span>עודף מעל ל-\(y=4\)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- תרגיל 7 -->
+      <article class="ex-card">
+        <div class="ex-header">
+          <h3 class="ex-title"><span class="ex-num">תרגיל 7</span>זיווג נקודות סימטריות בפונקציה טריגונומטרית</h3>
+          <button class="toggle-sol-btn">הצג פתרון</button>
+        </div>
+        <div class="ex-problem">
+          נתונה הפונקציה \(f(x)=\frac{\sin(x)}{2+\cos(x)}\) בתחום \(0\le x\le\pi\).
+          <ul>
+            <li>\(S_1\) הוא השטח הכלוא בין גרף \(f(x)\), ציר ה-\(x\), והישרים \(x=0\) ו-\(x=\frac{\pi}{2}\).</li>
+            <li>\(S_2\) הוא השטח הכלוא בין גרף \(f(x)\), ציר ה-\(x\), והישרים \(x=\frac{\pi}{2}\) ו-\(x=\pi\).</li>
+          </ul>
+          קבעו איזה שטח גדול יותר, \(S_1\) או \(S_2\), ונמקו באמצעות השוואת \(f(t)\) ו-\(f(\pi-t)\).
+          <div class="graphs-row problem-graphs-row">
+            <div class="graph-box problem-graph-box">
+              <div class="graph-caption">שרטוט הפונקציה <span class="math-ltr">\(f(x)=\frac{\sin(x)}{2+\cos(x)}\)</span> בתחום <span class="math-ltr">\(0\le x\le\pi\)</span></div>
+              <div class="svg-mount" id="q7"></div>
+            </div>
+          </div>
+        </div>
+        <div class="ex-solution collapsed">
+          <span class="sol-badge">פתרון מלא</span>
+          <ol class="sol-steps">
+            <li><strong>חיוביות:</strong> ב-\((0,\pi)\) מתקיים \(\sin(x)>0\) ו-\(2+\cos(x)\ge 1>0\), לכן \(f(x)>0\) (ובקצוות \(f(0)=f(\pi)=0\)).</li>
+            <li><strong>זיווג נקודות סימטריות:</strong> לכל \(t\in\left(0,\frac{\pi}{2}\right)\), הנקודה הסימטרית לה ביחס לישר \(x=\frac{\pi}{2}\) היא \(\pi-t\in\left(\frac{\pi}{2},\pi\right)\). נציב בפונקציה:
+              $$f(\pi-t)=\frac{\sin(\pi-t)}{2+\cos(\pi-t)}=\frac{\sin(t)}{2-\cos(t)}$$
+            </li>
+            <li><strong>השוואה נקודתית:</strong> עבור \(t\in\left(0,\frac{\pi}{2}\right)\) מתקיים \(\sin(t)>0\) ו-\(\cos(t)>0\). לכן:
+              $$0<2-\cos(t)<2+\cos(t)$$
+              כאשר מחלקים אותו מונה חיובי \(\sin(t)\) במכנה קטן יותר, מקבלים מנה גדולה יותר:
+              $$\frac{\sin(t)}{2-\cos(t)} > \frac{\sin(t)}{2+\cos(t)} \implies f(\pi-t) > f(t)$$
+            </li>
+            <li>משמעות גרפית: שיקוף \(S_2\) מעבר לישר \(x=\frac{\pi}{2}\) מציב אותו כולו (פרט לקצוות) מעל גרף \(S_1\).</li>
+          </ol>
+          <div class="sol-conclusion">מסקנה: \(S_2 > S_1\).</div>
+          <div class="graphs-row">
+            <div class="graph-box">
+              <div class="graph-caption">העקומה המשוקפת <span class="math-ltr">\(y=f(\pi-x)\)</span> נמצאת מעל <span class="math-ltr">\(f(x)\)</span> ב-<span class="math-ltr">\((0,\pi/2)\)</span></div>
+              <div class="svg-mount" id="g7"></div>
+              <div class="graph-legend">
+                <span class="legend-item"><span class="legend-swatch" style="background:var(--s1-fill);border:1.5px solid var(--s1-stroke);"></span>\(S_1\)</span>
+                <span class="legend-item"><span class="legend-swatch" style="background:var(--s2-fill);border:1.5px solid var(--s2-stroke);"></span>\(S_2\)</span>
+                <span class="legend-item"><span class="legend-swatch" style="background:transparent;border:1.5px dashed #b91c1c;"></span>שיקוף \(f(\pi-x)\)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- תרגיל 8 -->
+      <article class="ex-card">
+        <div class="ex-header">
+          <h3 class="ex-title"><span class="ex-num">תרגיל 8</span>בדיקת סימטריה סביב נקודת קיצון של פולינום</h3>
+          <button class="toggle-sol-btn">הצג פתרון</button>
+        </div>
+        <div class="ex-problem">
+          נתונה הפונקציה \(f(x)=-x^3+6x^2-9x+6\).
+          <ul>
+            <li>\(S_1\) הוא השטח הכלוא בין גרף \(f(x)\), ציר ה-\(x\), והישרים \(x=2\) ו-\(x=3\).</li>
+            <li>\(S_2\) הוא השטח הכלוא בין גרף \(f(x)\), ציר ה-\(x\), והישרים \(x=3\) ו-\(x=4\).</li>
+          </ul>
+          הראו שלפונקציה נקודת מקסימום ב-\(x=3\) וכי היא חיובית בתחום \([2,4]\). קבעו איזה שטח גדול יותר ונמקו באמצעות השוואת \(f(3-t)\) ו-\(f(3+t)\) לכל \(0<t\le 1\).
+          <div class="graphs-row problem-graphs-row">
+            <div class="graph-box problem-graph-box">
+              <div class="graph-caption">שרטוט הפונקציה <span class="math-ltr">\(f(x)=-x^3+6x^2-9x+6\)</span></div>
+              <div class="svg-mount" id="q8"></div>
+            </div>
+          </div>
+        </div>
+        <div class="ex-solution collapsed">
+          <span class="sol-badge">פתרון מלא</span>
+          <ol class="sol-steps">
+            <li><strong>מקסימום ב-\(x=3\):</strong> נגזור פעמיים:
+              $$f'(x)=-3x^2+12x-9=-3(x-1)(x-3), \qquad f''(x)=-6x+12$$
+              \(f'(3)=0\) ו-\(f''(3)=-6<0\), לכן ב-\(x=3\) יש נקודת מקסימום מקומי שערכה \(f(3)=6\).
+            </li>
+            <li><strong>חיוביות ב-\([2,4]\):</strong> ב-\([2,3]\) הפונקציה עולה (\(f'(x)>0\)) וב-\([3,4]\) היא יורדת (\(f'(x)<0\)). לכן המינימום בקטע מתקבל באחד הקצוות: \(f(2)=4\), \(f(4)=2\). מכאן \(f(x)\ge 2>0\) לכל \(x\in[2,4]\).</li>
+            <li><strong>זיווג נקודות סימטריות עבור \(0<t\le 1\):</strong>
+              $$f(3-t)=-(3-t)^3+6(3-t)^2-9(3-t)+6=6-3t^2+t^3$$
+              $$f(3+t)=-(3+t)^3+6(3+t)^2-9(3+t)+6=6-3t^2-t^3$$
+              נחסר: \(f(3-t)-f(3+t)=2t^3>0\). לכן \(f(3-t)>f(3+t)>0\) לכל \(0<t\le 1\).
+            </li>
+            <li>שיקוף \(S_2\) מעבר לישר \(x=3\) מציב אותו כולו (למעט נקודת המקסימום \((3,6)\)) מתחת לגרף \(S_1\).</li>
+          </ol>
+          <div class="sol-conclusion">מסקנה: \(S_1 > S_2\).</div>
+          <div class="graphs-row">
+            <div class="graph-box">
+              <div class="graph-caption">שיקוף <span class="math-ltr">\(S_2\)</span> מעבר ל-<span class="math-ltr">\(x=3\)</span> נמצא מתחת לגרף <span class="math-ltr">\(f(x)\)</span></div>
+              <div class="svg-mount" id="g8"></div>
+              <div class="graph-legend">
+                <span class="legend-item"><span class="legend-swatch" style="background:var(--s1-fill);border:1.5px solid var(--s1-stroke);"></span>\(S_1\)</span>
+                <span class="legend-item"><span class="legend-swatch" style="background:var(--s2-fill);border:1.5px solid var(--s2-stroke);"></span>\(S_2\)</span>
+                <span class="legend-item"><span class="legend-swatch" style="background:transparent;border:1.5px dashed #b91c1c;"></span>שיקוף \(f(6-x)\)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ======================= חלק ג׳ ======================= -->
+    <section class="part-section" data-part="C">
+      <h2 class="part-title">חלק ג׳: הזזות, מתיחות ושטחים משותפים</h2>
+
+      <!-- תרגיל 9 -->
+      <article class="ex-card">
+        <div class="ex-header">
+          <h3 class="ex-title"><span class="ex-num">תרגיל 9</span>הזזה אופקית של פונקציה כללית</h3>
+          <button class="toggle-sol-btn">הצג פתרון</button>
+        </div>
+        <div class="ex-problem">
+          נתונה פונקציה \(f(x)\) החיובית ועולה ממש לכל \(x\ge 0\), ומגדירים \(g(x)=f(x+2)\). יהי \(a>0\).
+          <ul>
+            <li>\(S_1\) הוא השטח הכלוא בין גרף \(f(x)\), ציר ה-\(x\), והישרים \(x=a\) ו-\(x=a+3\).</li>
+            <li>\(S_2\) הוא השטח הכלוא בין גרף \(g(x)\), ציר ה-\(x\), והישרים \(x=a\) ו-\(x=a+3\).</li>
+          </ul>
+          קבעו איזה שטח גדול יותר, \(S_1\) או \(S_2\), ונמקו.
+          <div class="graphs-row problem-graphs-row">
+            <div class="graph-box problem-graph-box">
+              <div class="graph-caption">שרטוט סכמטי של הפונקציות <span class="math-ltr">\(f(x)\)</span> ו-<span class="math-ltr">\(g(x)=f(x+2)\)</span> בתחום <span class="math-ltr">\(x\ge 0\)</span></div>
+              <div class="svg-mount" id="q9"></div>
+            </div>
+          </div>
+        </div>
+        <div class="ex-solution collapsed">
+          <span class="sol-badge">פתרון מלא</span>
+          <ol class="sol-steps">
+            <li><strong>משמעות ההזזה:</strong> גרף הפונקציה \(g(x)=f(x+2)\) מתקבל מהזזה אופקית של גרף \(f(x)\) ב-\(2\) יחידות <strong>שמאלה</strong>.</li>
+            <li><strong>השוואה נקודתית:</strong> לכל \(x\in[a,a+3]\) מתקיים \(0<a\le x<x+2\).</li>
+            <li>מאחר ש-\(f(x)\) חיובית ועולה ממש בתחום \([0,\infty)\), מתקיים לכל \(x\in[a,a+3]\):
+              $$g(x)=f(x+2) > f(x) > 0$$
+            </li>
+            <li>לכן על אותו קטע \([a,a+3]\) גרף \(g(x)\) נמצא כולו ממש מעל גרף \(f(x)\), כך ש-\(S_2\) מכיל את כל \(S_1\) ובנוסף את הרצועה החיובית הכלואה ביניהם.</li>
+          </ol>
+          <div class="sol-conclusion">מסקנה: \(S_2 > S_1\) לכל \(a>0\).</div>
+          <div class="graphs-row">
+            <div class="graph-box">
+              <div class="graph-caption">הדגמה כללית: <span class="math-ltr">\(g(x)=f(x+2)\)</span> נמצא מעל <span class="math-ltr">\(f(x)\)</span> ב-<span class="math-ltr">\([a,a+3]\)</span></div>
+              <div class="svg-mount" id="g9"></div>
+              <div class="graph-legend">
+                <span class="legend-item"><span class="legend-swatch" style="background:var(--s1-fill);border:1.5px solid var(--s1-stroke);"></span>\(S_1\) (מתחת ל-\(f\))</span>
+                <span class="legend-item"><span class="legend-swatch" style="background:var(--s2-fill);border:1.5px solid var(--s2-stroke);"></span>התוספת \(S_2-S_1\)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- תרגיל 10 -->
+      <article class="ex-card">
+        <div class="ex-header">
+          <h3 class="ex-title"><span class="ex-num">תרגיל 10</span>הזזה אנכית והשוואה למלבן</h3>
+          <button class="toggle-sol-btn">הצג פתרון</button>
+        </div>
+        <div class="ex-problem">
+          נתונות הפונקציות \(f(x)=x^2+1\) ו-\(g(x)=f(x)+3\).
+          <ul>
+            <li>\(S_1\) הוא השטח הכלוא בין גרף \(g(x)\), גרף \(f(x)\), והישרים \(x=-2\) ו-\(x=2\).</li>
+            <li>\(S_2\) הוא השטח הכלוא בין גרף \(f(x)\), ציר ה-\(x\), והישרים \(x=-2\) ו-\(x=2\).</li>
+          </ul>
+          הוכיחו כי \(S_1 > S_2\). (רמז: השוו את \(S_2\) לשני טרפזים.)
+          <div class="graphs-row problem-graphs-row">
+            <div class="graph-box problem-graph-box">
+              <div class="graph-caption">שרטוט הפונקציות <span class="math-ltr">\(f(x)=x^2+1\)</span> ו-<span class="math-ltr">\(g(x)=f(x)+3\)</span></div>
+              <div class="svg-mount" id="q10"></div>
+            </div>
+          </div>
+        </div>
+        <div class="ex-solution collapsed">
+          <span class="sol-badge">פתרון מלא</span>
+          <ol class="sol-steps">
+            <li><strong>חישוב מדויק של \(S_1\):</strong> לכל \(x\in[-2,2]\), ההפרש האנכי בין הגרפים קבוע ושווה ל-\(g(x)-f(x)=3\). לכן \(S_1\) שווה לשטח מלבן שרוחבו \(2-(-2)=4\) וגובהו \(3\):
+              $$S_1 = 4\cdot 3 = 12$$
+            </li>
+            <li><strong>חסימת \(S_2\) בשני טרפזים:</strong> \(f(x)=x^2+1>0\) לכל \(x\), ונגזרתה השנייה \(f''(x)=2>0\), לכן הפרבולה קעורה כלפי מעלה (\(\cup\)) ונמצאת <strong>מתחת</strong> לכל מיתר שלה:
+              <ul>
+                <li>ב-\([-2,0]\): המיתר בין \((-2,5)\) ו-\((0,1)\) יוצר טרפז ששטחו \(\frac{5+1}{2}\cdot 2 = 6\).</li>
+                <li>ב-\([0,2]\): המיתר בין \((0,1)\) ו-\((2,5)\) יוצר טרפז ששטחו \(\frac{1+5}{2}\cdot 2 = 6\).</li>
+              </ul>
+              לכן \(S_2 < 6+6 = 12\).
+            </li>
+          </ol>
+          <div class="sol-conclusion">מסקנה: \(S_2 < 12 = S_1\), ולכן \(S_1 > S_2\).</div>
+          <div class="graphs-row">
+            <div class="graph-box">
+              <div class="graph-caption">רצועה בגובה קבוע <span class="math-ltr">\(3\)</span> (<span class="math-ltr">\(S_1=12\)</span>) מול שני טרפזים חוסמים ל-<span class="math-ltr">\(S_2\)</span></div>
+              <div class="svg-mount" id="g10"></div>
+              <div class="graph-legend">
+                <span class="legend-item"><span class="legend-swatch" style="background:var(--s1-fill);border:1.5px solid var(--s1-stroke);"></span>\(S_1=12\)</span>
+                <span class="legend-item"><span class="legend-swatch" style="background:var(--s2-fill);border:1.5px solid var(--s2-stroke);"></span>\(S_2\)</span>
+                <span class="legend-item"><span class="legend-swatch" style="background:transparent;border:1.5px dashed #b91c1c;"></span>מיתרים חוסמים</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- תרגיל 11 -->
+      <article class="ex-card">
+        <div class="ex-header">
+          <h3 class="ex-title"><span class="ex-num">תרגיל 11</span>פירוק שטח משותף (טרפז מול מלבנים חסומים)</h3>
+          <button class="toggle-sol-btn">הצג פתרון</button>
+        </div>
+        <div class="ex-problem">
+          נתונות הפונקציות \(f(x)=\frac{4}{x}\) ו-\(g(x)=5-x\) בתחום \(x>0\). הגרפים נחתכים ב-\(x=1\) וב-\(x=4\), ומתקיים \(g(x)>f(x)\) לכל \(1<x<4\).
+          <ul>
+            <li>\(S_1\) הוא השטח הכלוא בין גרף \(f(x)\), ציר ה-\(x\), והישרים \(x=1\) ו-\(x=4\).</li>
+            <li>\(S_2\) הוא השטח הכלוא בין הגרפים של \(g(x)\) ו-\(f(x)\).</li>
+          </ul>
+          הוכיחו כי \(S_1 > S_2\).
+          <div class="graphs-row problem-graphs-row">
+            <div class="graph-box problem-graph-box">
+              <div class="graph-caption">שרטוט הפונקציות <span class="math-ltr">\(f(x)=\frac{4}{x}\)</span> ו-<span class="math-ltr">\(g(x)=5-x\)</span> בתחום <span class="math-ltr">\(x>0\)</span></div>
+              <div class="svg-mount" id="q11"></div>
+            </div>
+          </div>
+        </div>
+        <div class="ex-solution collapsed">
+          <span class="sol-badge">פתרון מלא</span>
+          <ol class="sol-steps">
+            <li><strong>חישוב השטח הכולל (טרפז):</strong> נקודות החיתוך הן \((1,4)\) ו-\((4,1)\). סכום השטחים \(S_1+S_2\) הוא שטח הטרפז מתחת לישר \(g(x)=5-x\) בתחום \([1,4]\):
+              $$S_1+S_2 = \frac{g(1)+g(4)}{2}\cdot(4-1) = \frac{4+1}{2}\cdot 3 = 7.5$$
+            </li>
+            <li><strong>חסם תחתון ל-\(S_1\):</strong> הפונקציה \(f(x)=\frac{4}{x}\) חיובית ויורדת ממש ב-\([1,4]\). נחלק את \([1,4]\) לשני תתי-קטעים:
+              <ul>
+                <li>ב-\([1,2)\) (רוחב \(1\)): \(f(x)>f(2)=2 \implies\) מלבן חסום בשטח \(1\cdot 2 = 2\).</li>
+                <li>ב-\([2,4)\) (רוחב \(2\)): \(f(x)>f(4)=1 \implies\) מלבן חסום בשטח \(2\cdot 1 = 2\).</li>
+              </ul>
+              סכום המלבנים החסומים הוא \(2+2=4\), ולכן \(S_1 > 4\).
+            </li>
+            <li><strong>חסימת \(S_2\):</strong> \(S_2 = 7.5 - S_1 < 7.5 - 4 = 3.5\).</li>
+          </ol>
+          <div class="sol-conclusion">מסקנה: \(S_1 > 4 > 3.5 > S_2\), ולכן \(S_1 > S_2\).</div>
+          <div class="graphs-row">
+            <div class="graph-box">
+              <div class="graph-caption">טרפז בשטח <span class="math-ltr">\(7.5\)</span> ושני מלבנים חסומים מתחת ל-<span class="math-ltr">\(f(x)\)</span> (סה״כ <span class="math-ltr">\(4\)</span>)</div>
+              <div class="svg-mount" id="g11"></div>
+              <div class="graph-legend">
+                <span class="legend-item"><span class="legend-swatch" style="background:var(--s1-fill);border:1.5px solid var(--s1-stroke);"></span>\(S_1\) (מתחת ל-\(f\))</span>
+                <span class="legend-item"><span class="legend-swatch" style="background:var(--s2-fill);border:1.5px solid var(--s2-stroke);"></span>\(S_2\) (בין \(g\) ל-\(f\))</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- תרגיל 12 -->
+      <article class="ex-card">
+        <div class="ex-header">
+          <h3 class="ex-title"><span class="ex-num">תרגיל 12</span>טרנספורמציית מתיחה וכיווץ משמרת שטח</h3>
+          <button class="toggle-sol-btn">הצג פתרון</button>
+        </div>
+        <div class="ex-problem">
+          נתונה הפונקציה \(f(x)=\frac{1}{x}\) בתחום \(x>0\).
+          <ul>
+            <li>\(S_1\) הוא השטח הכלוא בין גרף \(f(x)\), ציר ה-\(x\), והישרים \(x=1\) ו-\(x=2\).</li>
+            <li>\(S_2\) הוא השטח הכלוא בין גרף \(f(x)\), ציר ה-\(x\), והישרים \(x=2\) ו-\(x=4\).</li>
+          </ul>
+          הוכיחו כי \(S_1 = S_2\) על ידי השוואת שטחיהם של מלבני קירוב המתאימים לכל תת-קטע \([x_1,x_2]\subset[1,2]\) ולתת-הקטע המוכפל \([2x_1,2x_2]\subset[2,4]\).
+          <div class="graphs-row problem-graphs-row">
+            <div class="graph-box problem-graph-box">
+              <div class="graph-caption">שרטוט הפונקציה <span class="math-ltr">\(f(x)=\frac{1}{x}\)</span> בתחום <span class="math-ltr">\(x>0\)</span></div>
+              <div class="svg-mount" id="q12"></div>
+            </div>
+          </div>
+        </div>
+        <div class="ex-solution collapsed">
+          <span class="sol-badge">פתרון מלא</span>
+          <ol class="sol-steps">
+            <li><strong>התאמה בין תתי-קטעים:</strong> לכל חלוקה של \([1,2]\) לתתי-קטעים \([x_1,x_2]\), הכפלת הקצוות פי \(2\) נותנת התאמה חד-חד-ערכית לחלוקה של \([2,4]\) לתתי-הקטעים \([2x_1,2x_2]\).</li>
+            <li><strong>השוואת מלבנים חוסמים (גובה לפי הקצה השמאלי, כי \(f\) יורדת):</strong>
+              <ul>
+                <li>מלבן מתאים ל-\([x_1,x_2]\): \(A_1 = (x_2-x_1)\cdot f(x_1) = (x_2-x_1)\cdot\frac{1}{x_1}\).</li>
+                <li>מלבן מתאים ל-\([2x_1,2x_2]\): הרוחב מוכפל פי \(2\) והגובה נחצה ל-\(2\), ולכן:
+                  $$A_2 = (2x_2-2x_1)\cdot f(2x_1) = 2(x_2-x_1)\cdot\frac{1}{2x_1} = (x_2-x_1)\cdot\frac{1}{x_1} = A_1$$
+                </li>
+              </ul>
+            </li>
+            <li><strong>השוואת מלבנים חסומים (גובה לפי הקצה הימני):</strong> באופן זהה מתקיים \(B_2 = 2(x_2-x_1)\cdot\frac{1}{2x_2} = (x_2-x_1)\cdot\frac{1}{x_2} = B_1\).</li>
+            <li>מאחר שסכום שטחי המלבנים החוסמים וסכום שטחי המלבנים החסומים זהים עבור כל חלוקה (והם סוגרים על \(S_1\) ועל \(S_2\) בהתאמה עד כדי דיוק שרירותי), השטחים שווים בדיוק.</li>
+          </ol>
+          <div class="sol-conclusion">מסקנה: \(S_1 = S_2\).</div>
+          <div class="graphs-row">
+            <div class="graph-box">
+              <div class="graph-caption">זוג מלבנים תואמים לדוגמה: <span class="math-ltr">\(0.5\times 1 = 0.5\)</span> מול <span class="math-ltr">\(1\times 0.5 = 0.5\)</span></div>
+              <div class="svg-mount" id="g12"></div>
+              <div class="graph-legend">
+                <span class="legend-item"><span class="legend-swatch" style="background:var(--s1-fill);border:1.5px solid var(--s1-stroke);"></span>\(S_1\) על \([1,2]\)</span>
+                <span class="legend-item"><span class="legend-swatch" style="background:var(--s2-fill);border:1.5px solid var(--s2-stroke);"></span>\(S_2\) על \([2,4]\)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ======================= חלק ד׳ ======================= -->
+    <section class="part-section" data-part="D">
+      <h2 class="part-title">חלק ד׳: קעירות, מיתרים, טרפזים ומשיקים</h2>
+
+      <!-- תרגיל 13 -->
+      <article class="ex-card">
+        <div class="ex-header">
+          <h3 class="ex-title"><span class="ex-num">תרגיל 13</span>פונקציית שורש קעורה כלפי מעלה מול טרפז</h3>
+          <button class="toggle-sol-btn">הצג פתרון</button>
+        </div>
+        <div class="ex-problem">
+          נתונה הפונקציה \(f(x)=\sqrt{x^2+9}\) בתחום \(0\le x\le 4\).
+          <ul>
+            <li>\(S_1\) הוא השטח הכלוא בין גרף \(f(x)\), ציר ה-\(x\), והישרים \(x=0\) ו-\(x=4\).</li>
+            <li>\(S_2\) הוא שטח הטרפז שקודקודיו הם \((0,0)\), \((4,0)\), \((4,f(4))\) ו-\((0,f(0))\).</li>
+          </ul>
+          קבעו איזה שטח גדול יותר, \(S_1\) או \(S_2\), ונמקו באמצעות תחום הקעירות של \(f(x)\).
+          <div class="graphs-row problem-graphs-row">
+            <div class="graph-box problem-graph-box">
+              <div class="graph-caption">שרטוט הפונקציה <span class="math-ltr">\(f(x)=\sqrt{x^2+9}\)</span> בתחום <span class="math-ltr">\(0\le x\le 4\)</span></div>
+              <div class="svg-mount" id="q13"></div>
+            </div>
+          </div>
+        </div>
+        <div class="ex-solution collapsed">
+          <span class="sol-badge">פתרון מלא</span>
+          <ol class="sol-steps">
+            <li><strong>חיוביות ושטח הטרפז:</strong> \(f(x)\ge 3>0\), \(f(0)=3\), \(f(4)=5\). שטח הטרפז:
+              $$S_2 = \frac{3+5}{2}\cdot 4 = 16$$
+            </li>
+            <li><strong>בדיקת קעירות:</strong>
+              $$f'(x)=\frac{x}{\sqrt{x^2+9}}, \qquad f''(x)=\frac{\sqrt{x^2+9}-\frac{x^2}{\sqrt{x^2+9}}}{x^2+9}=\frac{9}{(x^2+9)^{3/2}}>0$$
+            </li>
+            <li>כיוון ש-\(f''(x)>0\) לכל \(x\in[0,4]\), הפונקציה קעורה כלפי מעלה (\(\cup\)), ולכן גרף \(f(x)\) נמצא כולו (למעט נקודות הקצה) <strong>מתחת</strong> למיתר המחבר את \((0,3)\) ו-\((4,5)\).</li>
+          </ol>
+          <div class="sol-conclusion">מסקנה: \(S_1 < S_2\) (בפרט \(S_1 < 16\)).</div>
+          <div class="graphs-row">
+            <div class="graph-box">
+              <div class="graph-caption">גרף <span class="math-ltr">\(f(x)=\sqrt{x^2+9}\)</span> מתחת למיתר הטרפז (<span class="math-ltr">\(S_2=16\)</span>)</div>
+              <div class="svg-mount" id="g13"></div>
+              <div class="graph-legend">
+                <span class="legend-item"><span class="legend-swatch" style="background:var(--s1-fill);border:1.5px solid var(--s1-stroke);"></span>\(S_1\)</span>
+                <span class="legend-item"><span class="legend-swatch" style="background:transparent;border:1.5px dashed #b91c1c;"></span>מיתר הטרפז \(S_2\)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- תרגיל 14 -->
+      <article class="ex-card">
+        <div class="ex-header">
+          <h3 class="ex-title"><span class="ex-num">תרגיל 14</span>חסם תחתון וחסם עליון לפונקציית שורש</h3>
+          <button class="toggle-sol-btn">הצג פתרון</button>
+        </div>
+        <div class="ex-problem">
+          נתונה הפונקציה \(f(x)=\sqrt{x}\) בתחום \(1\le x\le 9\).
+          <ul>
+            <li>\(S_1\) הוא השטח הכלוא בין גרף \(f(x)\), ציר ה-\(x\), והישרים \(x=1\) ו-\(x=9\).</li>
+            <li>\(S_2\) הוא שטח הטרפז הכלוא בין המיתר המחבר את \((1,f(1))\) ו-\((9,f(9))\), ציר ה-\(x\), והישרים \(x=1\) ו-\(x=9\).</li>
+            <li>\(S_3\) הוא שטח הטרפז הכלוא בין המשיק לגרף \(f(x)\) בנקודה שבה \(x=4\), ציר ה-\(x\), והישרים \(x=1\) ו-\(x=9\).</li>
+          </ul>
+          סדרו את \(S_1, S_2, S_3\) מהקטן לגדול, ונמקו תוך חישוב \(S_2\) ו-\(S_3\).
+          <div class="graphs-row problem-graphs-row">
+            <div class="graph-box problem-graph-box">
+              <div class="graph-caption">שרטוט הפונקציה <span class="math-ltr">\(f(x)=\sqrt{x}\)</span> בתחום <span class="math-ltr">\(1\le x\le 9\)</span></div>
+              <div class="svg-mount" id="q14"></div>
+            </div>
+          </div>
+        </div>
+        <div class="ex-solution collapsed">
+          <span class="sol-badge">פתרון מלא</span>
+          <ol class="sol-steps">
+            <li><strong>קעירות:</strong> \(f'(x)=\frac{1}{2\sqrt{x}}\), \(f''(x)=-\frac{1}{4x\sqrt{x}}<0\) לכל \(x>0\). הפונקציה חיובית וקעורה כלפי מטה (\(\cap\)) ב-\([1,9]\).</li>
+            <li><strong>הטרפז על המיתר (\(S_2\)):</strong> הקצוות הם \((1,1)\) ו-\((9,3)\). בגלל קעירות כלפי מטה, הגרף נמצא <strong>מעל</strong> המיתר ב-\((1,9)\), לכן \(S_2 < S_1\). שטח הטרפז:
+              $$S_2 = \frac{1+3}{2}\cdot(9-1) = 16$$
+            </li>
+            <li><strong>הטרפז תחת המשיק (\(S_3\)):</strong> נקודת ההשקה היא \((4,2)\) והשיפוע \(f'(4)=\frac{1}{4}\). משוואת המשיק:
+              $$y-2=\frac{1}{4}(x-4) \implies y=\frac{1}{4}x+1$$
+              ערכי המשיק בקצוות: \(y(1)=1.25\), \(y(9)=3.25\). בגלל קעירות כלפי מטה, הגרף נמצא <strong>מתחת</strong> למשיק (פרט לנקודת ההשקה), לכן \(S_1 < S_3\). שטח הטרפז:
+              $$S_3 = \frac{1.25+3.25}{2}\cdot(9-1) = 18$$
+            </li>
+          </ol>
+          <div class="sol-conclusion">מסקנה: \(S_2 < S_1 < S_3\) (כלומר \(16 < S_1 < 18\)).</div>
+          <div class="graphs-row">
+            <div class="graph-box">
+              <div class="graph-caption">מיתר מתחת לגרף (<span class="math-ltr">\(S_2=16\)</span>) ומשיק מעל הגרף (<span class="math-ltr">\(S_3=18\)</span>)</div>
+              <div class="svg-mount" id="g14"></div>
+              <div class="graph-legend">
+                <span class="legend-item"><span class="legend-swatch" style="background:var(--s1-fill);border:1.5px solid var(--s1-stroke);"></span>\(S_1\)</span>
+                <span class="legend-item"><span class="legend-swatch" style="background:transparent;border:1.5px dashed #7e22ce;"></span>מיתר (\(S_2=16\))</span>
+                <span class="legend-item"><span class="legend-swatch" style="background:transparent;border:1.5px dashed #b91c1c;"></span>משיק ב-\((4,2)\) (\(S_3=18\))</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- תרגיל 15 -->
+      <article class="ex-card">
+        <div class="ex-header">
+          <h3 class="ex-title"><span class="ex-num">תרגיל 15</span>משולשים מול פונקציה טריגונומטרית</h3>
+          <button class="toggle-sol-btn">הצג פתרון</button>
+        </div>
+        <div class="ex-problem">
+          נתונה הפונקציה \(f(x)=\sin(x)\) בתחום \(0\le x\le\frac{\pi}{2}\).
+          <ul>
+            <li>\(S_1\) הוא השטח הכלוא בין גרף \(f(x)\), ציר ה-\(x\), והישר \(x=\frac{\pi}{2}\).</li>
+            <li>\(S_2\) הוא השטח הכלוא בין המשיק לגרף \(f(x)\) בראשית הצירים \((0,0)\), ציר ה-\(x\), והישר \(x=\frac{\pi}{2}\).</li>
+            <li>\(S_3\) הוא שטח המשולש שקודקודיו הם \((0,0)\), \(\left(\frac{\pi}{2},0\right)\) ו-\(\left(\frac{\pi}{2},1\right)\).</li>
+          </ul>
+          סדרו את \(S_1, S_2, S_3\) מהקטן לגדול, ונמקו באמצעות קעירות הפונקציה.
+          <div class="graphs-row problem-graphs-row">
+            <div class="graph-box problem-graph-box">
+              <div class="graph-caption">שרטוט הפונקציה <span class="math-ltr">\(f(x)=\sin(x)\)</span> בתחום <span class="math-ltr">\(0\le x\le\frac{\pi}{2}\)</span></div>
+              <div class="svg-mount" id="q15"></div>
+            </div>
+          </div>
+        </div>
+        <div class="ex-solution collapsed">
+          <span class="sol-badge">פתרון מלא</span>
+          <ol class="sol-steps">
+            <li><strong>קעירות:</strong> \(f'(x)=\cos(x)\), \(f''(x)=-\sin(x)<0\) לכל \(x\in\left(0,\frac{\pi}{2}\right]\). לכן \(\sin(x)\) חיובית וקעורה כלפי מטה (\(\cap\)).</li>
+            <li><strong>משולש \(S_3\) (מיתר):</strong> היתר מחבר את \((0,0)\) ו-\(\left(\frac{\pi}{2},1\right)\). הגרף נמצא <strong>מעל</strong> המיתר ב-\(\left(0,\frac{\pi}{2}\right)\), לכן \(S_3 < S_1\). שטחו: \(S_3=\frac{1}{2}\cdot\frac{\pi}{2}\cdot 1=\frac{\pi}{4}\approx 0.785\).</li>
+            <li><strong>משולש \(S_2\) (משיק בראשית):</strong> שיפוע המשיק \(f'(0)=\cos(0)=1\), ולכן משוואתו \(y=x\). בגלל הקעירות כלפי מטה, הגרף נמצא <strong>מתחת</strong> למשיק ב-\(\left(0,\frac{\pi}{2}\right]\), לכן \(S_1 < S_2\). שטחו: \(S_2=\frac{1}{2}\cdot\frac{\pi}{2}\cdot\frac{\pi}{2}=\frac{\pi^2}{8}\approx 1.234\).</li>
+          </ol>
+          <div class="sol-conclusion">מסקנה: \(S_3 < S_1 < S_2\) (כלומר \(\frac{\pi}{4} < S_1 < \frac{\pi^2}{8}\)).</div>
+          <div class="graphs-row">
+            <div class="graph-box">
+              <div class="graph-caption">מיתר (<span class="math-ltr">\(S_3=\pi/4\)</span>) מתחת ל-<span class="math-ltr">\(\sin x\)</span> ומשיק <span class="math-ltr">\(y=x\)</span> (<span class="math-ltr">\(S_2=\pi^2/8\)</span>) מעליו</div>
+              <div class="svg-mount" id="g15"></div>
+              <div class="graph-legend">
+                <span class="legend-item"><span class="legend-swatch" style="background:var(--s1-fill);border:1.5px solid var(--s1-stroke);"></span>\(S_1\)</span>
+                <span class="legend-item"><span class="legend-swatch" style="background:transparent;border:1.5px dashed #15803d;"></span>מיתר (\(S_3\))</span>
+                <span class="legend-item"><span class="legend-swatch" style="background:transparent;border:1.5px dashed #b91c1c;"></span>משיק \(y=x\) (\(S_2\))</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- תרגיל 16 -->
+      <article class="ex-card">
+        <div class="ex-header">
+          <h3 class="ex-title"><span class="ex-num">תרגיל 16</span>השוואה על קטעים שונים ברוחבם סביב נקודת פיתול</h3>
+          <button class="toggle-sol-btn">הצג פתרון</button>
+        </div>
+        <div class="ex-problem">
+          נתונה הפונקציה \(f(x)=\frac{4}{x^2+3}\).
+          <ul>
+            <li>\(S_1\) הוא השטח הכלוא בין גרף \(f(x)\), ציר ה-\(x\), והישרים \(x=-1\) ו-\(x=1\).</li>
+            <li>\(S_2\) הוא השטח הכלוא בין גרף \(f(x)\), ציר ה-\(x\), והישרים \(x=1\) ו-\(x=4\).</li>
+          </ul>
+          מצאו את נקודות הפיתול של \(f(x)\), והוכיחו כי \(S_1 > S_2\).
+          <div class="graphs-row problem-graphs-row">
+            <div class="graph-box problem-graph-box">
+              <div class="graph-caption">שרטוט הפונקציה <span class="math-ltr">\(f(x)=\frac{4}{x^2+3}\)</span></div>
+              <div class="svg-mount" id="q16"></div>
+            </div>
+          </div>
+        </div>
+        <div class="ex-solution collapsed">
+          <span class="sol-badge">פתרון מלא</span>
+          <ol class="sol-steps">
+            <li><strong>מציאת נקודות פיתול:</strong>
+              $$f'(x)=\frac{-8x}{(x^2+3)^2}, \qquad f''(x)=\frac{-8(x^2+3)+32x^2}{(x^2+3)^3}=\frac{24(x-1)(x+1)}{(x^2+3)^3}$$
+              \(f''(x)=0 \implies x=\pm 1\). לפי סימן המונה:
+              <ul>
+                <li>ב-\((-1,1)\): \(f''(x)<0\) (קעורה כלפי מטה, \(\cap\)).</li>
+                <li>ב-\((-\infty,-1)\) וב-\((1,\infty)\): \(f''(x)>0\) (קעורה כלפי מעלה, \(\cup\)).</li>
+              </ul>
+              לכן נקודות הפיתול הן \((-1,1)\) ו-\((1,1)\).
+            </li>
+            <li><strong>חסם תחתון ל-\(S_1\):</strong> בקטע \((-1,1)\) הפונקציה קעורה כלפי מטה, לכן הגרף נמצא <strong>מעל</strong> המיתר המחבר את \((-1,1)\) ו-\((1,1)\) (הישר \(y=1\)):
+              $$S_1 > 1\cdot\bigl(1-(-1)\bigr) = 2$$
+            </li>
+            <li><strong>חסם עליון ל-\(S_2\):</strong> בקטע \((1,4)\) הפונקציה קעורה כלפי מעלה, לכן הגרף נמצא <strong>מתחת</strong> למיתר המחבר את \((1,1)\) ו-\(\left(4,\frac{4}{19}\right)\). שטח הטרפז:
+              $$T_2 = \frac{1+\frac{4}{19}}{2}\cdot(4-1) = \frac{23}{38}\cdot 3 = \frac{69}{38} < \frac{76}{38} = 2 \implies S_2 < \frac{69}{38} < 2$$
+            </li>
+          </ol>
+          <div class="sol-conclusion">מסקנה: \(S_2 < \frac{69}{38} < 2 < S_1\), ולכן \(S_1 > S_2\).</div>
+          <div class="graphs-row">
+            <div class="graph-box">
+              <div class="graph-caption">נקודות פיתול <span class="math-ltr">\((-1,1)\)</span> ו-<span class="math-ltr">\((1,1)\)</span>, מלבן חסום (<span class="math-ltr">\(2\)</span>) וטרפז חוסם (<span class="math-ltr">\(69/38\)</span>)</div>
+              <div class="svg-mount" id="g16"></div>
+              <div class="graph-legend">
+                <span class="legend-item"><span class="legend-swatch" style="background:var(--s1-fill);border:1.5px solid var(--s1-stroke);"></span>\(S_1\)</span>
+                <span class="legend-item"><span class="legend-swatch" style="background:var(--s2-fill);border:1.5px solid var(--s2-stroke);"></span>\(S_2\)</span>
+                <span class="legend-item"><span class="legend-swatch" style="background:transparent;border:1.5px dashed #b91c1c;"></span>מיתרים</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ======================= חלק ה׳ ======================= -->
+    <section class="part-section" data-part="E">
+      <h2 class="part-title">חלק ה׳: חסימה על ידי מלבנים, משולשים וטרפזים</h2>
+
+      <!-- תרגיל 17 -->
+      <article class="ex-card">
+        <div class="ex-header">
+          <h3 class="ex-title"><span class="ex-num">תרגיל 17</span>מציאת מקסימום וחסימה במלבנים</h3>
+          <button class="toggle-sol-btn">הצג פתרון</button>
+        </div>
+        <div class="ex-problem">
+          נתונה הפונקציה \(f(x)=\frac{2x}{x^2+1}\) בתחום \(x\ge 0\).
+          <ul>
+            <li>\(S_1\) הוא השטח הכלוא בין גרף \(f(x)\), ציר ה-\(x\), והישרים \(x=0\) ו-\(x=1\).</li>
+            <li>\(S_2\) הוא השטח הכלוא בין גרף \(f(x)\), ציר ה-\(x\), והישרים \(x=1\) ו-\(x=3\).</li>
+          </ul>
+          קבעו איזה שטח גדול יותר, \(S_1\) או \(S_2\), ונמקו באמצעות מלבן חוסם ל-\(S_1\) ומלבן חסום ב-\(S_2\).
+          <div class="graphs-row problem-graphs-row">
+            <div class="graph-box problem-graph-box">
+              <div class="graph-caption">שרטוט הפונקציה <span class="math-ltr">\(f(x)=\frac{2x}{x^2+1}\)</span> בתחום <span class="math-ltr">\(x\ge 0\)</span></div>
+              <div class="svg-mount" id="q17"></div>
+            </div>
+          </div>
+        </div>
+        <div class="ex-solution collapsed">
+          <span class="sol-badge">פתרון מלא</span>
+          <ol class="sol-steps">
+            <li><strong>חקירת קיצון וחיוביות:</strong> \(f(0)=0\), \(f(x)>0\) לכל \(x>0\). נגזור:
+              $$f'(x)=\frac{2(x^2+1)-2x\cdot 2x}{(x^2+1)^2}=\frac{2(1-x^2)}{(x^2+1)^2}=\frac{2(1-x)(1+x)}{(x^2+1)^2}$$
+              ב-\([0,1)\), \(f'(x)>0\) (עולה); ב-\((1,\infty)\), \(f'(x)<0\) (יורדת). לכן \((1,1)\) היא נקודת המקסימום המוחלט בתחום \([0,\infty)\).
+            </li>
+            <li><strong>מלבן חוסם ל-\(S_1\):</strong> ב-\([0,1)\) מתקיים \(0\le f(x)<f(1)=1\), לכן \(S_1 < 1\cdot 1 = 1\).</li>
+            <li><strong>מלבן חסום ב-\(S_2\):</strong> בגלל הירידה הממש ב-\([1,3]\), לכל \(x\in[1,3)\) מתקיים \(f(x)>f(3)=\frac{6}{10}=0.6\), לכן \(S_2 > (3-1)\cdot 0.6 = 1.2\).</li>
+          </ol>
+          <div class="sol-conclusion">מסקנה: \(S_1 < 1 < 1.2 < S_2\), ולכן \(S_2 > S_1\).</div>
+          <div class="graphs-row">
+            <div class="graph-box">
+              <div class="graph-caption">מקסימום <span class="math-ltr">\((1,1)\)</span>, מלבן חוסם (<span class="math-ltr">\(1\)</span>) ומלבן חסום (<span class="math-ltr">\(1.2\)</span>)</div>
+              <div class="svg-mount" id="g17"></div>
+              <div class="graph-legend">
+                <span class="legend-item"><span class="legend-swatch" style="background:var(--s1-fill);border:1.5px solid var(--s1-stroke);"></span>\(S_1\) (חסום ב-\(1\))</span>
+                <span class="legend-item"><span class="legend-swatch" style="background:var(--s2-fill);border:1.5px solid var(--s2-stroke);"></span>\(S_2\) (מעל \(1.2\))</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- תרגיל 18 -->
+      <article class="ex-card">
+        <div class="ex-header">
+          <h3 class="ex-title"><span class="ex-num">תרגיל 18</span>פרבולה – שילוב מיתרים ומשיק (קטע רחב מול קטע צר)</h3>
+          <button class="toggle-sol-btn">הצג פתרון</button>
+        </div>
+        <div class="ex-problem">
+          נתונה הפרבולה \(f(x)=x^2-4x+5\).
+          <ul>
+            <li>\(S_1\) הוא השטח הכלוא בין גרף \(f(x)\), ציר ה-\(x\), והישרים \(x=1\) ו-\(x=3\).</li>
+            <li>\(S_2\) הוא השטח הכלוא בין גרף \(f(x)\), ציר ה-\(x\), והישרים \(x=3\) ו-\(x=4\).</li>
+          </ul>
+          הוכיחו כי \(S_2 > S_1\) באמצעות שני מיתרים ב-\(S_1\) והמשיק בנקודה \(x=3\) ב-\(S_2\).
+          <div class="graphs-row problem-graphs-row">
+            <div class="graph-box problem-graph-box">
+              <div class="graph-caption">שרטוט הפונקציה <span class="math-ltr">\(f(x)=x^2-4x+5\)</span></div>
+              <div class="svg-mount" id="q18"></div>
+            </div>
+          </div>
+        </div>
+        <div class="ex-solution collapsed">
+          <span class="sol-badge">פתרון מלא</span>
+          <ol class="sol-steps">
+            <li><strong>חיוביות וקעירות:</strong> \(f(x)=(x-2)^2+1\ge 1>0\). כמו כן \(f'(x)=2x-4\) ו-\(f''(x)=2>0\), כך שהפרבולה קעורה כלפי מעלה (\(\cup\)) בכל התחום. נקודות עיקריות: \((1,2),(2,1),(3,2),(4,5)\).</li>
+            <li><strong>חסם עליון ל-\(S_1\) (שני מיתרים):</strong> בגלל הקעירות כלפי מעלה, הגרף נמצא <strong>מתחת</strong> למיתרים:
+              <ul>
+                <li>מיתר \((1,2)-(2,1)\): טרפז \(T_1=\frac{2+1}{2}\cdot 1=1.5\).</li>
+                <li>מיתר \((2,1)-(3,2)\): טרפז \(T_2=\frac{1+2}{2}\cdot 1=1.5\).</li>
+              </ul>
+              מכאן \(S_1 < 1.5+1.5 = 3\).
+            </li>
+            <li><strong>חסם תחתון ל-\(S_2\) (משיק ב-\(x=3\)):</strong> שיפוע המשיק ב-\((3,2)\) הוא \(f'(3)=2\), ומשוואתו \(y-2=2(x-3)\implies y=2x-4\). בקצוות \([3,4]\): \(y(3)=2>0\), \(y(4)=4>0\). בגלל הקעירות כלפי מעלה, הגרף נמצא <strong>מעל</strong> המשיק ב-\((3,4]\). שטח הטרפז תחת המשיק:
+              $$T_{\text{tan}}=\frac{2+4}{2}\cdot 1=3 \implies S_2>3$$
+            </li>
+          </ol>
+          <div class="sol-conclusion">מסקנה: \(S_1 < 3 < S_2\), ולכן \(S_2 > S_1\).</div>
+          <div class="graphs-row">
+            <div class="graph-box">
+              <div class="graph-caption">שני מיתרים חוסמים (<span class="math-ltr">\(3\)</span>) ב-<span class="math-ltr">\(S_1\)</span> מול משיק חסום (<span class="math-ltr">\(3\)</span>) ב-<span class="math-ltr">\(S_2\)</span></div>
+              <div class="svg-mount" id="g18"></div>
+              <div class="graph-legend">
+                <span class="legend-item"><span class="legend-swatch" style="background:var(--s1-fill);border:1.5px solid var(--s1-stroke);"></span>\(S_1\) (&lt; 3)</span>
+                <span class="legend-item"><span class="legend-swatch" style="background:var(--s2-fill);border:1.5px solid var(--s2-stroke);"></span>\(S_2\) (&gt; 3)</span>
+                <span class="legend-item"><span class="legend-swatch" style="background:transparent;border:1.5px dashed #b91c1c;"></span>מיתרים ומשיק</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ======================= חלק ו׳ ======================= -->
+    <section class="part-section" data-part="F">
+      <h2 class="part-title">חלק ו׳: שאלות אתגר משולבות ברמת בגרות 571</h2>
+
+      <!-- תרגיל 19 -->
+      <article class="ex-card">
+        <div class="ex-header">
+          <h3 class="ex-title"><span class="ex-num">תרגיל 19</span>השוואת עודף וגרעון מעל ומתחת לישר אופקי</h3>
+          <button class="toggle-sol-btn">הצג פתרון</button>
+        </div>
+        <div class="ex-problem">
+          נתונה הפונקציה \(f(x)=\frac{1}{2+\sin(x)}\) בתחום \(0\le x\le 2\pi\).
+          <ul>
+            <li>\(S_1\) הוא השטח הכלוא בין גרף \(f(x)\), ציר ה-\(x\), והישרים \(x=0\) ו-\(x=2\pi\).</li>
+            <li>\(S_2\) הוא שטח המלבן הכלוא בין הישר \(y=\frac{1}{2}\), ציר ה-\(x\), והישרים \(x=0\) ו-\(x=2\pi\).</li>
+          </ul>
+          הוכיחו כי \(S_1 > \pi\) על ידי השוואת \(\frac{1}{2}-f(t)\) ו-\(f(\pi+t)-\frac{1}{2}\) לכל \(t\in(0,\pi)\).
+          <div class="graphs-row problem-graphs-row">
+            <div class="graph-box problem-graph-box">
+              <div class="graph-caption">שרטוט הפונקציה <span class="math-ltr">\(f(x)=\frac{1}{2+\sin(x)}\)</span> בתחום <span class="math-ltr">\(0\le x\le 2\pi\)</span></div>
+              <div class="svg-mount" id="q19"></div>
+            </div>
+          </div>
+        </div>
+        <div class="ex-solution collapsed">
+          <span class="sol-badge">פתרון מלא</span>
+          <ol class="sol-steps">
+            <li><strong>חיוביות ושטח המלבן:</strong> \(1\le 2+\sin(x)\le 3 \implies \frac{1}{3}\le f(x)\le 1\). שטח המלבן הוא \(S_2 = \frac{1}{2}\cdot 2\pi = \pi\).</li>
+            <li><strong>חלוקה לגרעון ועודף סביב \(y=\frac{1}{2}\):</strong>
+              <ul>
+                <li>ב-\((0,\pi)\): \(\sin(x)>0 \implies f(x)<\frac{1}{2}\) (אזור גרעון \(A_{\text{def}}\)).</li>
+                <li>ב-\((\pi,2\pi)\): \(\sin(x)<0 \implies f(x)>\frac{1}{2}\) (אזור עודף \(A_{\text{exc}}\)).</li>
+              </ul>
+              מתקיים \(S_1 = \pi - A_{\text{def}} + A_{\text{exc}}\).
+            </li>
+            <li><strong>השוואה נקודתית לכל \(t\in(0,\pi)\) (נשתמש ב-\(\sin(\pi+t)=-\sin(t)\)):</strong>
+              $$d(t)=\frac{1}{2}-f(t)=\frac{1}{2}-\frac{1}{2+\sin(t)}=\frac{\sin(t)}{2\bigl(2+\sin(t)\bigr)}$$
+              $$e(t)=f(\pi+t)-\frac{1}{2}=\frac{1}{2-\sin(t)}-\frac{1}{2}=\frac{\sin(t)}{2\bigl(2-\sin(t)\bigr)}$$
+              מאחר ש-\(0<\sin(t)\le 1\), המונה \(\sin(t)\) חיובי, והמכנים מקיימים \(0<2(2-\sin t)<2(2+\sin t)\). לכן לכל \(t\in(0,\pi)\) מתקיים \(e(t)>d(t)\).
+            </li>
+            <li>מכאן שטח העודף גדול משטח הגרעון: \(A_{\text{exc}} > A_{\text{def}}\).</li>
+          </ol>
+          <div class="sol-conclusion">מסקנה: \(S_1 = \pi + (A_{\text{exc}} - A_{\text{def}}) > \pi\).</div>
+          <div class="graphs-row">
+            <div class="graph-box">
+              <div class="graph-caption">גרעון ב-<span class="math-ltr">\((0,\pi)\)</span> מול עודף ב-<span class="math-ltr">\((\pi,2\pi)\)</span> ביחס ל-<span class="math-ltr">\(y=1/2\)</span></div>
+              <div class="svg-mount" id="g19a"></div>
+            </div>
+            <div class="graph-box">
+              <div class="graph-caption">השוואה ישירה: <span class="math-ltr">\(e(t) > d(t)\)</span> לכל <span class="math-ltr">\(t\in(0,\pi)\)</span></div>
+              <div class="svg-mount" id="g19b"></div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- תרגיל 20 -->
+      <article class="ex-card allow-split-in-full-print">
+        <div class="ex-header">
+          <h3 class="ex-title"><span class="ex-num">תרגיל 20</span>שטח מעל ציר ה-\(x\) מול שטח מתחת לציר ה-\(x\) עם פרמטר</h3>
+          <button class="toggle-sol-btn">הצג פתרון</button>
+        </div>
+        <div class="ex-problem">
+          נתונה הפונקציה \(f(x)=x(x-1)(x-c)\), כאשר \(c>1\) פרמטר.
+          <ul>
+            <li>\(S_1\) הוא השטח הכלוא בין גרף \(f(x)\) לציר ה-\(x\) בתחום \(0\le x\le 1\) (מעל הציר).</li>
+            <li>\(S_2\) הוא השטח הכלוא בין גרף \(f(x)\) לציר ה-\(x\) בתחום \(1\le x\le c\) (מתחת לציר).</li>
+          </ul>
+          הוכיחו לכל אחד מהמקרים הבאים את הקשר בין \(S_1\) ל-\(S_2\):
+          <ul>
+            <li><strong>א.</strong> עבור \(c=2\): הוכיחו כי \(S_1=S_2\).</li>
+            <li><strong>ב.</strong> עבור \(c>2\): הוכיחו כי \(S_2>S_1\) (רמז: השוו את \(f(t)\) ל-\(|f(c-t)|\) לכל \(t\in(0,1)\)).</li>
+            <li><strong>ג.</strong> עבור \(1<c<2\): הוכיחו כי \(S_1>S_2\) (רמז: סמנו \(d=c-1\) והשוו את \(f(1-s)\) ל-\(|f(1+s)|\) לכל \(s\in(0,d)\)).</li>
+          </ul>
+          <div class="graphs-row problem-graphs-row">
+            <div class="graph-box problem-graph-box">
+              <div class="graph-caption">שרטוט סכמטי של הפונקציה <span class="math-ltr">\(f(x)=x(x-1)(x-c)\)</span> עבור <span class="math-ltr">\(c>1\)</span></div>
+              <div class="svg-mount" id="q20"></div>
+            </div>
+          </div>
+        </div>
+        <div class="ex-solution collapsed">
+          <span class="sol-badge">פתרון מלא</span>
+          <ol class="sol-steps">
+            <li><strong>סעיף א׳ (\(c=2\)):</strong> \(f(x)=x(x-1)(x-2)\). לכל \(s\in(0,1)\):
+              $$f(1-s)=(1-s)(-s)(-1-s)=s(1-s^2)>0$$
+              $$f(1+s)=(1+s)(s)(s-1)=-s(1-s^2)<0$$
+              לכן \(f(1-s)=-f(1+s)=|f(1+s)|\) — קיימת סימטריה מרכזית (סיבוב \(180^\circ\)) סביב הנקודה \((1,0)\), ולכן <strong>\(S_1=S_2\)</strong>.
+            </li>
+            <li><strong>סעיף ב׳ (\(c>2\)):</strong> מתקיים \(c-1>1\), לכן הקטע \([c-1,c]\) (ברוחב \(1\)) מוכל ממש ב-\((1,c]\). נסמן ב-\(S_2^*\) את חלקו של \(S_2\) על \([c-1,c]\), ואז \(S_2>S_2^*\) (כי נותרת רצועה חיובית ב-\((1,c-1)\)). לכל \(t\in(0,1)\):
+              $$f(t)=t(1-t)(c-t)>0, \qquad |f(c-t)|=t(c-t)(c-t-1)>0$$
+              $$|f(c-t)|-f(t)=t(c-t)\bigl[(c-t-1)-(1-t)\bigr]=t(c-t)(c-2)>0$$
+              (שכן \(t>0\), \(c-t>1>0\), \(c-2>0\)). מכאן \(S_2^*>S_1\), וביחד <strong>\(S_2>S_2^*>S_1\)</strong>.
+            </li>
+            <li><strong>סעיף ג׳ (\(1<c<2\)):</strong> נסמן \(d=c-1\), כך ש-\(0<d<1\). הקטע \([1-d,1]\) (ברוחב \(d\)) מוכל ממש ב-\((0,1]\). נסמן ב-\(S_1^*\) את חלקו של \(S_1\) על \([1-d,1]\), ואז \(S_1>S_1^*\). לכל \(s\in(0,d)\) (עם \(c=1+d\)):
+              $$f(1-s)=s(1-s)(d+s)>0, \qquad |f(1+s)|=s(1+s)(d-s)>0$$
+              $$f(1-s)-|f(1+s)|=s\bigl[(1-s)(d+s)-(1+s)(d-s)\bigr]=2s^2(1-d)>0$$
+              (שכן \(s>0\) ו-\(1-d>0\)). מכאן \(S_1^*>S_2\), וביחד <strong>\(S_1>S_1^*>S_2\)</strong>.
+            </li>
+          </ol>
+          <div class="sol-conclusion">סיכום: עבור \(c=2\): \(S_1=S_2\) · עבור \(c>2\): \(S_2>S_1\) · עבור \(1<c<2\): \(S_1>S_2\).</div>
+
+          <div class="graphs-row triple">
+            <div class="graph-box">
+              <div class="graph-caption">מקרה א׳: <span class="math-ltr">\(c=2\)</span> (<span class="math-ltr">\(S_1=S_2\)</span>)</div>
+              <div class="svg-mount" id="g20a"></div>
+            </div>
+            <div class="graph-box">
+              <div class="graph-caption">מקרה ב׳: <span class="math-ltr">\(c=2.8\)</span> (<span class="math-ltr">\(S_2>S_2^*>S_1\)</span>)</div>
+              <div class="svg-mount" id="g20b"></div>
+            </div>
+            <div class="graph-box">
+              <div class="graph-caption">מקרה ג׳: <span class="math-ltr">\(c=1.6\)</span> (<span class="math-ltr">\(S_1>S_1^*>S_2\)</span>)</div>
+              <div class="svg-mount" id="g20c"></div>
+            </div>
+          </div>
+
+          <!-- מעבדה אינטראקטיבית ל-c (מוסתרת בהדפסה) -->
+          <div class="interactive-lab no-print">
+            <div class="lab-header">
+              <div class="lab-title">בדיקה אינטראקטיבית של <span class="math-ltr">\(f(x)=x(x-1)(x-c)\)</span></div>
+              <div class="slider-wrap">
+                <label for="cSlider"><strong>ערך <span class="math-ltr">\(c\)</span>:</strong> <span id="cVal" class="math-ltr">2.00</span></label>
+                <input type="range" id="cSlider" min="1.2" max="3.2" step="0.05" value="2" />
+              </div>
+              <div class="lab-status math-ltr" id="labStatus">S₁ = S₂</div>
+            </div>
+            <div class="graph-box" style="max-width:640px;margin:0 auto;">
+              <div class="svg-mount" id="g20live"></div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <footer class="doc-footer">
+      הוכן על ידי רגינה צ'ולסקי · שאלון 571 · השוואת שטחים ללא שימוש באינטגרלים
+    </footer>
+  </div>
+
+  <!-- =================================================================
+       מנוע ציור פונקציות מדויק ב-SVG (JavaScript)
+       דוגם כל פונקציה ב-240 נקודות לפחות עם רשת, צירים, שטחים וקווי עזר
+       ================================================================= -->
+  <script>
+    const SVG_NS = 'http://www.w3.org/2000/svg';
+
+    function el(tag, attrs = {}) {
+      const node = document.createElementNS(SVG_NS, tag);
+      for (const [k, v] of Object.entries(attrs)) {
+        node.setAttribute(k, String(v));
+      }
+      return node;
+    }
+
+    function drawGraph(targetId, cfg) {
+      const container = document.getElementById(targetId);
+      if (!container) return;
+      container.innerHTML = '';
+
+      const W = cfg.width || 480;
+      const H = cfg.height || 265;
+      const pad = cfg.pad || { top: 20, right: 24, bottom: 34, left: 42 };
+      const plotW = W - pad.left - pad.right;
+      const plotH = H - pad.top - pad.bottom;
+
+      const xMin = cfg.xMin;
+      const xMax = cfg.xMax;
+      const yMin = cfg.yMin;
+      const yMax = cfg.yMax;
+
+      const sx = (x) => pad.left + ((x - xMin) / (xMax - xMin)) * plotW;
+      const sy = (y) => pad.top + ((yMax - y) / (yMax - yMin)) * plotH;
+
+      const svg = el('svg', {
+        viewBox: `0 0 ${W} ${H}`,
+        width: W,
+        height: H,
+        role: 'img',
+        'aria-label': cfg.aria || 'שרטוט מתמטי'
+      });
+
+      const clipId = `clip-${targetId}-${Math.floor(Math.random() * 1e6)}`;
+      const defs = el('defs');
+      const clipPath = el('clipPath', { id: clipId });
+      clipPath.appendChild(el('rect', { x: pad.left, y: pad.top, width: plotW, height: plotH }));
+      defs.appendChild(clipPath);
+      svg.appendChild(defs);
+
+      // רקע לבן נקי
+      svg.appendChild(el('rect', { x: 0, y: 0, width: W, height: H, fill: '#ffffff' }));
+
+      // רשת משבצות עדינה
+      const gridG = el('g', { stroke: '#e2e8f0', 'stroke-width': 1 });
+      if (cfg.xGrid) {
+        cfg.xGrid.forEach((gx) => {
+          const px = sx(gx);
+          gridG.appendChild(el('line', { x1: px, y1: pad.top, x2: px, y2: pad.top + plotH }));
+        });
+      }
+      if (cfg.yGrid) {
+        cfg.yGrid.forEach((gy) => {
+          const py = sy(gy);
+          gridG.appendChild(el('line', { x1: pad.left, y1: py, x2: pad.left + plotW, y2: py }));
+        });
+      }
+      svg.appendChild(gridG);
+
+      // שכבת שטחים מוצללים (גזורה לגבולות הציור)
+      const plotG = el('g', { 'clip-path': `url(#${clipId})` });
+
+      // מילוי שטח בין שתי עקומות או בין עקומה לציר/ישר
+      (cfg.areas || []).forEach((a) => {
+        const steps = a.steps || 180;
+        const pts = [];
+        for (let i = 0; i <= steps; i++) {
+          const x = a.x1 + ((a.x2 - a.x1) * i) / steps;
+          const y = typeof a.yTop === 'function' ? a.yTop(x) : a.yTop;
+          pts.push(`${sx(x).toFixed(2)},${sy(y).toFixed(2)}`);
+        }
+        for (let i = steps; i >= 0; i--) {
+          const x = a.x1 + ((a.x2 - a.x1) * i) / steps;
+          const y = typeof a.yBot === 'function' ? a.yBot(x) : (a.yBot ?? 0);
+          pts.push(`${sx(x).toFixed(2)},${sy(y).toFixed(2)}`);
+        }
+        plotG.appendChild(el('polygon', {
+          points: pts.join(' '),
+          fill: a.fill,
+          stroke: a.stroke || 'none',
+          'stroke-width': a.strokeWidth ?? (a.stroke ? 2.4 : 0),
+          'stroke-linejoin': 'round'
+        }));
+      });
+
+      // מלבנים (חוסמים / חסומים)
+      (cfg.rects || []).forEach((r) => {
+        const rx = Math.min(sx(r.x1), sx(r.x2));
+        const ry = Math.min(sy(r.y1), sy(r.y2));
+        const rw = Math.abs(sx(r.x2) - sx(r.x1));
+        const rh = Math.abs(sy(r.y2) - sy(r.y1));
+        plotG.appendChild(el('rect', {
+          x: rx, y: ry, width: rw, height: rh,
+          fill: r.fill || 'none',
+          stroke: r.stroke || '#0f172a',
+          'stroke-width': r.strokeWidth || 2,
+          'stroke-dasharray': r.dash || '6,4'
+        }));
+      });
+
+      // קטעים / מיתרים / משיקים / קווי גבול
+      (cfg.segments || []).forEach((s) => {
+        plotG.appendChild(el('line', {
+          x1: sx(s.x1), y1: sy(s.y1),
+          x2: sx(s.x2), y2: sy(s.y2),
+          stroke: s.color || '#334155',
+          'stroke-width': s.width || 2,
+          'stroke-dasharray': s.dash || ''
+        }));
+      });
+
+      // צירי x ו-y שחורים
+      const axesG = el('g');
+      const y0InPlot = yMin <= 0 && yMax >= 0;
+      const x0InPlot = xMin <= 0 && xMax >= 0;
+      const xAxisY = y0InPlot ? sy(0) : (yMin > 0 ? pad.top + plotH : pad.top);
+      const yAxisX = x0InPlot ? sx(0) : (xMin > 0 ? pad.left : pad.left + plotW);
+
+      // ציר x + חץ
+      axesG.appendChild(el('line', { x1: pad.left, y1: xAxisY, x2: pad.left + plotW + 6, y2: xAxisY, stroke: '#0f172a', 'stroke-width': 1.6 }));
+      axesG.appendChild(el('polygon', { points: `${pad.left + plotW + 10},${xAxisY} ${pad.left + plotW + 2},${xAxisY - 4} ${pad.left + plotW + 2},${xAxisY + 4}`, fill: '#0f172a' }));
+      // ציר y + חץ
+      axesG.appendChild(el('line', { x1: yAxisX, y1: pad.top + plotH, x2: yAxisX, y2: pad.top - 6, stroke: '#0f172a', 'stroke-width': 1.6 }));
+      axesG.appendChild(el('polygon', { points: `${yAxisX},${pad.top - 10} ${yAxisX - 4},${pad.top - 2} ${yAxisX + 4},${pad.top - 2}`, fill: '#0f172a' }));
+
+      svg.appendChild(plotG);
+      svg.appendChild(axesG);
+
+      // עקומות פונקציות (דגימה של 240 נקודות לפחות)
+      const curvesG = el('g', { 'clip-path': `url(#${clipId})` });
+      (cfg.curves || []).forEach((c) => {
+        const steps = c.steps || 240;
+        const cxMin = c.xMin ?? xMin;
+        const cxMax = c.xMax ?? xMax;
+        let d = '';
+        let penDown = false;
+        for (let i = 0; i <= steps; i++) {
+          const x = cxMin + ((cxMax - cxMin) * i) / steps;
+          const y = c.fn(x);
+          if (!Number.isFinite(y) || y < yMin - 50 || y > yMax + 50) {
+            penDown = false;
+            continue;
+          }
+          const px = sx(x).toFixed(2);
+          const py = sy(y).toFixed(2);
+          d += penDown ? ` L ${px} ${py}` : ` M ${px} ${py}`;
+          penDown = true;
+        }
+        curvesG.appendChild(el('path', {
+          d,
+          fill: 'none',
+          stroke: c.color || '#0f172a',
+          'stroke-width': c.width || 2.6,
+          'stroke-dasharray': c.dash || '',
+          'stroke-linecap': 'round',
+          'stroke-linejoin': 'round'
+        }));
+      });
+      svg.appendChild(curvesG);
+
+      // נקודות מסומנות (קיצון, פיתול, חיתוך, סימטריה)
+      (cfg.points || []).forEach((p) => {
+        svg.appendChild(el('circle', {
+          cx: sx(p.x), cy: sy(p.y), r: p.r || 4.2,
+          fill: p.fill || '#0f172a',
+          stroke: '#ffffff',
+          'stroke-width': 1.5
+        }));
+        if (p.label) {
+          const t = el('text', {
+            x: sx(p.x) + (p.dx || 6),
+            y: sy(p.y) + (p.dy || -8),
+            'font-size': p.fontSize || 12,
+            'font-weight': 700,
+            fill: p.color || '#0f172a',
+            direction: 'ltr',
+            'text-anchor': p.anchor || 'start',
+            'font-family': 'Heebo, Arial, sans-serif'
+          });
+          t.textContent = p.label;
+          svg.appendChild(t);
+        }
+      });
+
+      // תוויות טקסט בתוך המערכת
+      (cfg.labels || []).forEach((l) => {
+        const t = el('text', {
+          x: sx(l.x) + (l.dx || 0),
+          y: sy(l.y) + (l.dy || 0),
+          'font-size': l.fontSize || 13,
+          'font-weight': l.weight || 800,
+          fill: l.color || '#0f172a',
+          direction: l.dir || 'ltr',
+          'text-anchor': l.anchor || 'middle',
+          'font-family': 'Heebo, Arial, sans-serif'
+        });
+        t.textContent = l.text;
+        svg.appendChild(t);
+      });
+
+      // תוויות ציר x ו-y (תמיד direction="ltr" למניעת היפוך מינוס)
+      (cfg.xTicks || []).forEach((tk) => {
+        const val = typeof tk === 'number' ? tk : tk.val;
+        const text = typeof tk === 'number' ? String(tk) : tk.label;
+        const px = sx(val);
+        svg.appendChild(el('line', { x1: px, y1: xAxisY - 4, x2: px, y2: xAxisY + 4, stroke: '#0f172a', 'stroke-width': 1.2 }));
+        const t = el('text', {
+          x: px,
+          y: xAxisY + 18,
+          'font-size': 12,
+          'font-weight': 600,
+          fill: '#334155',
+          direction: 'ltr',
+          'text-anchor': 'middle',
+          'font-family': 'Heebo, Arial, sans-serif'
+        });
+        t.textContent = text;
+        svg.appendChild(t);
+      });
+
+      (cfg.yTicks || []).forEach((tk) => {
+        const val = typeof tk === 'number' ? tk : tk.val;
+        const text = typeof tk === 'number' ? String(tk) : tk.label;
+        const py = sy(val);
+        svg.appendChild(el('line', { x1: yAxisX - 4, y1: py, x2: yAxisX + 4, y2: py, stroke: '#0f172a', 'stroke-width': 1.2 }));
+        const t = el('text', {
+          x: yAxisX - 8,
+          y: py + 4,
+          'font-size': 12,
+          'font-weight': 600,
+          fill: '#334155',
+          direction: 'ltr',
+          'text-anchor': 'end',
+          'font-family': 'Heebo, Arial, sans-serif'
+        });
+        t.textContent = text;
+        svg.appendChild(t);
+      });
+
+      // שמות צירים
+      const xName = el('text', { x: pad.left + plotW + 14, y: xAxisY + 4, 'font-size': 13, 'font-weight': 700, fill: '#0f172a', direction: 'ltr', 'font-family': 'Heebo, Arial, sans-serif' });
+      xName.textContent = 'x';
+      svg.appendChild(xName);
+
+      const yName = el('text', { x: yAxisX - 10, y: pad.top - 10, 'font-size': 13, 'font-weight': 700, fill: '#0f172a', direction: 'ltr', 'text-anchor': 'end', 'font-family': 'Heebo, Arial, sans-serif' });
+      yName.textContent = 'y';
+      svg.appendChild(yName);
+
+      container.appendChild(svg);
+    }
+
+
+    function renderProblemGraphs() {
+      const W = 440, H = 215;
+
+      // שאלה 1: f(x) = sqrt(x^2 + 5), x >= 0
+      drawGraph('q1', {
+        width: W, height: H,
+        xMin: 0, xMax: 3.6, yMin: 0, yMax: 4.5,
+        xGrid: [1, 2, 3], yGrid: [1, 2, 3, 4],
+        xTicks: [1, 2, 3], yTicks: [1, 2, 3, 4],
+        curves: [{ fn: x => Math.sqrt(x*x + 5), xMin: 0, xMax: 3.55, color: '#0f172a', width: 2.5 }]
+      });
+
+      // שאלה 2: f(x) = 6 / (x^2 + 2), x >= 0
+      drawGraph('q2', {
+        width: W, height: H,
+        xMin: 0, xMax: 4, yMin: 0, yMax: 3.4,
+        xGrid: [1, 2, 3, 4], yGrid: [1, 2, 3],
+        xTicks: [1, 2, 3, 4], yTicks: [1, 2, 3],
+        curves: [{ fn: x => 6 / (x*x + 2), xMin: 0, xMax: 4, color: '#0f172a', width: 2.5 }]
+      });
+
+      // שאלה 3: f(x) = 2sin(x) + 1, 0 <= x <= pi/2
+      drawGraph('q3', {
+        width: W, height: H,
+        xMin: 0, xMax: Math.PI / 2 + 0.12, yMin: 0, yMax: 3.4,
+        xGrid: [Math.PI/6, Math.PI/3, Math.PI/2], yGrid: [1, 2, 3],
+        xTicks: [
+          { val: Math.PI/6, label: 'π/6' },
+          { val: Math.PI/3, label: 'π/3' },
+          { val: Math.PI/2, label: 'π/2' }
+        ],
+        yTicks: [1, 2, 3],
+        curves: [{ fn: x => 2 * Math.sin(x) + 1, xMin: 0, xMax: Math.PI / 2, color: '#0f172a', width: 2.5 }]
+      });
+
+      // שאלה 4: f(x) = x + 3, g(x) = sqrt(x + 1), x >= 0
+      drawGraph('q4', {
+        width: W, height: H,
+        xMin: 0, xMax: 4.3, yMin: 0, yMax: 7.5,
+        xGrid: [1, 2, 3, 4], yGrid: [2, 4, 6],
+        xTicks: [1, 2, 3, 4], yTicks: [2, 4, 6],
+        curves: [
+          { fn: x => x + 3, xMin: 0, xMax: 4.3, color: '#0f172a', width: 2.5 },
+          { fn: x => Math.sqrt(x + 1), xMin: 0, xMax: 4.3, color: '#1d4ed8', width: 2.5 }
+        ],
+        labels: [
+          { x: 2.1, y: 5.75, text: 'f(x)', color: '#0f172a', fontSize: 12 },
+          { x: 2.4, y: 1.2, text: 'g(x)', color: '#1d4ed8', fontSize: 12 }
+        ]
+      });
+
+      // שאלה 5: f(x) = (x^2 + 4)/(x^2 + 1)
+      drawGraph('q5', {
+        width: W, height: H,
+        xMin: -3.4, xMax: 3.4, yMin: 0, yMax: 4.4,
+        xGrid: [-3, -2, -1, 1, 2, 3], yGrid: [1, 2, 3, 4],
+        xTicks: [-3, -2, -1, 1, 2, 3], yTicks: [1, 2, 3, 4],
+        curves: [{ fn: x => (x*x + 4) / (x*x + 1), color: '#0f172a', width: 2.5 }]
+      });
+
+      // שאלה 6: f(x) = x^3/(x^2 + 1) + 4
+      drawGraph('q6', {
+        width: W, height: H,
+        xMin: -2.4, xMax: 2.4, yMin: 0, yMax: 6.1,
+        xGrid: [-2, -1, 1, 2], yGrid: [2, 4, 6],
+        xTicks: [-2, -1, 1, 2], yTicks: [2, 4, 6],
+        curves: [{ fn: x => (x*x*x) / (x*x + 1) + 4, color: '#0f172a', width: 2.5 }]
+      });
+
+      // שאלה 7: f(x) = sin(x)/(2 + cos(x)), 0 <= x <= pi
+      drawGraph('q7', {
+        width: W, height: H,
+        xMin: 0, xMax: Math.PI + 0.12, yMin: 0, yMax: 0.72,
+        xGrid: [Math.PI/4, Math.PI/2, Math.PI*3/4, Math.PI], yGrid: [0.2, 0.4, 0.6],
+        xTicks: [{ val: Math.PI/2, label: 'π/2' }, { val: Math.PI, label: 'π' }],
+        yTicks: [0.2, 0.4, 0.6],
+        curves: [{ fn: x => Math.sin(x) / (2 + Math.cos(x)), xMin: 0, xMax: Math.PI, color: '#0f172a', width: 2.5 }]
+      });
+
+      // שאלה 8: f(x) = -x^3 + 6x^2 - 9x + 6
+      drawGraph('q8', {
+        width: W, height: H,
+        xMin: 0, xMax: 4.4, yMin: 0, yMax: 6.8,
+        xGrid: [1, 2, 3, 4], yGrid: [2, 4, 6],
+        xTicks: [1, 2, 3, 4], yTicks: [2, 4, 6],
+        curves: [{ fn: x => -x*x*x + 6*x*x - 9*x + 6, xMin: 0, xMax: 4.22, color: '#0f172a', width: 2.5 }]
+      });
+
+      // שאלה 9: פונקציה כללית עולה וחיובית f(x) והזזתה g(x)=f(x+2)
+      const f9q = x => 0.22 * x * x + 1;
+      drawGraph('q9', {
+        width: W, height: H,
+        xMin: 0, xMax: 4.8, yMin: 0, yMax: 9.8,
+        xGrid: [1, 2, 3, 4], yGrid: [2, 4, 6, 8],
+        xTicks: [], yTicks: [],
+        curves: [
+          { fn: f9q, xMin: 0, xMax: 4.7, color: '#0f172a', width: 2.5 },
+          { fn: x => f9q(x + 2), xMin: 0, xMax: 4.7, color: '#1d4ed8', width: 2.5 }
+        ],
+        labels: [
+          { x: 4.15, y: f9q(4.15) - 1.0, text: 'f(x)', color: '#0f172a', fontSize: 12 },
+          { x: 1.75, y: 6.9, text: 'g(x)=f(x+2)', color: '#1d4ed8', fontSize: 12 }
+        ]
+      });
+
+      // שאלה 10: f(x) = x^2 + 1, g(x) = x^2 + 4
+      drawGraph('q10', {
+        width: W, height: H,
+        xMin: -2.4, xMax: 2.4, yMin: 0, yMax: 8.8,
+        xGrid: [-2, -1, 1, 2], yGrid: [2, 4, 6, 8],
+        xTicks: [-2, -1, 1, 2], yTicks: [2, 4, 6, 8],
+        curves: [
+          { fn: x => x*x + 1, color: '#0f172a', width: 2.5 },
+          { fn: x => x*x + 4, color: '#1d4ed8', width: 2.5 }
+        ],
+        labels: [
+          { x: 1.85, y: 3.0, text: 'f(x)', color: '#0f172a', fontSize: 12 },
+          { x: 0.85, y: 6.9, text: 'g(x)', color: '#1d4ed8', fontSize: 12 }
+        ]
+      });
+
+      // שאלה 11: f(x) = 4/x, g(x) = 5 - x, x > 0
+      drawGraph('q11', {
+        width: W, height: H,
+        xMin: 0, xMax: 4.8, yMin: 0, yMax: 5.4,
+        xGrid: [1, 2, 3, 4], yGrid: [1, 2, 3, 4, 5],
+        xTicks: [1, 2, 3, 4], yTicks: [1, 2, 3, 4, 5],
+        curves: [
+          { fn: x => 4 / x, xMin: 0.74, xMax: 4.8, color: '#0f172a', width: 2.5 },
+          { fn: x => 5 - x, xMin: 0, xMax: 4.8, color: '#1d4ed8', width: 2.5 }
+        ],
+        labels: [
+          { x: 2.95, y: 0.85, text: 'f(x)', color: '#0f172a', fontSize: 12 },
+          { x: 2.55, y: 2.95, text: 'g(x)', color: '#1d4ed8', fontSize: 12 }
+        ]
+      });
+
+      // שאלה 12: f(x) = 1/x, x > 0
+      drawGraph('q12', {
+        width: W, height: H,
+        xMin: 0, xMax: 4.3, yMin: 0, yMax: 1.5,
+        xGrid: [1, 2, 3, 4], yGrid: [0.5, 1],
+        xTicks: [1, 2, 3, 4], yTicks: [0.5, 1],
+        curves: [{ fn: x => 1 / x, xMin: 0.66, xMax: 4.3, color: '#0f172a', width: 2.5 }]
+      });
+
+      // שאלה 13: f(x) = sqrt(x^2 + 9), 0 <= x <= 4
+      drawGraph('q13', {
+        width: W, height: H,
+        xMin: -0.3, xMax: 4.4, yMin: 0, yMax: 5.8,
+        xGrid: [1, 2, 3, 4], yGrid: [1, 2, 3, 4, 5],
+        xTicks: [1, 2, 3, 4], yTicks: [1, 3, 5],
+        curves: [{ fn: x => Math.sqrt(x*x + 9), xMin: 0, xMax: 4, color: '#0f172a', width: 2.5 }]
+      });
+
+      // שאלה 14: f(x) = sqrt(x), 1 <= x <= 9
+      drawGraph('q14', {
+        width: W, height: H,
+        xMin: 0, xMax: 9.5, yMin: 0, yMax: 3.6,
+        xGrid: [1, 4, 9], yGrid: [1, 2, 3],
+        xTicks: [1, 4, 9], yTicks: [1, 2, 3],
+        curves: [{ fn: x => Math.sqrt(x), xMin: 1, xMax: 9, color: '#0f172a', width: 2.5 }]
+      });
+
+      // שאלה 15: f(x) = sin(x), 0 <= x <= pi/2
+      drawGraph('q15', {
+        width: W, height: H,
+        xMin: 0, xMax: Math.PI / 2 + 0.18, yMin: 0, yMax: 1.35,
+        xGrid: [Math.PI/4, Math.PI/2], yGrid: [0.5, 1],
+        xTicks: [{ val: Math.PI/4, label: 'π/4' }, { val: Math.PI/2, label: 'π/2' }],
+        yTicks: [0.5, 1],
+        curves: [{ fn: x => Math.sin(x), xMin: 0, xMax: Math.PI / 2, color: '#0f172a', width: 2.5 }]
+      });
+
+      // שאלה 16: f(x) = 4 / (x^2 + 3)
+      drawGraph('q16', {
+        width: W, height: H,
+        xMin: -1.6, xMax: 4.4, yMin: 0, yMax: 1.55,
+        xGrid: [-1, 1, 2, 3, 4], yGrid: [0.5, 1],
+        xTicks: [-1, 1, 2, 3, 4], yTicks: [0.5, 1],
+        curves: [{ fn: x => 4 / (x*x + 3), color: '#0f172a', width: 2.5 }]
+      });
+
+      // שאלה 17: f(x) = 2x / (x^2 + 1), x >= 0
+      drawGraph('q17', {
+        width: W, height: H,
+        xMin: 0, xMax: 3.5, yMin: 0, yMax: 1.25,
+        xGrid: [1, 2, 3], yGrid: [0.5, 1],
+        xTicks: [1, 2, 3], yTicks: [0.5, 1],
+        curves: [{ fn: x => (2 * x) / (x*x + 1), xMin: 0, xMax: 3.5, color: '#0f172a', width: 2.5 }]
+      });
+
+      // שאלה 18: f(x) = x^2 - 4x + 5
+      drawGraph('q18', {
+        width: W, height: H,
+        xMin: 0, xMax: 4.4, yMin: 0, yMax: 5.6,
+        xGrid: [1, 2, 3, 4], yGrid: [1, 2, 3, 4, 5],
+        xTicks: [1, 2, 3, 4], yTicks: [1, 2, 3, 4, 5],
+        curves: [{ fn: x => x*x - 4*x + 5, xMin: 0, xMax: 4.15, color: '#0f172a', width: 2.5 }]
+      });
+
+      // שאלה 19: f(x) = 1 / (2 + sin(x)), 0 <= x <= 2pi
+      drawGraph('q19', {
+        width: W, height: H,
+        xMin: 0, xMax: 2 * Math.PI + 0.15, yMin: 0, yMax: 1.15,
+        xGrid: [Math.PI/2, Math.PI, 1.5*Math.PI, 2*Math.PI], yGrid: [0.5, 1],
+        xTicks: [
+          { val: Math.PI/2, label: 'π/2' },
+          { val: Math.PI, label: 'π' },
+          { val: 1.5*Math.PI, label: '3π/2' },
+          { val: 2*Math.PI, label: '2π' }
+        ],
+        yTicks: [{ val: 0.5, label: '1/2' }, 1],
+        curves: [{ fn: x => 1 / (2 + Math.sin(x)), xMin: 0, xMax: 2 * Math.PI, color: '#0f172a', width: 2.5 }]
+      });
+
+      // שאלה 20: שרטוט סכמטי של f(x) = x(x - 1)(x - c) עבור c > 1
+      drawGraph('q20', {
+        width: W, height: H,
+        xMin: -0.15, xMax: 2.35, yMin: -0.58, yMax: 0.58,
+        xTicks: [1, { val: 2, label: 'c' }],
+        yTicks: [],
+        curves: [{ fn: x => x * (x - 1) * (x - 2), xMin: -0.08, xMax: 2.15, color: '#0f172a', width: 2.5 }]
+      });
+    }
+
+    function renderAllGraphs() {
+      renderProblemGraphs();
+
+      // תרגיל 1: f(x) = sqrt(x^2 + 5), a = 2
+      drawGraph('g1', {
+        xMin: 0, xMax: 3.6, yMin: 0, yMax: 4.5,
+        xGrid: [1, 2, 3], yGrid: [1, 2, 3, 4],
+        xTicks: [{ val: 1, label: 'a-1' }, { val: 2, label: 'a' }, { val: 3, label: 'a+1' }],
+        yTicks: [1, 2, 3, 4],
+        areas: [
+          { x1: 1, x2: 2, yTop: x => Math.sqrt(x*x + 5), yBot: 0, fill: 'rgba(37,99,235,0.22)', stroke: '#1d4ed8', strokeWidth: 2.6 },
+          { x1: 2, x2: 3, yTop: x => Math.sqrt(x*x + 5), yBot: 0, fill: 'rgba(220,38,38,0.20)', stroke: '#b91c1c', strokeWidth: 2.6 }
+        ],
+        rects: [
+          { x1: 1, x2: 2, y1: 0, y2: 3, stroke: '#1d4ed8', dash: '6,4' },
+          { x1: 2, x2: 3, y1: 0, y2: 3, stroke: '#b91c1c', dash: '6,4' }
+        ],
+        segments: [{ x1: 0, y1: 3, x2: 3.5, y2: 3, color: '#64748b', width: 1.4, dash: '4,4' }],
+        curves: [{ fn: x => Math.sqrt(x*x + 5), color: '#0f172a', width: 2.6 }],
+        points: [{ x: 2, y: 3, label: '(a, f(a))', dx: -48, dy: -12 }],
+        labels: [
+          { x: 1.5, y: 1.35, text: 'S₁', color: '#1d4ed8' },
+          { x: 2.5, y: 1.35, text: 'S₂', color: '#b91c1c' }
+        ]
+      });
+
+      // תרגיל 2: f(x) = 6/(x^2+2), k = 0.5
+      const f2 = x => 6 / (x*x + 2);
+      drawGraph('g2', {
+        xMin: 0, xMax: 4, yMin: 0, yMax: 3.4,
+        xGrid: [0.5, 1.5, 2.5, 3.5], yGrid: [1, 2, 3],
+        xTicks: [
+          { val: 0.5, label: 'k' },
+          { val: 1.5, label: 'k+1' },
+          { val: 2.5, label: 'k+2' },
+          { val: 3.5, label: 'k+3' }
+        ],
+        yTicks: [1, 2, 3],
+        areas: [
+          { x1: 0.5, x2: 1.5, yTop: f2, yBot: 0, fill: 'rgba(37,99,235,0.22)', stroke: '#1d4ed8', strokeWidth: 2.6 },
+          { x1: 2.5, x2: 3.5, yTop: f2, yBot: 0, fill: 'rgba(220,38,38,0.20)', stroke: '#b91c1c', strokeWidth: 2.6 }
+        ],
+        rects: [
+          { x1: 0.5, x2: 1.5, y1: 0, y2: f2(1.5), stroke: '#1d4ed8', dash: '6,4' },
+          { x1: 2.5, x2: 3.5, y1: 0, y2: f2(2.5), stroke: '#b91c1c', dash: '6,4' }
+        ],
+        curves: [{ fn: f2, color: '#0f172a', width: 2.6 }],
+        labels: [
+          { x: 1.0, y: 0.7, text: 'S₁', color: '#1d4ed8' },
+          { x: 3.0, y: 0.3, text: 'S₂', color: '#b91c1c', fontSize: 12 }
+        ]
+      });
+
+      // תרגיל 3: f(x) = 2sin(x) + 1
+      const f3 = x => 2 * Math.sin(x) + 1;
+      drawGraph('g3', {
+        xMin: 0, xMax: Math.PI / 2 + 0.12, yMin: 0, yMax: 3.4,
+        xGrid: [Math.PI/6, Math.PI/3, Math.PI/2], yGrid: [1, 2, 3],
+        xTicks: [
+          { val: Math.PI/6, label: 'π/6' },
+          { val: Math.PI/3, label: 'π/3' },
+          { val: Math.PI/2, label: 'π/2' }
+        ],
+        yTicks: [1, 2, 3],
+        areas: [
+          { x1: 0, x2: Math.PI/6, yTop: f3, yBot: 0, fill: 'rgba(37,99,235,0.22)', stroke: '#1d4ed8', strokeWidth: 2.6 },
+          { x1: Math.PI/3, x2: Math.PI/2, yTop: f3, yBot: 0, fill: 'rgba(220,38,38,0.20)', stroke: '#b91c1c', strokeWidth: 2.6 }
+        ],
+        rects: [
+          { x1: 0, x2: Math.PI/6, y1: 0, y2: 2, stroke: '#1d4ed8', dash: '6,4' },
+          { x1: Math.PI/3, x2: Math.PI/2, y1: 0, y2: Math.sqrt(3) + 1, stroke: '#b91c1c', dash: '6,4' }
+        ],
+        segments: [{ x1: 0, y1: 2, x2: Math.PI/2 + 0.05, y2: 2, color: '#64748b', width: 1.4, dash: '4,4' }],
+        curves: [{ fn: f3, xMin: 0, xMax: Math.PI/2, color: '#0f172a', width: 2.6 }],
+        labels: [
+          { x: Math.PI/12, y: 0.75, text: 'S₁', color: '#1d4ed8' },
+          { x: Math.PI*5/12, y: 1.25, text: 'S₂', color: '#b91c1c' }
+        ]
+      });
+
+      // תרגיל 4a: f ו-g
+      const f4 = x => x + 3, g4 = x => Math.sqrt(x + 1);
+      drawGraph('g4a', {
+        width: 420, height: 250,
+        xMin: 0, xMax: 4.3, yMin: 0, yMax: 7.5,
+        xGrid: [1, 2, 3, 4], yGrid: [2, 4, 6],
+        xTicks: [1, 2, 3, 4], yTicks: [2, 4, 6],
+        areas: [
+          { x1: 0, x2: 1, yTop: f4, yBot: g4, fill: 'rgba(37,99,235,0.22)', stroke: '#1d4ed8', strokeWidth: 2.4 },
+          { x1: 3, x2: 4, yTop: f4, yBot: g4, fill: 'rgba(220,38,38,0.20)', stroke: '#b91c1c', strokeWidth: 2.4 }
+        ],
+        curves: [
+          { fn: f4, color: '#0f172a', width: 2.5 },
+          { fn: g4, color: '#475569', width: 2.4 }
+        ],
+        labels: [
+          { x: 0.5, y: 2.45, text: 'S₁', color: '#1d4ed8' },
+          { x: 3.5, y: 4.3, text: 'S₂', color: '#b91c1c' },
+          { x: 2.1, y: 5.7, text: 'f(x)', color: '#0f172a', fontSize: 12 },
+          { x: 2.1, y: 1.35, text: 'g(x)', color: '#475569', fontSize: 12 }
+        ]
+      });
+
+      // תרגיל 4b: פונקציית הפרש h(x)
+      const h4 = x => x + 3 - Math.sqrt(x + 1);
+      drawGraph('g4b', {
+        width: 420, height: 250,
+        xMin: 0, xMax: 4.3, yMin: 0, yMax: 5.4,
+        xGrid: [1, 2, 3, 4], yGrid: [1, 2, 3, 4, 5],
+        xTicks: [1, 2, 3, 4], yTicks: [1, 2, 3, 4, 5],
+        areas: [
+          { x1: 0, x2: 1, yTop: h4, yBot: 0, fill: 'rgba(37,99,235,0.22)', stroke: '#1d4ed8', strokeWidth: 2.4 },
+          { x1: 3, x2: 4, yTop: h4, yBot: 0, fill: 'rgba(220,38,38,0.20)', stroke: '#b91c1c', strokeWidth: 2.4 }
+        ],
+        rects: [
+          { x1: 0, x2: 1, y1: 0, y2: h4(1), stroke: '#1d4ed8', dash: '5,4' },
+          { x1: 3, x2: 4, y1: 0, y2: 4, stroke: '#b91c1c', dash: '5,4' }
+        ],
+        curves: [{ fn: h4, color: '#0f172a', width: 2.6 }],
+        labels: [
+          { x: 0.5, y: 1.1, text: 'S₁', color: '#1d4ed8' },
+          { x: 3.5, y: 1.8, text: 'S₂', color: '#b91c1c' }
+        ]
+      });
+
+      // תרגיל 5: פונקציה זוגית + שטח משותף
+      const f5 = x => (x*x + 4) / (x*x + 1);
+      drawGraph('g5', {
+        xMin: -3.4, xMax: 3.4, yMin: 0, yMax: 4.4,
+        xGrid: [-3, -2, -1, 1, 2, 3], yGrid: [1, 2, 3, 4],
+        xTicks: [-3, -2, -1, 1, 2, 3], yTicks: [1, 2, 3, 4],
+        areas: [
+          { x1: -3, x2: -1, yTop: f5, yBot: 0, fill: 'rgba(37,99,235,0.22)', stroke: '#1d4ed8', strokeWidth: 2.4 },
+          { x1: 0, x2: 1, yTop: f5, yBot: 0, fill: 'rgba(220,38,38,0.20)', stroke: '#b91c1c', strokeWidth: 2.4 },
+          { x1: 1, x2: 2, yTop: f5, yBot: 0, fill: 'rgba(126,34,206,0.18)', stroke: '#7e22ce', strokeWidth: 2.4 },
+          { x1: 2, x2: 3, yTop: f5, yBot: 0, fill: 'rgba(37,99,235,0.16)', stroke: '#1d4ed8', strokeWidth: 2.2 }
+        ],
+        rects: [
+          { x1: 0, x2: 1, y1: 0, y2: 2.5, stroke: '#b91c1c', dash: '5,4' },
+          { x1: 2, x2: 3, y1: 0, y2: 1.6, stroke: '#1d4ed8', dash: '5,4' }
+        ],
+        curves: [{ fn: f5, color: '#0f172a', width: 2.6 }],
+        labels: [
+          { x: -2.0, y: 0.75, text: 'S₁', color: '#1d4ed8' },
+          { x: 0.5, y: 1.1, text: 'S[0,1]', color: '#b91c1c', fontSize: 11 },
+          { x: 1.5, y: 0.75, text: 'משותף', color: '#7e22ce', fontSize: 11, dir: 'rtl' },
+          { x: 2.5, y: 0.55, text: 'S[2,3]', color: '#1d4ed8', fontSize: 11 }
+        ]
+      });
+
+      // תרגיל 6: אי-זוגית מוזזת אנכית
+      const f6 = x => (x*x*x) / (x*x + 1) + 4;
+      drawGraph('g6', {
+        xMin: -2.4, xMax: 2.4, yMin: 0, yMax: 6.1,
+        xGrid: [-2, -1, 1, 2], yGrid: [2, 4, 6],
+        xTicks: [-2, -1, 1, 2], yTicks: [2, 4, 6],
+        areas: [
+          { x1: -2, x2: 0, yTop: 4, yBot: f6, fill: 'rgba(220,38,38,0.22)', stroke: '#b91c1c', strokeWidth: 2.4 },
+          { x1: 0, x2: 2, yTop: f6, yBot: 4, fill: 'rgba(22,163,74,0.22)', stroke: '#15803d', strokeWidth: 2.4 }
+        ],
+        rects: [{ x1: -2, x2: 2, y1: 0, y2: 4, stroke: '#0f172a', dash: '6,4', strokeWidth: 1.8 }],
+        curves: [{ fn: f6, color: '#0f172a', width: 2.6 }],
+        points: [{ x: 0, y: 4, label: '(0,4)', dx: -38, dy: -10 }],
+        labels: [
+          { x: -1.3, y: 3.55, text: 'גרעון', color: '#b91c1c', fontSize: 12, dir: 'rtl' },
+          { x: 1.3, y: 4.45, text: 'עודף', color: '#15803d', fontSize: 12, dir: 'rtl' }
+        ]
+      });
+
+      // תרגיל 7: sin(x)/(2+cos(x))
+      const f7 = x => Math.sin(x) / (2 + Math.cos(x));
+      drawGraph('g7', {
+        xMin: 0, xMax: Math.PI + 0.12, yMin: 0, yMax: 0.72,
+        xGrid: [Math.PI/4, Math.PI/2, Math.PI*3/4, Math.PI], yGrid: [0.2, 0.4, 0.6],
+        xTicks: [{ val: Math.PI/2, label: 'π/2' }, { val: Math.PI, label: 'π' }],
+        yTicks: [0.2, 0.4, 0.6],
+        areas: [
+          { x1: 0, x2: Math.PI/2, yTop: f7, yBot: 0, fill: 'rgba(37,99,235,0.22)', stroke: '#1d4ed8', strokeWidth: 2.4 },
+          { x1: Math.PI/2, x2: Math.PI, yTop: f7, yBot: 0, fill: 'rgba(220,38,38,0.20)', stroke: '#b91c1c', strokeWidth: 2.4 }
+        ],
+        segments: [
+          { x1: Math.PI/2, y1: 0, x2: Math.PI/2, y2: 0.68, color: '#334155', width: 1.5, dash: '5,4' }
+        ],
+        curves: [
+          { fn: f7, xMin: 0, xMax: Math.PI, color: '#0f172a', width: 2.6 },
+          { fn: x => f7(Math.PI - x), xMin: 0, xMax: Math.PI/2, color: '#b91c1c', width: 2.2, dash: '6,4' }
+        ],
+        labels: [
+          { x: 1.05, y: 0.18, text: 'S₁', color: '#1d4ed8' },
+          { x: 2.2, y: 0.25, text: 'S₂', color: '#b91c1c' }
+        ]
+      });
+
+      // תרגיל 8: f(x) = -x^3 + 6x^2 - 9x + 6
+      const f8 = x => -x*x*x + 6*x*x - 9*x + 6;
+      drawGraph('g8', {
+        xMin: 1.6, xMax: 4.4, yMin: 0, yMax: 6.8,
+        xGrid: [2, 3, 4], yGrid: [2, 4, 6],
+        xTicks: [2, 3, 4], yTicks: [2, 4, 6],
+        areas: [
+          { x1: 2, x2: 3, yTop: f8, yBot: 0, fill: 'rgba(37,99,235,0.22)', stroke: '#1d4ed8', strokeWidth: 2.4 },
+          { x1: 3, x2: 4, yTop: f8, yBot: 0, fill: 'rgba(220,38,38,0.20)', stroke: '#b91c1c', strokeWidth: 2.4 }
+        ],
+        segments: [{ x1: 3, y1: 0, x2: 3, y2: 6.4, color: '#334155', width: 1.5, dash: '5,4' }],
+        curves: [
+          { fn: f8, xMin: 1.8, xMax: 4.2, color: '#0f172a', width: 2.6 },
+          { fn: x => f8(6 - x), xMin: 2, xMax: 3, color: '#b91c1c', width: 2.2, dash: '6,4' }
+        ],
+        points: [
+          { x: 2, y: 4, label: '(2,4)', dx: -36, dy: -6 },
+          { x: 3, y: 6, label: '(3,6)', dx: -16, dy: -10 },
+          { x: 4, y: 2, label: '(4,2)', dx: 6, dy: -6 }
+        ],
+        labels: [
+          { x: 2.5, y: 2.0, text: 'S₁', color: '#1d4ed8' },
+          { x: 3.5, y: 2.0, text: 'S₂', color: '#b91c1c' }
+        ]
+      });
+
+      // תרגיל 9: הזזה אופקית כללית
+      const f9 = x => 0.22 * x * x + 1, g9 = x => f9(x + 2);
+      drawGraph('g9', {
+        xMin: 0, xMax: 4.8, yMin: 0, yMax: 9.8,
+        xGrid: [1, 4], yGrid: [2, 4, 6, 8],
+        xTicks: [{ val: 1, label: 'a' }, { val: 4, label: 'a+3' }],
+        yTicks: [],
+        areas: [
+          { x1: 1, x2: 4, yTop: f9, yBot: 0, fill: 'rgba(37,99,235,0.22)', stroke: '#1d4ed8', strokeWidth: 2.4 },
+          { x1: 1, x2: 4, yTop: g9, yBot: f9, fill: 'rgba(220,38,38,0.20)', stroke: '#b91c1c', strokeWidth: 2.4 }
+        ],
+        curves: [
+          { fn: f9, color: '#1d4ed8', width: 2.6 },
+          { fn: g9, color: '#b91c1c', width: 2.6 }
+        ],
+        labels: [
+          { x: 2.5, y: 1.0, text: 'S₁', color: '#1d4ed8' },
+          { x: 2.5, y: 4.0, text: 'S₂ - S₁', color: '#b91c1c' },
+          { x: 4.35, y: f9(4.35), dy: -8, text: 'f(x)', color: '#1d4ed8', fontSize: 12 },
+          { x: 3.3, y: g9(3.3), dy: -12, text: 'g(x)=f(x+2)', color: '#b91c1c', fontSize: 11 }
+        ]
+      });
+
+      // תרגיל 10: f=x^2+1, g=x^2+4
+      const f10 = x => x*x + 1, g10 = x => x*x + 4;
+      drawGraph('g10', {
+        xMin: -2.4, xMax: 2.4, yMin: 0, yMax: 8.8,
+        xGrid: [-2, -1, 1, 2], yGrid: [2, 4, 6, 8],
+        xTicks: [-2, -1, 1, 2], yTicks: [2, 4, 6, 8],
+        areas: [
+          { x1: -2, x2: 2, yTop: f10, yBot: 0, fill: 'rgba(220,38,38,0.20)', stroke: '#b91c1c', strokeWidth: 2.4 },
+          { x1: -2, x2: 2, yTop: g10, yBot: f10, fill: 'rgba(37,99,235,0.22)', stroke: '#1d4ed8', strokeWidth: 2.4 }
+        ],
+        segments: [
+          { x1: -2, y1: 5, x2: 0, y2: 1, color: '#b91c1c', width: 2, dash: '6,4' },
+          { x1: 0, y1: 1, x2: 2, y2: 5, color: '#b91c1c', width: 2, dash: '6,4' }
+        ],
+        curves: [
+          { fn: f10, color: '#0f172a', width: 2.6 },
+          { fn: g10, color: '#1d4ed8', width: 2.6 }
+        ],
+        labels: [
+          { x: 0, y: 2.4, text: 'S₁ = 12', color: '#1d4ed8', fontSize: 12 },
+          { x: -1.4, y: 0.75, text: 'S₂', color: '#b91c1c' }
+        ]
+      });
+
+      // תרגיל 11: f=4/x, g=5-x
+      const f11 = x => 4 / x, g11 = x => 5 - x;
+      drawGraph('g11', {
+        xMin: 0.5, xMax: 4.6, yMin: 0, yMax: 4.8,
+        xGrid: [1, 2, 3, 4], yGrid: [1, 2, 3, 4],
+        xTicks: [1, 2, 3, 4], yTicks: [1, 2, 3, 4],
+        areas: [
+          { x1: 1, x2: 4, yTop: f11, yBot: 0, fill: 'rgba(37,99,235,0.22)', stroke: '#1d4ed8', strokeWidth: 2.4 },
+          { x1: 1, x2: 4, yTop: g11, yBot: f11, fill: 'rgba(220,38,38,0.20)', stroke: '#b91c1c', strokeWidth: 2.4 }
+        ],
+        rects: [
+          { x1: 1, x2: 2, y1: 0, y2: 2, stroke: '#0f172a', dash: '5,4' },
+          { x1: 2, x2: 4, y1: 0, y2: 1, stroke: '#0f172a', dash: '5,4' }
+        ],
+        curves: [
+          { fn: f11, xMin: 0.85, xMax: 4.5, color: '#0f172a', width: 2.6 },
+          { fn: g11, xMin: 0.6, xMax: 4.5, color: '#b91c1c', width: 2.4 }
+        ],
+        labels: [
+          { x: 1.5, y: 0.9, text: '2', color: '#0f172a', fontSize: 12 },
+          { x: 3.0, y: 0.45, text: '2', color: '#0f172a', fontSize: 12 },
+          { x: 2.2, y: 2.3, text: 'S₂', color: '#b91c1c' }
+        ]
+      });
+
+      // תרגיל 12: f=1/x
+      const f12 = x => 1 / x;
+      drawGraph('g12', {
+        xMin: 0.7, xMax: 4.3, yMin: 0, yMax: 1.35,
+        xGrid: [1, 1.5, 2, 3, 4], yGrid: [0.25, 0.5, 0.75, 1],
+        xTicks: [1, 1.5, 2, 3, 4], yTicks: [0.5, 1],
+        areas: [
+          { x1: 1, x2: 2, yTop: f12, yBot: 0, fill: 'rgba(37,99,235,0.22)', stroke: '#1d4ed8', strokeWidth: 2.4 },
+          { x1: 2, x2: 4, yTop: f12, yBot: 0, fill: 'rgba(220,38,38,0.20)', stroke: '#b91c1c', strokeWidth: 2.4 }
+        ],
+        rects: [
+          { x1: 1, x2: 1.5, y1: 0, y2: 1, stroke: '#1d4ed8', dash: '5,4' },
+          { x1: 2, x2: 3, y1: 0, y2: 0.5, stroke: '#b91c1c', dash: '5,4' }
+        ],
+        curves: [{ fn: f12, xMin: 0.75, xMax: 4.2, color: '#0f172a', width: 2.6 }],
+        labels: [
+          { x: 1.25, y: 0.45, text: '0.5', color: '#1d4ed8', fontSize: 12 },
+          { x: 2.5, y: 0.22, text: '0.5', color: '#b91c1c', fontSize: 12 }
+        ]
+      });
+
+      // תרגיל 13: sqrt(x^2+9)
+      const f13 = x => Math.sqrt(x*x + 9);
+      drawGraph('g13', {
+        xMin: -0.3, xMax: 4.4, yMin: 0, yMax: 5.8,
+        xGrid: [1, 2, 3, 4], yGrid: [1, 2, 3, 4, 5],
+        xTicks: [1, 2, 3, 4], yTicks: [1, 3, 5],
+        areas: [
+          { x1: 0, x2: 4, yTop: f13, yBot: 0, fill: 'rgba(37,99,235,0.22)', stroke: '#1d4ed8', strokeWidth: 2.4 }
+        ],
+        segments: [
+          { x1: 0, y1: 3, x2: 4, y2: 5, color: '#b91c1c', width: 2.4, dash: '6,4' },
+          { x1: 4, y1: 0, x2: 4, y2: 5, color: '#b91c1c', width: 1.6, dash: '4,4' }
+        ],
+        curves: [{ fn: f13, xMin: 0, xMax: 4.2, color: '#0f172a', width: 2.6 }],
+        points: [
+          { x: 0, y: 3, label: '(0,3)', dx: 6, dy: 14 },
+          { x: 4, y: 5, label: '(4,5)', dx: -38, dy: -8 }
+        ],
+        labels: [{ x: 2, y: 1.6, text: 'S₁ < S₂=16', color: '#1d4ed8' }]
+      });
+
+      // תרגיל 14: sqrt(x), מיתר ומשיק ב-x=4
+      const f14 = x => Math.sqrt(x);
+      drawGraph('g14', {
+        xMin: 0.5, xMax: 9.5, yMin: 0, yMax: 3.9,
+        xGrid: [1, 4, 9], yGrid: [1, 2, 3],
+        xTicks: [1, 4, 9], yTicks: [1, 2, 3],
+        areas: [
+          { x1: 1, x2: 9, yTop: f14, yBot: 0, fill: 'rgba(37,99,235,0.22)', stroke: '#1d4ed8', strokeWidth: 2.4 }
+        ],
+        segments: [
+          { x1: 1, y1: 1, x2: 9, y2: 3, color: '#7e22ce', width: 2.2, dash: '6,4' },
+          { x1: 1, y1: 1.25, x2: 9, y2: 3.25, color: '#b91c1c', width: 2.2, dash: '6,4' },
+          { x1: 9, y1: 0, x2: 9, y2: 3.25, color: '#334155', width: 1.4, dash: '4,4' }
+        ],
+        curves: [{ fn: f14, xMin: 0.5, xMax: 9.4, color: '#0f172a', width: 2.6 }],
+        points: [
+          { x: 1, y: 1, label: '(1,1)', dx: 4, dy: 14 },
+          { x: 4, y: 2, label: '(4,2)', dx: -16, dy: -12 },
+          { x: 9, y: 3, label: '(9,3)', dx: -36, dy: 16 }
+        ]
+      });
+
+      // תרגיל 15: sin(x), y=x, מיתר
+      drawGraph('g15', {
+        xMin: 0, xMax: 1.78, yMin: 0, yMax: 1.75,
+        xGrid: [Math.PI/2], yGrid: [0.5, 1, 1.5],
+        xTicks: [{ val: Math.PI/2, label: 'π/2' }],
+        yTicks: [0.5, 1, 1.5],
+        areas: [
+          { x1: 0, x2: Math.PI/2, yTop: x => Math.sin(x), yBot: 0, fill: 'rgba(37,99,235,0.22)', stroke: '#1d4ed8', strokeWidth: 2.4 }
+        ],
+        segments: [
+          { x1: 0, y1: 0, x2: Math.PI/2, y2: 1, color: '#15803d', width: 2.2, dash: '6,4' },
+          { x1: 0, y1: 0, x2: Math.PI/2, y2: Math.PI/2, color: '#b91c1c', width: 2.2, dash: '6,4' },
+          { x1: Math.PI/2, y1: 0, x2: Math.PI/2, y2: Math.PI/2, color: '#334155', width: 1.4, dash: '4,4' }
+        ],
+        curves: [{ fn: x => Math.sin(x), xMin: 0, xMax: Math.PI/2, color: '#0f172a', width: 2.6 }],
+        labels: [
+          { x: 1.15, y: 0.45, text: 'S₃', color: '#15803d', fontSize: 12 },
+          { x: 0.95, y: 0.78, text: 'S₁', color: '#1d4ed8', fontSize: 12 },
+          { x: 1.15, y: 1.32, text: 'y=x (S₂)', color: '#b91c1c', fontSize: 11 }
+        ]
+      });
+
+      // תרגיל 16: 4/(x^2+3)
+      const f16 = x => 4 / (x*x + 3);
+      drawGraph('g16', {
+        xMin: -1.5, xMax: 4.4, yMin: 0, yMax: 1.55,
+        xGrid: [-1, 1, 4], yGrid: [0.5, 1],
+        xTicks: [-1, 1, 4], yTicks: [0.5, 1],
+        areas: [
+          { x1: -1, x2: 1, yTop: f16, yBot: 0, fill: 'rgba(37,99,235,0.22)', stroke: '#1d4ed8', strokeWidth: 2.4 },
+          { x1: 1, x2: 4, yTop: f16, yBot: 0, fill: 'rgba(220,38,38,0.20)', stroke: '#b91c1c', strokeWidth: 2.4 }
+        ],
+        segments: [
+          { x1: -1, y1: 1, x2: 1, y2: 1, color: '#1d4ed8', width: 2, dash: '5,4' },
+          { x1: 1, y1: 1, x2: 4, y2: 4/19, color: '#b91c1c', width: 2, dash: '5,4' }
+        ],
+        curves: [{ fn: f16, color: '#0f172a', width: 2.6 }],
+        points: [
+          { x: -1, y: 1, label: '(-1,1)', dx: -24, dy: -10 },
+          { x: 1, y: 1, label: '(1,1)', dx: 6, dy: -10 }
+        ],
+        labels: [
+          { x: 0, y: 0.45, text: 'S₁ > 2', color: '#1d4ed8', fontSize: 12 },
+          { x: 2.4, y: 0.22, text: 'S₂ < 69/38', color: '#b91c1c', fontSize: 11 }
+        ]
+      });
+
+      // תרגיל 17: 2x/(x^2+1)
+      const f17 = x => (2*x) / (x*x + 1);
+      drawGraph('g17', {
+        xMin: 0, xMax: 3.5, yMin: 0, yMax: 1.25,
+        xGrid: [1, 2, 3], yGrid: [0.6, 1],
+        xTicks: [1, 2, 3], yTicks: [0.6, 1],
+        areas: [
+          { x1: 0, x2: 1, yTop: f17, yBot: 0, fill: 'rgba(37,99,235,0.22)', stroke: '#1d4ed8', strokeWidth: 2.4 },
+          { x1: 1, x2: 3, yTop: f17, yBot: 0, fill: 'rgba(220,38,38,0.20)', stroke: '#b91c1c', strokeWidth: 2.4 }
+        ],
+        rects: [
+          { x1: 0, x2: 1, y1: 0, y2: 1, stroke: '#1d4ed8', dash: '5,4' },
+          { x1: 1, x2: 3, y1: 0, y2: 0.6, stroke: '#b91c1c', dash: '5,4' }
+        ],
+        curves: [{ fn: f17, color: '#0f172a', width: 2.6 }],
+        points: [{ x: 1, y: 1, label: '(1,1)', dx: 6, dy: -8 }],
+        labels: [
+          { x: 0.6, y: 0.25, text: 'S₁<1', color: '#1d4ed8', fontSize: 11 },
+          { x: 2.0, y: 0.28, text: 'S₂>1.2', color: '#b91c1c', fontSize: 11 }
+        ]
+      });
+
+      // תרגיל 18: x^2-4x+5
+      const f18 = x => x*x - 4*x + 5;
+      drawGraph('g18', {
+        xMin: 0.7, xMax: 4.3, yMin: 0, yMax: 5.6,
+        xGrid: [1, 2, 3, 4], yGrid: [1, 2, 3, 4, 5],
+        xTicks: [1, 2, 3, 4], yTicks: [1, 2, 4, 5],
+        areas: [
+          { x1: 1, x2: 3, yTop: f18, yBot: 0, fill: 'rgba(37,99,235,0.22)', stroke: '#1d4ed8', strokeWidth: 2.4 },
+          { x1: 3, x2: 4, yTop: f18, yBot: 0, fill: 'rgba(220,38,38,0.20)', stroke: '#b91c1c', strokeWidth: 2.4 }
+        ],
+        segments: [
+          { x1: 1, y1: 2, x2: 2, y2: 1, color: '#1d4ed8', width: 2.2, dash: '5,4' },
+          { x1: 2, y1: 1, x2: 3, y2: 2, color: '#1d4ed8', width: 2.2, dash: '5,4' },
+          { x1: 3, y1: 2, x2: 4, y2: 4, color: '#b91c1c', width: 2.2, dash: '5,4' }
+        ],
+        curves: [{ fn: f18, xMin: 0.8, xMax: 4.1, color: '#0f172a', width: 2.6 }],
+        points: [
+          { x: 1, y: 2 }, { x: 2, y: 1 }, { x: 3, y: 2, label: '(3,2)', dx: -34, dy: -8 }, { x: 4, y: 5 }
+        ],
+        labels: [
+          { x: 2, y: 0.4, text: 'S₁ < 3', color: '#1d4ed8', fontSize: 12 },
+          { x: 3.5, y: 1.4, text: 'S₂ > 3', color: '#b91c1c', fontSize: 12 }
+        ]
+      });
+
+      // תרגיל 19a: 1/(2+sin(x))
+      const f19 = x => 1 / (2 + Math.sin(x));
+      drawGraph('g19a', {
+        width: 420, height: 245,
+        xMin: 0, xMax: 2*Math.PI + 0.15, yMin: 0, yMax: 1.15,
+        xGrid: [Math.PI, 2*Math.PI], yGrid: [0.5, 1],
+        xTicks: [{ val: Math.PI, label: 'π' }, { val: 2*Math.PI, label: '2π' }],
+        yTicks: [{ val: 0.5, label: '1/2' }, 1],
+        areas: [
+          { x1: 0, x2: Math.PI, yTop: 0.5, yBot: f19, fill: 'rgba(220,38,38,0.22)', stroke: '#b91c1c', strokeWidth: 2 },
+          { x1: Math.PI, x2: 2*Math.PI, yTop: f19, yBot: 0.5, fill: 'rgba(22,163,74,0.22)', stroke: '#15803d', strokeWidth: 2 }
+        ],
+        rects: [{ x1: 0, x2: 2*Math.PI, y1: 0, y2: 0.5, stroke: '#334155', dash: '5,4', strokeWidth: 1.5 }],
+        curves: [{ fn: f19, xMin: 0, xMax: 2*Math.PI, color: '#0f172a', width: 2.5 }],
+        labels: [
+          { x: Math.PI/2, y: 0.23, text: 'גרעון', color: '#b91c1c', fontSize: 11, dir: 'rtl' },
+          { x: Math.PI*1.5, y: 0.72, text: 'עודף', color: '#15803d', fontSize: 11, dir: 'rtl' }
+        ]
+      });
+
+      // תרגיל 19b: e(t) מול d(t)
+      const d19 = t => Math.sin(t) / (2 * (2 + Math.sin(t)));
+      const e19 = t => Math.sin(t) / (2 * (2 - Math.sin(t)));
+      drawGraph('g19b', {
+        width: 420, height: 245,
+        xMin: 0, xMax: Math.PI + 0.1, yMin: 0, yMax: 0.58,
+        xGrid: [Math.PI/2, Math.PI], yGrid: [0.2, 0.4],
+        xTicks: [{ val: Math.PI/2, label: 'π/2' }, { val: Math.PI, label: 'π' }],
+        yTicks: [0.2, 0.4],
+        areas: [
+          { x1: 0, x2: Math.PI, yTop: e19, yBot: d19, fill: 'rgba(22,163,74,0.16)', stroke: 'none' }
+        ],
+        curves: [
+          { fn: e19, xMin: 0, xMax: Math.PI, color: '#15803d', width: 2.6 },
+          { fn: d19, xMin: 0, xMax: Math.PI, color: '#b91c1c', width: 2.4, dash: '6,4' }
+        ],
+        labels: [
+          { x: Math.PI/2, y: 0.53, text: 'e(t) עודף', color: '#15803d', fontSize: 11, dir: 'rtl' },
+          { x: Math.PI/2, y: 0.11, text: 'd(t) גרעון', color: '#b91c1c', fontSize: 11, dir: 'rtl' }
+        ]
+      });
+
+      // תרגיל 20 - שלושת המקרים
+      const renderEx20Case = (id, c, w = 290, h = 215) => {
+        const fc = x => x * (x - 1) * (x - c);
+        const xMax = Math.max(c + 0.25, 2.3);
+        let yMax = 0.6, yMin = -0.6;
+        for (let i = 0; i <= 120; i++) {
+          const x = (c * i) / 120;
+          const y = fc(x);
+          if (y > yMax) yMax = y;
+          if (y < yMin) yMin = y;
+        }
+        yMax = Math.max(yMax * 1.25, 0.5);
+        yMin = Math.min(yMin * 1.25, -0.5);
+
+        const areas = [];
+        const segments = [];
+        const points = [{ x: 1, y: 0, r: 3.8, fill: '#0f172a' }];
+        const xTicks = [1, { val: c, label: c.toFixed(c === 2 ? 0 : 1) }];
+
+        if (Math.abs(c - 2) < 1e-6) {
+          areas.push({ x1: 0, x2: 1, yTop: fc, yBot: 0, fill: 'rgba(37,99,235,0.22)', stroke: '#1d4ed8', strokeWidth: 2.2 });
+          areas.push({ x1: 1, x2: 2, yTop: 0, yBot: fc, fill: 'rgba(220,38,38,0.20)', stroke: '#b91c1c', strokeWidth: 2.2 });
+        } else if (c > 2) {
+          areas.push({ x1: 0, x2: 1, yTop: fc, yBot: 0, fill: 'rgba(37,99,235,0.22)', stroke: '#1d4ed8', strokeWidth: 2.2 });
+          areas.push({ x1: 1, x2: c - 1, yTop: 0, yBot: fc, fill: 'rgba(22,163,74,0.20)', stroke: '#15803d', strokeWidth: 2 });
+          areas.push({ x1: c - 1, x2: c, yTop: 0, yBot: fc, fill: 'rgba(220,38,38,0.22)', stroke: '#b91c1c', strokeWidth: 2.2 });
+          segments.push({ x1: c - 1, y1: yMin, x2: c - 1, y2: 0, color: '#15803d', width: 1.5, dash: '4,3' });
+          xTicks.push({ val: c - 1, label: 'c-1' });
+        } else {
+          const d = c - 1;
+          areas.push({ x1: 0, x2: 1 - d, yTop: fc, yBot: 0, fill: 'rgba(22,163,74,0.20)', stroke: '#15803d', strokeWidth: 2 });
+          areas.push({ x1: 1 - d, x2: 1, yTop: fc, yBot: 0, fill: 'rgba(37,99,235,0.22)', stroke: '#1d4ed8', strokeWidth: 2.2 });
+          areas.push({ x1: 1, x2: c, yTop: 0, yBot: fc, fill: 'rgba(220,38,38,0.22)', stroke: '#b91c1c', strokeWidth: 2.2 });
+          segments.push({ x1: 1 - d, y1: 0, x2: 1 - d, y2: yMax, color: '#15803d', width: 1.5, dash: '4,3' });
+        }
+
+        drawGraph(id, {
+          width: w, height: h,
+          pad: { top: 18, right: 20, bottom: 30, left: 36 },
+          xMin: -0.1, xMax, yMin, yMax,
+          xTicks,
+          yTicks: [],
+          areas,
+          segments,
+          curves: [{ fn: fc, xMin: -0.05, xMax: c + 0.08, color: '#0f172a', width: 2.4 }],
+          points
+        });
+      };
+
+      renderEx20Case('g20a', 2);
+      renderEx20Case('g20b', 2.8);
+      renderEx20Case('g20c', 1.6);
+
+      // סליידר חי לתרגיל 20
+      const cSlider = document.getElementById('cSlider');
+      const cVal = document.getElementById('cVal');
+      const labStatus = document.getElementById('labStatus');
+      const updateLive = () => {
+        const c = parseFloat(cSlider.value);
+        cVal.textContent = c.toFixed(2);
+        if (Math.abs(c - 2) < 0.01) {
+          labStatus.textContent = 'c = 2  ⇒  S₁ = S₂';
+          labStatus.style.color = '#0f172a';
+        } else if (c > 2) {
+          labStatus.textContent = 'c > 2  ⇒  S₂ > S₁';
+          labStatus.style.color = '#b91c1c';
+        } else {
+          labStatus.textContent = '1 < c < 2  ⇒  S₁ > S₂';
+          labStatus.style.color = '#1d4ed8';
+        }
+        renderEx20Case('g20live', c, 540, 260);
+      };
+      cSlider.addEventListener('input', updateLive);
+      updateLive();
+    }
+
+    // בקרות אינטראקטיביות (סינון חלקים, הצגה/הסתרה, הדפסה)
+    function initControls() {
+      const filterBtns = document.querySelectorAll('.ctrl-btn[data-filter]');
+      const sections = document.querySelectorAll('.part-section');
+
+      filterBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          filterBtns.forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          const f = btn.dataset.filter;
+          sections.forEach((sec) => {
+            sec.style.display = (f === 'all' || sec.dataset.part === f) ? 'block' : 'none';
+          });
+        });
+      });
+
+      const toggleAllBtn = document.getElementById('toggleAllBtn');
+      const allSolutions = () => Array.from(document.querySelectorAll('.ex-solution'));
+
+      const syncToggleAllLabel = () => {
+        const anyCollapsed = allSolutions().some((sol) => sol.classList.contains('collapsed'));
+        toggleAllBtn.textContent = anyCollapsed ? 'הצג את כל הפתרונות' : 'הסתר את כל הפתרונות';
+      };
+
+      // כפתור פתרון יחיד
+      document.querySelectorAll('.toggle-sol-btn').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+          const sol = btn.closest('.ex-card').querySelector('.ex-solution');
+          const isCollapsed = sol.classList.toggle('collapsed');
+          btn.textContent = isCollapsed ? 'הצג פתרון' : 'הסתר פתרון';
+          syncToggleAllLabel();
+          if (!isCollapsed && window.MathJax && MathJax.typesetPromise) {
+            await MathJax.typesetPromise([sol]);
+          }
+        });
+      });
+
+      // כפתור הצג/הסתר הכל (ברירת מחדל: כל הפתרונות מוסתרים)
+      toggleAllBtn.addEventListener('click', async () => {
+        const shouldShow = allSolutions().some((sol) => sol.classList.contains('collapsed'));
+        allSolutions().forEach((sol) => {
+          sol.classList.toggle('collapsed', !shouldShow);
+        });
+        document.querySelectorAll('.toggle-sol-btn').forEach((btn) => {
+          btn.textContent = shouldShow ? 'הסתר פתרון' : 'הצג פתרון';
+        });
+        syncToggleAllLabel();
+        if (shouldShow && window.MathJax && MathJax.typesetPromise) {
+          await MathJax.typesetPromise();
+        }
+      });
+
+      // מנגנון הדפסה / שמירה ל-PDF לשני מצבים נפרדים (חסיני MathJax)
+      const clearPrintMode = () => {
+        document.body.classList.remove('print-mode-questions', 'print-mode-all');
+      };
+      window.addEventListener('afterprint', clearPrintMode);
+      if (window.matchMedia) {
+        const printMql = window.matchMedia('print');
+        const onPrintMediaChange = (e) => {
+          if (!e.matches) clearPrintMode();
+        };
+        if (printMql.addEventListener) {
+          printMql.addEventListener('change', onPrintMediaChange);
+        } else if (printMql.addListener) {
+          printMql.addListener(onPrintMediaChange);
+        }
+      }
+
+      const triggerPrint = async (modeClass) => {
+        clearPrintMode();
+        document.body.classList.add(modeClass);
+        if (window.MathJax && MathJax.typesetPromise) {
+          await MathJax.typesetPromise();
+        }
+        await new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+        window.print();
+      };
+
+      document.getElementById('printQuestionsBtn').addEventListener('click', () => {
+        triggerPrint('print-mode-questions');
+      });
+
+      document.getElementById('printAllBtn').addEventListener('click', () => {
+        triggerPrint('print-mode-all');
+      });
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      renderAllGraphs();
+      initControls();
+    });
+  </script>
+</body>
+</html>

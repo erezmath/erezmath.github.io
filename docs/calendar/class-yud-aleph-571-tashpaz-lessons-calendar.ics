@@ -315,15 +315,6 @@ DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
 URL:https://erezmath.github.io/class-yud-aleph-571-tashpaz.html#8-1
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:10. עבודות הגשה שבועיות / 2. עבודת חנוכ
- ה
-DTSTART;VALUE=DATE:20261204
-UID:lesson-8-2-04-12-2026@erezmath
-DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpaz.html#8-2
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpaz.html#8-2
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:11. עבודות ומבחנים / 0. עבודת הקיץ
 DTSTART;VALUE=DATE:20260620
 UID:lesson-9-1-20-06-2026@erezmath
@@ -338,5 +329,30 @@ UID:lesson-9-3-16-11-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
  class-yud-aleph-571-tashpaz.html#9-3
 URL:https://erezmath.github.io/class-yud-aleph-571-tashpaz.html#9-3
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:11. עבודות ומבחנים / 2.5. הגשות שבועיות
+DTSTART;VALUE=DATE:20261011
+UID:lesson-9-4-11-10-2026@erezmath
+DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
+ class-yud-aleph-571-tashpaz.html#9-4
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpaz.html#9-4
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:11. עבודות ומבחנים / 3. עבודת חנוכה
+DTSTART;VALUE=DATE:20261204
+UID:lesson-9-5-04-12-2026@erezmath
+DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
+ class-yud-aleph-571-tashpaz.html#9-5
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpaz.html#9-5
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:11. עבודות ומבחנים / 4. הכנה למבחן ינוא
+ ר
+DTSTART;VALUE=DATE:20261222
+UID:lesson-9-6-22-12-2026@erezmath
+DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
+ class-yud-aleph-571-tashpaz.html#9-6
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpaz.html#9-6
 END:VEVENT
 END:VCALENDAR

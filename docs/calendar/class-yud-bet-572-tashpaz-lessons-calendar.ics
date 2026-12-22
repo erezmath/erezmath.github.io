@@ -396,8 +396,8 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:3. מרוכבים / 2. תצוגה אלגברית - המשך המס
  פר המרוכב וקצת תרגול אלגברי
-DTSTART;VALUE=DATE:20261221
-UID:lesson-3-2-21-12-2026@erezmath
+DTSTART;VALUE=DATE:20261224
+UID:lesson-3-2-24-12-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
  class-yud-bet-572-tashpaz.html#3-2
 URL:https://erezmath.github.io/class-yud-bet-572-tashpaz.html#3-2
@@ -411,6 +411,15 @@ DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
 URL:https://erezmath.github.io/class-yud-bet-572-tashpaz.html#5-1
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:9. עבודות / 2. אימון והגשות למבחן ינואר
+  מועד ב - מבחן סימולציה ראשון
+DTSTART;VALUE=DATE:20261223
+UID:lesson-5-2-23-12-2026@erezmath
+DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
+ class-yud-bet-572-tashpaz.html#5-2
+URL:https://erezmath.github.io/class-yud-bet-572-tashpaz.html#5-2
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:10. מבחנים / 2. מבחן אוקטובר - אנליטית מ
  עגל וחקירת לן
 DTSTART;VALUE=DATE:20261022
@@ -418,5 +427,13 @@ UID:lesson-6-2-22-10-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
  class-yud-bet-572-tashpaz.html#6-2
 URL:https://erezmath.github.io/class-yud-bet-572-tashpaz.html#6-2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:10. מבחנים / 3. מבחן דצמבר
+DTSTART;VALUE=DATE:20261217
+UID:lesson-6-3-17-12-2026@erezmath
+DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
+ class-yud-bet-572-tashpaz.html#6-3
+URL:https://erezmath.github.io/class-yud-bet-572-tashpaz.html#6-3
 END:VEVENT
 END:VCALENDAR

@@ -978,9 +978,9 @@
             },
             {
               "type": "file",
-              "name": "ש.ב אינטגרל הצבה - מתוקן - לא השתמשתי",
-              "url": "https://drive.google.com/file/d/1XEDpIg68YA1JG8o4lkHw1NSuxQr54zw3/view",
-              "base_name": "ש.ב אינטגרל הצבה - מתוקן - לא השתמשתי",
+              "name": "3. פתרונות",
+              "url": "https://drive.google.com/file/d/17CoLK6mDwOCon10s7qCta6A5GlvhdvYK/view",
+              "base_name": "3. פתרונות",
               "file_extension": ".pdf"
             }
           ],
@@ -1476,33 +1476,6 @@
             "due_date_display": "חמישי, 22.10.2026",
             "lesson_date_display": "ראשון, 11.10.2026"
           }
-        },
-        {
-          "name": "2. עבודת חנוכה",
-          "desc": "<p>להגשה סרוק עם camscanner עם דף שער כמו הגשות שבועיות</p>\n<p>לווטסאפ עד שבת בערב, אפשר גם לפני מתי שאתם רוצים</p>\n<hr />\n<p>2 אופציות לעבודת חנוכה:</p>\n<hr />\n<p>אופציה 1:</p>\n<p>למי שרוצה לחזור על כל הנושאים:\nלעשות את כל השאלות של המתכונת (כולל כל 4 הקצרות) למעט שאלה 3, שאלה 7 רשות - תכלס אתם מסוגלים כבר לעשות.</p>\n<hr />\n<p>אופציה 2:</p>\n<p>למי שרוצה להתמקד:\nבחרו 2 נושאים ספציפיים שאתם רוצים להשתפר בהם(לא שאלות קצרות), ותתאמנו עליהם, לדוגמא רק גאומטריה+חדוא.</p>\n<p>להתאמן מתוך שאלות בגרות שלא הגשתם.<br />\nלהגיש סה\"כ 6 שאלות לבחירתכם</p>",
-          "id": "8-2",
-          "content": [
-            {
-              "type": "file",
-              "name": "1. מתכונת 1 אוסטרובסקי תשפה",
-              "url": "https://drive.google.com/file/d/1S7MSaKEHtvedzwPH0tBewEw_Qakc6KLq/view",
-              "base_name": "1. מתכונת 1 אוסטרובסקי תשפה",
-              "file_extension": ".pdf"
-            },
-            {
-              "type": "file",
-              "name": "2. מתכונת 1 אוסטרובסקי תשפה - פתרון",
-              "url": "https://drive.google.com/file/d/1J4oWBXrFP8wpQ9b1rrKGkWVKGRlVA_1o/view",
-              "base_name": "2. מתכונת 1 אוסטרובסקי תשפה - פתרון",
-              "file_extension": ".pdf"
-            }
-          ],
-          "lesson_json": {
-            "lesson_date": "04-12-2026",
-            "due_date": "12-12-2026",
-            "due_date_display": "שבת, 12.12.2026",
-            "lesson_date_display": "שישי, 04.12.2026"
-          }
         }
       ]
     },
@@ -1894,6 +1867,108 @@
             "due_date_display": "שני, 16.11.2026",
             "lesson_date_display": "שני, 16.11.2026",
             "num_hours_display": 4
+          }
+        },
+        {
+          "name": "2.5. הגשות שבועיות",
+          "desc": "<p>בכל שבוע תצטרכו לפתור בגרות או מבחן ברמת בגרות - בכוונה תתרגלו את כל הנושאים שלמדנו באופן שוטף, כדי שלא תשכחו.</p>\n<p>לקרוא היטב הנחיות ולהגיש מלא ומנומק כמו במבחן בגרות.</p>\n<p>מאוד חשוב ללמוד איך לעבוד נכון עם פתרונות - לקבל רמזים כשנתקעים - כן, להשאיר אותו פתוח בזמן שפותרים - ממש לא.</p>",
+          "id": "9-4",
+          "content": [
+            {
+              "type": "file",
+              "name": "1. עבודות הגשה",
+              "url": "https://drive.google.com/file/d/1zMdJM2Y0bEOBRKCbeRVXCoINEBDtub_K/view",
+              "base_name": "1. עבודות הגשה",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "2. עמוד שער",
+              "url": "https://drive.google.com/file/d/1C37uoTFnQ8fEjXqWBTu-lFtMquMJZOxf/view",
+              "base_name": "2. עמוד שער",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "3. עמוד שער - דוגמא איך למלא",
+              "url": "https://drive.google.com/file/d/10P_bff0lpDzMBGJZY1FW3xWZeRxt5W_4/view",
+              "base_name": "3. עמוד שער - דוגמא איך למלא",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "4. דף נוסחאות 5 יחל",
+              "url": "https://drive.google.com/file/d/1HBeebVJtT7TNetgiUI8tat8Fkpqaf3om/view",
+              "base_name": "4. דף נוסחאות 5 יחל",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "5. משפטים בגאומטריה לבגרות",
+              "url": "https://drive.google.com/file/d/1LMY916n8iurPhwvkwhDXiVdkTVYkgij9/view",
+              "base_name": "5. משפטים בגאומטריה לבגרות",
+              "file_extension": ".pdf"
+            }
+          ],
+          "lesson_json": {
+            "lesson_date": "11-10-2026",
+            "due_date": "22-10-2026",
+            "due_date_display": "חמישי, 22.10.2026",
+            "lesson_date_display": "ראשון, 11.10.2026"
+          }
+        },
+        {
+          "name": "3. עבודת חנוכה",
+          "desc": "<p>להגשה סרוק עם camscanner עם דף שער כמו הגשות שבועיות</p>\n<p>לווטסאפ עד שבת בערב, אפשר גם לפני מתי שאתם רוצים</p>\n<hr />\n<p>2 אופציות לעבודת חנוכה:</p>\n<hr />\n<p>אופציה 1:</p>\n<p>למי שרוצה לחזור על כל הנושאים:\nלעשות את כל השאלות של המתכונת (כולל כל 4 הקצרות) למעט שאלה 3, שאלה 7 רשות - תכלס אתם מסוגלים כבר לעשות.</p>\n<hr />\n<p>אופציה 2:</p>\n<p>למי שרוצה להתמקד:\nבחרו 2 נושאים ספציפיים שאתם רוצים להשתפר בהם(לא שאלות קצרות), ותתאמנו עליהם, לדוגמא רק גאומטריה+חדוא.</p>\n<p>להתאמן מתוך שאלות בגרות שלא הגשתם.<br />\nלהגיש סה\"כ 6 שאלות לבחירתכם</p>",
+          "id": "9-5",
+          "content": [
+            {
+              "type": "file",
+              "name": "1. מתכונת 1 אוסטרובסקי תשפה",
+              "url": "https://drive.google.com/file/d/1Pq5vw-GSWqW_P0zjIdTufDuKhmcBCgce/view",
+              "base_name": "1. מתכונת 1 אוסטרובסקי תשפה",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "2. מתכונת 1 אוסטרובסקי תשפה - פתרון",
+              "url": "https://drive.google.com/file/d/1bVZwxADz2yYtqg1kztxsOh9Wea4AJHxK/view",
+              "base_name": "2. מתכונת 1 אוסטרובסקי תשפה - פתרון",
+              "file_extension": ".pdf"
+            }
+          ],
+          "lesson_json": {
+            "lesson_date": "04-12-2026",
+            "due_date": "12-12-2026",
+            "due_date_display": "שבת, 12.12.2026",
+            "lesson_date_display": "שישי, 04.12.2026"
+          }
+        },
+        {
+          "name": "4. הכנה למבחן ינואר",
+          "desc": "<p>להגשה לווטסאפ</p>",
+          "id": "9-6",
+          "content": [
+            {
+              "type": "file",
+              "name": "1. נושאים למבחן ינואר יא 571",
+              "url": "https://drive.google.com/file/d/1gIfxZxoEl4D4Uxc9Xl2s-PxX0tZoAiij/view",
+              "base_name": "1. נושאים למבחן ינואר יא 571",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "2. מבחן לדוגמא ינואר - עם תשובות ומאיפה הגיע",
+              "url": "https://drive.google.com/file/d/1LvmK4aKhmn5Ofb_9gQNB3gFkgGrndEvY/view",
+              "base_name": "2. מבחן לדוגמא ינואר - עם תשובות ומאיפה הגיע",
+              "file_extension": ".pdf"
+            }
+          ],
+          "lesson_json": {
+            "lesson_date": "22-12-2026",
+            "due_date": "27-12-2026",
+            "due_date_display": "ראשון, 27.12.2026",
+            "lesson_date_display": "שלישי, 22.12.2026"
           }
         }
       ]

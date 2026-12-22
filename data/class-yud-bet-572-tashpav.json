@@ -853,6 +853,13 @@
               "content": [
                 {
                   "type": "file",
+                  "name": "2020 - חורף - חקירה לן - אינטגרל לא מסוים",
+                  "url": "https://drive.google.com/file/d/1VkExPDkEMkvbczChav_Jo5wHCqAisKaE/view",
+                  "base_name": "2020 - חורף - חקירה לן - אינטגרל לא מסוים",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
                   "name": "2021 - קיץ מועד א - חקירה לן - סעיף חשיבה טרנספורמציית לן",
                   "url": "https://drive.google.com/file/d/1LUK6j2a34hUuj_4LqXeQYO2nyCjLHZSa/view",
                   "base_name": "2021 - קיץ מועד א - חקירה לן - סעיף חשיבה טרנספורמציית לן",
@@ -919,6 +926,13 @@
                   "name": "2019 - חורף - חקירה מעריכית - עוד לא פתרתי, לכיתה - חור, מציאת פרמטר, ערך מוחלט, אינטגרל שטח",
                   "url": "https://drive.google.com/file/d/1_6VYusft0833lU-BlbRr2AJ0NQVnGn7K/view",
                   "base_name": "2019 - חורף - חקירה מעריכית - עוד לא פתרתי, לכיתה - חור, מציאת פרמטר, ערך מוחלט, אינטגרל שטח",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "2020 - חורף - חקירה מעריכית - חור מצד אחד אסימפטוטה מצד שני, אינטגרל חשיבה עם אי שוויון",
+                  "url": "https://drive.google.com/file/d/1Zl8c0QilE178xUAKBYEPrfe6Xn-A3fm7/view",
+                  "base_name": "2020 - חורף - חקירה מעריכית - חור מצד אחד אסימפטוטה מצד שני, אינטגרל חשיבה עם אי שוויון",
                   "file_extension": ".pdf"
                 },
                 {

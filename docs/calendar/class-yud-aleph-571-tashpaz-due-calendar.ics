@@ -317,15 +317,6 @@ DESCRIPTION:קישור למשימה באתר:\nhttps://erezmath.github.io/
 URL:https://erezmath.github.io/class-yud-aleph-571-tashpaz.html#8-1
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:ש.ב 10. עבודות הגשה שבועיות / 2. עבודת ח
- נוכה
-DTSTART;VALUE=DATE:20261212
-UID:due-8-2-12-12-2026@erezmath
-DESCRIPTION:קישור למשימה באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpaz.html#8-2
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpaz.html#8-2
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:ש.ב 11. עבודות ומבחנים / 0. עבודת הקיץ
 DTSTART;VALUE=DATE:20260830
 UID:due-9-1-30-08-2026@erezmath
@@ -340,5 +331,31 @@ UID:due-9-3-16-11-2026@erezmath
 DESCRIPTION:קישור למשימה באתר:\nhttps://erezmath.github.io/
  class-yud-aleph-571-tashpaz.html#9-3
 URL:https://erezmath.github.io/class-yud-aleph-571-tashpaz.html#9-3
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ש.ב 11. עבודות ומבחנים / 2.5. הגשות שבועי
+ ות
+DTSTART;VALUE=DATE:20261022
+UID:due-9-4-22-10-2026@erezmath
+DESCRIPTION:קישור למשימה באתר:\nhttps://erezmath.github.io/
+ class-yud-aleph-571-tashpaz.html#9-4
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpaz.html#9-4
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ש.ב 11. עבודות ומבחנים / 3. עבודת חנוכה
+DTSTART;VALUE=DATE:20261212
+UID:due-9-5-12-12-2026@erezmath
+DESCRIPTION:קישור למשימה באתר:\nhttps://erezmath.github.io/
+ class-yud-aleph-571-tashpaz.html#9-5
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpaz.html#9-5
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ש.ב 11. עבודות ומבחנים / 4. הכנה למבחן י
+ נואר
+DTSTART;VALUE=DATE:20261227
+UID:due-9-6-27-12-2026@erezmath
+DESCRIPTION:קישור למשימה באתר:\nhttps://erezmath.github.io/
+ class-yud-aleph-571-tashpaz.html#9-6
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpaz.html#9-6
 END:VEVENT
 END:VCALENDAR
