@@ -147,6 +147,27 @@
             },
             {
               "type": "file",
+              "name": "בגרויות חקירה טריגונומטרית 2015-2022",
+              "url": "https://drive.google.com/file/d/1sX1nOwxNRkRwMb_L_Pjd23xyRrTCps0L/view",
+              "base_name": "בגרויות חקירה טריגונומטרית 2015-2022",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "בגרויות מתמטיקה 581 2009 עד 2023 - סדרות חשבוניות",
+              "url": "https://drive.google.com/file/d/1k5PR_5RRwdfQZkJqA4gO4Vxtx11RPo5p/view",
+              "base_name": "בגרויות מתמטיקה 581 2009 עד 2023 - סדרות חשבוניות",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "בגרויות סדרות הנדסיות אינסופיות 2009-2023",
+              "url": "https://drive.google.com/file/d/12holA-rPAJ3OBG9X47kjqsReocRDL7TL/view",
+              "base_name": "בגרויות סדרות הנדסיות אינסופיות 2009-2023",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
               "name": "ריכוז בגרויות 571 כתה י גאומטריה - עם דירוג גמיני",
               "url": "https://drive.google.com/file/d/1-Aqm5omm61sJvymZnoSYVBc3ndT85MJ0/view",
               "base_name": "ריכוז בגרויות 571 כתה י גאומטריה - עם דירוג גמיני",
@@ -1269,6 +1290,13 @@
                   "name": "2011 - קיץ מועד א - סדרה הנדסית",
                   "url": "https://drive.google.com/file/d/1-6mnnioXq9D2epSlvnkBd2A3Wi61z8G7/view",
                   "base_name": "2011 - קיץ מועד א - סדרה הנדסית",
+                  "file_extension": ".pdf"
+                },
+                {
+                  "type": "file",
+                  "name": "2012 - חורף מועד א - סדרה חשבונית",
+                  "url": "https://drive.google.com/file/d/1NhMfJQwwyUwwNJLwvxOO-xjIE6m4LtI6/view",
+                  "base_name": "2012 - חורף מועד א - סדרה חשבונית",
                   "file_extension": ".pdf"
                 },
                 {

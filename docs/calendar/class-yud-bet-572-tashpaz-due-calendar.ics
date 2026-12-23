@@ -407,8 +407,8 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ש.ב 3. מרוכבים / 2. תצוגה אלגברית - המשך 
  המספר המרוכב וקצת תרגול אלגברי
-DTSTART;VALUE=DATE:20261227
-UID:due-3-2-27-12-2026@erezmath
+DTSTART;VALUE=DATE:20261224
+UID:due-3-2-24-12-2026@erezmath
 DESCRIPTION:קישור למשימה באתר:\nhttps://erezmath.github.io/
  class-yud-bet-572-tashpaz.html#3-2
 URL:https://erezmath.github.io/class-yud-bet-572-tashpaz.html#3-2

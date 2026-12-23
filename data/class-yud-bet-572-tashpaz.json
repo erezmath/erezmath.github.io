@@ -1537,7 +1537,7 @@
         },
         {
           "name": "2. תצוגה אלגברית - המשך המספר המרוכב וקצת תרגול אלגברי",
-          "desc": "<p>מתקדם קצת - שעה בודדת, הרבה לא היו בשיעור הקודם אז נותן להדביק את הפער.</p>",
+          "desc": "<p>פתרון משוואות פשוטות מסדר 1 ע\"י בידוד או פירוק לחלק ממשי ומדומה.</p>\n<p>ופתרון משוואות ריבועיות פשוטות.</p>\n<p>תרגול בכיתה בלבד - לא נותן ש.ב, יש כבר ש.ב הגשת בגרות בנושאים אחרים</p>",
           "id": "3-2",
           "content": [
             {
@@ -1553,13 +1553,20 @@
               "url": "https://drive.google.com/file/d/16Zl8BsL_01WBbLHVoVr5iM5auhVOHNe6/view",
               "base_name": "2. ש.ב נוספים",
               "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "3. פתרונות חלקיים",
+              "url": "https://drive.google.com/file/d/1N44KgRkVQXXNJFBse8Zo0aKNh21Ez0tt/view",
+              "base_name": "3. פתרונות חלקיים",
+              "file_extension": ".pdf"
             }
           ],
           "lesson_json": {
             "lesson_date": "24-12-2026",
-            "due_date": "27-12-2026",
+            "due_date": "24-12-2026",
             "num_hours": 2,
-            "due_date_display": "ראשון, 27.12.2026",
+            "due_date_display": "חמישי, 24.12.2026",
             "lesson_date_display": "חמישי, 24.12.2026",
             "num_hours_display": 2
           }
