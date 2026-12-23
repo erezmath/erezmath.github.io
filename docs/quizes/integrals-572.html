@@ -1,0 +1,1060 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>מאגר תרגילי אינטגרלים – שאלון 572 (י״ב)</title>
+
+  <!-- Google Fonts: Heebo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- KaTeX CSS & JS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+
+  <style>
+    body {
+      font-family: 'Heebo', sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Ensure math always renders cleanly LTR inside RTL Hebrew text */
+    .math-ltr {
+      direction: ltr;
+      unicode-bidi: isolate;
+      display: inline-block;
+    }
+
+    .math-display-box {
+      direction: ltr;
+      unicode-bidi: isolate;
+      overflow-x: auto;
+      padding: 0.5rem 0.25rem;
+    }
+
+    /* Subtle KaTeX sizing adjustments */
+    .katex-display {
+      margin: 0.35em 0 !important;
+    }
+
+    /* Hide print sheet on screen */
+    #print-sheet {
+      display: none;
+    }
+
+    /* Smooth panel reveal */
+    .solution-panel {
+      animation: fadeInSlide 0.2s ease-out;
+    }
+
+    @keyframes fadeInSlide {
+      from {
+        opacity: 0;
+        transform: translateY(-4px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* ============================================================
+       BULLETPROOF PRINT / PDF LAYOUT
+       ============================================================ */
+    @media print {
+      @page {
+        size: A4 portrait;
+        margin: 14mm 15mm;
+      }
+
+      body {
+        background: #ffffff !important;
+        color: #0f172a !important;
+        margin: 0 !important;
+        padding: 0 !important;
+      }
+
+      #app-screen {
+        display: none !important;
+      }
+
+      #print-sheet {
+        display: block !important;
+        width: 100%;
+      }
+
+      .print-header {
+        border-bottom: 2px solid #1e293b;
+        padding-bottom: 8px;
+        margin-bottom: 14px;
+        text-align: center;
+      }
+
+      .print-header h1 {
+        font-size: 18pt;
+        font-weight: 800;
+        color: #0f172a;
+        margin: 0 0 4px 0;
+      }
+
+      .print-header p {
+        font-size: 10.5pt;
+        color: #475569;
+        margin: 0;
+      }
+
+      .print-section-title {
+        display: block;
+        font-size: 13pt;
+        font-weight: 700;
+        color: #1e293b;
+        background: #f1f5f9;
+        border-right: 4px solid #334155;
+        padding: 6px 10px;
+        margin: 14px 0 10px 0;
+        break-after: avoid;
+        page-break-after: avoid;
+      }
+
+      .print-list {
+        display: block !important;
+      }
+
+      .print-card {
+        display: block;
+        break-inside: avoid;
+        page-break-inside: avoid;
+        -webkit-column-break-inside: avoid;
+        border: 1px solid #cbd5e1;
+        border-radius: 6px;
+        padding: 10px 14px;
+        margin-bottom: 10px;
+        background: #ffffff;
+      }
+
+      .print-card-meta {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 9.5pt;
+        color: #475569;
+        margin-bottom: 6px;
+      }
+
+      .print-card-num {
+        font-weight: 700;
+        color: #0f172a;
+        font-size: 10.5pt;
+      }
+
+      .print-card-integral {
+        direction: ltr;
+        text-align: center;
+        padding: 4px 0 6px 0;
+        font-size: 11.5pt;
+      }
+
+      .print-card-answer {
+        border-top: 1px dashed #cbd5e1;
+        margin-top: 6px;
+        padding-top: 6px;
+        font-size: 10.5pt;
+        color: #0f172a;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-wrap: wrap;
+      }
+
+      .print-card-answer-label {
+        font-weight: 700;
+        color: #1e293b;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ============================================================
+       INTERACTIVE SCREEN APPLICATION
+       ============================================================ -->
+  <div id="app-screen" class="min-h-screen flex flex-col">
+
+    <!-- Top Academic Header -->
+    <header class="bg-gradient-to-l from-slate-900 via-indigo-950 to-slate-900 text-white shadow-lg">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 py-7 sm:py-9">
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+          <div>
+            <div class="inline-flex items-center gap-2 bg-indigo-500/20 border border-indigo-400/30 text-indigo-200 text-xs font-semibold px-3 py-1 rounded-full mb-3">
+              <span>מתמטיקה 5 יח״ל</span>
+              <span>•</span>
+              <span>בגרות שאלון 572</span>
+            </div>
+            <h1 class="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight leading-tight">
+              מאגר תרגילי אינטגרלים – שאלון 572 (י״ב)
+            </h1>
+            <p class="mt-2 text-indigo-200 text-sm sm:text-base font-normal">
+              פונקציות <span class="math-ltr font-semibold text-emerald-300">ln</span> ו-<span class="math-ltr font-semibold text-sky-300">e</span> • שיטת ההצבה ושיטת זיהוי הנגזרת הפנימית
+            </p>
+          </div>
+
+          <!-- Summary Badge Strip -->
+          <div class="flex flex-wrap gap-2 text-xs sm:text-sm">
+            <span class="bg-white/10 border border-white/15 backdrop-blur px-3 py-1.5 rounded-xl font-medium">
+              20 תרגילים
+            </span>
+            <span class="bg-emerald-500/20 border border-emerald-400/30 text-emerald-200 px-3 py-1.5 rounded-xl font-medium">
+              10 עם <span class="math-ltr">ln</span>
+            </span>
+            <span class="bg-sky-500/20 border border-sky-400/30 text-sky-200 px-3 py-1.5 rounded-xl font-medium">
+              10 עם <span class="math-ltr">e</span>
+            </span>
+            <span class="bg-white/10 border border-white/15 backdrop-blur px-3 py-1.5 rounded-xl font-medium">
+              10 מסויימים • 10 לא מסויימים
+            </span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Sticky Filter & Print Bar -->
+    <div class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3 flex flex-col gap-3">
+
+        <!-- Row 1: Function Section Tabs + Print Button -->
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+          <div class="flex flex-wrap items-center gap-2" role="tablist" aria-label="סינון לפי פונקציה">
+            <button data-func="all" class="func-tab px-3.5 py-2 rounded-xl text-sm font-semibold transition-all bg-slate-900 text-white shadow-sm">
+              הכל (20)
+            </button>
+            <button data-func="ln" class="func-tab px-3.5 py-2 rounded-xl text-sm font-semibold transition-all bg-slate-100 text-slate-700 hover:bg-emerald-50 hover:text-emerald-800">
+              פונקציית <span class="math-ltr">ln</span> (10)
+            </button>
+            <button data-func="e" class="func-tab px-3.5 py-2 rounded-xl text-sm font-semibold transition-all bg-slate-100 text-slate-700 hover:bg-indigo-50 hover:text-indigo-800">
+              פונקציית <span class="math-ltr">e</span> (10)
+            </button>
+          </div>
+
+          <!-- Print / PDF Button -->
+          <div class="flex flex-col items-start sm:items-end">
+            <button
+              id="btn-print-pdf"
+              type="button"
+              title="בחלון ההדפסה שייפתח, בחרו ביעד 'שמור כ-PDF' כדי להוריד קובץ PDF מסודר"
+              class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-indigo-600 hover:bg-indigo-700 active:bg-indigo-800 text-white text-sm font-semibold px-4 py-2.5 rounded-xl shadow-sm transition-all cursor-pointer"
+            >
+              <span>🖨️</span>
+              <span>הדפסה / שמירה ל-PDF (תרגילים + תשובות סופיות)</span>
+            </button>
+            <span class="text-[11px] text-slate-500 mt-1">
+              טיפ: בחלון ההדפסה בחרו <strong>״שמור כ-PDF״</strong> – התרגילים מוגנים מפני חיתוך בין עמודים.
+            </span>
+          </div>
+        </div>
+
+        <!-- Row 2: Type / Feature Filters -->
+        <div class="flex flex-wrap items-center gap-2 pt-2 border-t border-slate-100">
+          <span class="text-xs font-semibold text-slate-500 ml-1">סינון נוסף:</span>
+          <button data-type="all" class="type-tab px-3 py-1.5 rounded-lg text-xs font-semibold transition-all bg-indigo-100 text-indigo-800 border border-indigo-200">
+            הכל
+          </button>
+          <button data-type="indefinite" class="type-tab px-3 py-1.5 rounded-lg text-xs font-semibold transition-all bg-white text-slate-600 border border-slate-200 hover:bg-slate-50">
+            אינטגרל לא מסוים (10)
+          </button>
+          <button data-type="definite" class="type-tab px-3 py-1.5 rounded-lg text-xs font-semibold transition-all bg-white text-slate-600 border border-slate-200 hover:bg-slate-50">
+            אינטגרל מסוים (10)
+          </button>
+          <button data-type="split" class="type-tab px-3 py-1.5 rounded-lg text-xs font-semibold transition-all bg-white text-slate-600 border border-slate-200 hover:bg-amber-50 hover:text-amber-800 hover:border-amber-200">
+            כולל פירוק שבר (8)
+          </button>
+          <span id="visible-count" class="mr-auto text-xs font-medium text-slate-500">
+            מציג 20 מתוך 20 תרגילים
+          </span>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Main Exercises Container -->
+    <main class="max-w-5xl w-full mx-auto px-4 sm:px-6 py-7 flex-1">
+      <div id="exercises-container" class="space-y-6">
+        <!-- Populated dynamically by JavaScript -->
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-slate-200 py-5 mt-10">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center text-xs text-slate-500">
+        מאגר תרגול באינטגרלים • מתמטיקה 5 יח״ל (שאלון 572) • נבנה להוראה ולתרגול כיתתי
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- ============================================================
+       DEDICATED PRINT / PDF WORKSHEET (HIDDEN ON SCREEN)
+       ============================================================ -->
+  <div id="print-sheet" aria-hidden="true">
+    <div class="print-header">
+      <h1>דף תרגול באינטגרלים – שאלון 572 (י״ב) | פונקציות <span class="math-ltr">ln</span> ו-<span class="math-ltr">e</span></h1>
+      <p>20 תרגילים ברמה עולה עם תשובות סופיות • שיטת ההצבה ושיטת זיהוי הנגזרת הפנימית</p>
+    </div>
+
+    <div class="print-section-title">
+      חלק א׳: אינטגרלים עם הפונקציה <span class="math-ltr">ln</span> (תרגילים 1–10)
+    </div>
+    <div id="print-list-ln" class="print-list"></div>
+
+    <div class="print-section-title">
+      חלק ב׳: אינטגרלים עם הפונקציה <span class="math-ltr">e</span> (תרגילים 11–20)
+    </div>
+    <div id="print-list-e" class="print-list"></div>
+  </div>
+
+  <!-- ============================================================
+       APPLICATION DATA & LOGIC
+       ============================================================ -->
+  <script>
+    // Complete dataset of 20 verified exercises (10 ln + 10 e)
+    const EXERCISES = [
+      // ==================== PART A: ln (1-10) ====================
+      {
+        id: 1,
+        func: 'ln',
+        type: 'indefinite',
+        typeLabel: 'אינטגרל לא מסוים',
+        difficulty: 'קל',
+        splitFraction: false,
+        integral: String.raw`\int \frac{\ln x}{x} \, dx`,
+        finalAnswer: String.raw`\frac{\ln^2 x}{2} + C`,
+        subSteps: [
+          String.raw`נסמן $u = \ln x$.`,
+          String.raw`נגזור את שני האגפים: $\frac{du}{dx} = \frac{1}{x} \implies \frac{dx}{x} = du$.`,
+          String.raw`נציב באינטגרל: $\int u \, du = \frac{u^2}{2} + C$.`,
+          String.raw`נחזור למשתנה $x$: $\frac{\ln^2 x}{2} + C$.`
+        ],
+        innerSteps: [
+          String.raw`נשתמש בנוסחה $\int f'(x)\cdot f^n(x)\,dx = \frac{f^{n+1}(x)}{n+1} + C$.`,
+          String.raw`נבחר $f(x) = \ln x$, ולכן הנגזרת הפנימית היא $f'(x) = \frac{1}{x}$ והמעריך $n = 1$.`,
+          String.raw`נציג את האינטגרל באמצעות הנוסחה: $\int \frac{1}{x}\cdot (\ln x)^1\,dx = \int f'(x)\cdot f^1(x)\,dx$.`,
+          String.raw`נפעיל את הנוסחה ונחזור ל-$x$: $\frac{f^2(x)}{2} + C = \frac{\ln^2 x}{2} + C$.`
+        ]
+      },
+      {
+        id: 2,
+        func: 'ln',
+        type: 'definite',
+        typeLabel: 'אינטגרל מסוים',
+        difficulty: 'קל',
+        splitFraction: false,
+        integral: String.raw`\int_{1}^{e} \frac{(\ln x)^3}{x} \, dx`,
+        finalAnswer: String.raw`\frac{1}{4}`,
+        subSteps: [
+          String.raw`נסמן $u = \ln x$, ולכן $du = \frac{1}{x}\,dx$.`,
+          String.raw`נשנה את גבולות האינטגרציה: עבור $x=1$ נקבל $u = \ln 1 = 0$; עבור $x=e$ נקבל $u = \ln e = 1$.`,
+          String.raw`נחשב את האינטגרל החדש: $\int_{0}^{1} u^3\,du = \left[\frac{u^4}{4}\right]_{0}^{1} = \frac{1^4}{4} - \frac{0^4}{4} = \frac{1}{4}$.`
+        ],
+        innerSteps: [
+          String.raw`נשתמש בנוסחה $\int f'(x)\cdot f^n(x)\,dx = \frac{f^{n+1}(x)}{n+1} + C$.`,
+          String.raw`נזהה $f(x) = \ln x$, $f'(x) = \frac{1}{x}$ והמעריך $n = 3$.`,
+          String.raw`נציג את האינטגרל באמצעות הנוסחה: $\int_{1}^{e} \frac{1}{x}\cdot (\ln x)^3\,dx = \int_{1}^{e} f'(x)\cdot f^3(x)\,dx$.`,
+          String.raw`נפעיל את הנוסחה ונציב גבולות: $\left[\frac{f^4(x)}{4}\right]_{1}^{e} = \left[\frac{(\ln x)^4}{4}\right]_{1}^{e} = \frac{(\ln e)^4}{4} - \frac{(\ln 1)^4}{4} = \frac{1^4}{4} - 0 = \frac{1}{4}$.`
+        ]
+      },
+      {
+        id: 3,
+        func: 'ln',
+        type: 'indefinite',
+        typeLabel: 'אינטגרל לא מסוים',
+        difficulty: 'קל-בינוני',
+        splitFraction: false,
+        integral: String.raw`\int \frac{(2\ln x + 3)^4}{x} \, dx`,
+        finalAnswer: String.raw`\frac{(2\ln x + 3)^5}{10} + C`,
+        subSteps: [
+          String.raw`נסמן $u = 2\ln x + 3$.`,
+          String.raw`נגזור: $du = \frac{2}{x}\,dx \implies \frac{dx}{x} = \frac{du}{2}$.`,
+          String.raw`נציב באינטגרל: $\int u^4 \cdot \frac{du}{2} = \frac{1}{2} \cdot \frac{u^5}{5} + C = \frac{u^5}{10} + C$.`,
+          String.raw`נחזור למשתנה $x$: $\frac{(2\ln x + 3)^5}{10} + C$.`
+        ],
+        innerSteps: [
+          String.raw`נבחר $f(x) = 2\ln x + 3$, ולכן הנגזרת הפנימית היא $f'(x) = \frac{2}{x}$, והמעריך $n = 4$.`,
+          String.raw`נכפול ונחלק ב-$2$ כדי להשלים את $f'(x)$ ונציג לפי הנוסחה $f'(x)\cdot f^n(x)$: $\int \frac{1}{2}\cdot \frac{2}{x}\cdot (2\ln x + 3)^4\,dx = \int \frac{1}{2}\cdot f'(x)\cdot f^4(x)\,dx$.`,
+          String.raw`נפעיל את הנוסחה ונחזור ל-$x$: $\frac{1}{2}\cdot \frac{f^5(x)}{5} + C = \frac{f^5(x)}{10} + C = \frac{(2\ln x + 3)^5}{10} + C$.`
+        ]
+      },
+      {
+        id: 4,
+        func: 'ln',
+        type: 'definite',
+        typeLabel: 'אינטגרל מסוים',
+        difficulty: 'בינוני',
+        splitFraction: false,
+        integral: String.raw`\int_{1}^{e^3} \frac{\sqrt{\ln x + 1}}{x} \, dx`,
+        finalAnswer: String.raw`\frac{14}{3}`,
+        subSteps: [
+          String.raw`נסמן $u = \ln x + 1$, ולכן $du = \frac{1}{x}\,dx$.`,
+          String.raw`נשנה גבולות: עבור $x=1$ נקבל $u = \ln 1 + 1 = 1$; עבור $x=e^3$ נקבל $u = \ln(e^3) + 1 = 4$.`,
+          String.raw`נחשב: $\int_{1}^{4} \sqrt{u}\,du = \int_{1}^{4} u^{\frac{1}{2}}\,du = \left[\frac{2}{3}u^{\frac{3}{2}}\right]_{1}^{4} = \frac{2}{3}(4^{\frac{3}{2}} - 1^{\frac{3}{2}}) = \frac{2}{3}(8 - 1) = \frac{14}{3}$.`
+        ],
+        innerSteps: [
+          String.raw`נרשום את השורש כחזקה ונזהה $f(x) = \ln x + 1$, $f'(x) = \frac{1}{x}$ ו-$n = \frac{1}{2}$.`,
+          String.raw`נציג את האינטגרל לפי הנוסחה $f'(x)\cdot f^n(x)$: $\int_{1}^{e^3} \frac{1}{x}\cdot (\ln x + 1)^{\frac{1}{2}}\,dx = \int_{1}^{e^3} f'(x)\cdot f^{\frac{1}{2}}(x)\,dx$.`,
+          String.raw`נפעיל את הנוסחה ונחזור ל-$x$: $\left[\frac{f^{\frac{3}{2}}(x)}{\frac{3}{2}}\right]_{1}^{e^3} = \left[\frac{2}{3}(\ln x + 1)^{\frac{3}{2}}\right]_{1}^{e^3}$.`,
+          String.raw`נציב גבולות: $\frac{2}{3}\cdot 4^{\frac{3}{2}} - \frac{2}{3}\cdot 1^{\frac{3}{2}} = \frac{16}{3} - \frac{2}{3} = \frac{14}{3}$.`
+        ]
+      },
+      {
+        id: 5,
+        func: 'ln',
+        type: 'indefinite',
+        typeLabel: 'אינטגרל לא מסוים',
+        difficulty: 'בינוני',
+        splitFraction: true,
+        integral: String.raw`\int \frac{3x + 2\ln^2 x}{x} \, dx`,
+        finalAnswer: String.raw`3x + \frac{2\ln^3 x}{3} + C`,
+        subSteps: [
+          String.raw`תחילה נפרק את השבר לשני ביטויים: $\frac{3x + 2\ln^2 x}{x} = \frac{3x}{x} + \frac{2\ln^2 x}{x} = 3 + \frac{2\ln^2 x}{x}$.`,
+          String.raw`נפריד לשני אינטגרלים: $\int 3\,dx + \int \frac{2\ln^2 x}{x}\,dx$. האינטגרל הראשון הוא $3x$.`,
+          String.raw`באינטגרל השני נסמן $u = \ln x \implies du = \frac{dx}{x}$, ונקבל $\int 2u^2\,du = \frac{2u^3}{3} = \frac{2\ln^3 x}{3}$.`,
+          String.raw`נחבר את התוצאות: $3x + \frac{2\ln^3 x}{3} + C$.`
+        ],
+        innerSteps: [
+          String.raw`נפרק את השבר לשני ביטויים: $\int \left(3 + 2\cdot \frac{1}{x}\cdot (\ln x)^2\right)dx = \int 3\,dx + \int 2\cdot \frac{1}{x}\cdot (\ln x)^2\,dx$.`,
+          String.raw`במחובר הראשון: $\int 3\,dx = 3x$.`,
+          String.raw`במחובר השני נזהה $f(x) = \ln x$, $f'(x) = \frac{1}{x}$ ו-$n = 2$, ונציג לפי הנוסחה: $\int 2\cdot f'(x)\cdot f^2(x)\,dx$.`,
+          String.raw`נפעיל את הנוסחה ונחבר את התוצאות: $3x + 2\cdot \frac{f^3(x)}{3} + C = 3x + \frac{2\ln^3 x}{3} + C$.`
+        ]
+      },
+      {
+        id: 6,
+        func: 'ln',
+        type: 'definite',
+        typeLabel: 'אינטגרל מסוים',
+        difficulty: 'בינוני-מתקדם',
+        splitFraction: false,
+        integral: String.raw`\int_{e}^{e^2} \frac{1}{x \cdot \ln x} \, dx`,
+        finalAnswer: String.raw`\ln 2`,
+        subSteps: [
+          String.raw`נסמן $u = \ln x$, ולכן $du = \frac{1}{x}\,dx$.`,
+          String.raw`נשנה גבולות: עבור $x=e$ נקבל $u = \ln e = 1$; עבור $x=e^2$ נקבל $u = \ln(e^2) = 2$.`,
+          String.raw`נחשב: $\int_{1}^{2} \frac{1}{u}\,du = \left[\ln|u|\right]_{1}^{2} = \ln 2 - \ln 1 = \ln 2$.`
+        ],
+        innerSteps: [
+          String.raw`נזהה $f(x) = \ln x$ (חיובי בתחום $[e, e^2]$) ו-$f'(x) = \frac{1}{x}$.`,
+          String.raw`נציג את האינטגרל לפי הנוסחה $\int \frac{f'(x)}{f(x)}\,dx = \ln|f(x)| + C$: $\int_{e}^{e^2} \frac{\frac{1}{x}}{\ln x}\,dx = \int_{e}^{e^2} \frac{f'(x)}{f(x)}\,dx$.`,
+          String.raw`נפעיל את הנוסחה ונציב גבולות: $\left[\ln|f(x)|\right]_{e}^{e^2} = \left[\ln(\ln x)\right]_{e}^{e^2} = \ln(\ln e^2) - \ln(\ln e) = \ln 2 - \ln 1 = \ln 2$.`
+        ]
+      },
+      {
+        id: 7,
+        func: 'ln',
+        type: 'indefinite',
+        typeLabel: 'אינטגרל לא מסוים',
+        difficulty: 'מתקדם',
+        splitFraction: true,
+        integral: String.raw`\int \frac{\ln^2 x - 4}{x \cdot \ln^2 x} \, dx`,
+        finalAnswer: String.raw`\ln x + \frac{4}{\ln x} + C`,
+        subSteps: [
+          String.raw`נסמן $u = \ln x$, ולכן $du = \frac{1}{x}\,dx$.`,
+          String.raw`נקבל $\int \frac{u^2 - 4}{u^2}\,du$. כעת נפרק את השבר לשני ביטויים: $\int \left(1 - 4u^{-2}\right)du$.`,
+          String.raw`נבצע אינטגרציה: $u - 4 \cdot \frac{u^{-1}}{-1} + C = u + \frac{4}{u} + C$.`,
+          String.raw`נחזור למשתנה $x$: $\ln x + \frac{4}{\ln x} + C$.`
+        ],
+        innerSteps: [
+          String.raw`נפרק את השבר לשני ביטויים: $\int \left(\frac{1}{x} - 4\cdot \frac{1}{x}\cdot (\ln x)^{-2}\right)dx = \int \frac{1}{x}\,dx - \int 4\cdot \frac{1}{x}\cdot (\ln x)^{-2}\,dx$.`,
+          String.raw`האינטגרל הראשון (בתחום $x>0$) הוא $\ln x$.`,
+          String.raw`באינטגרל השני נזהה $f(x) = \ln x$, $f'(x) = \frac{1}{x}$ ו-$n = -2$, ונציג לפי הנוסחה: $\int 4\cdot f'(x)\cdot f^{-2}(x)\,dx$.`,
+          String.raw`נפעיל את הנוסחה: $-4\cdot \frac{(f(x))^{-1}}{-1} = \frac{4}{f(x)} = \frac{4}{\ln x}$, ולכן סה"כ: $\ln x + \frac{4}{\ln x} + C$.`
+        ]
+      },
+      {
+        id: 8,
+        func: 'ln',
+        type: 'definite',
+        typeLabel: 'אינטגרל מסוים',
+        difficulty: 'מתקדם',
+        splitFraction: true,
+        integral: String.raw`\int_{1}^{e} \frac{2\ln x + 1}{x(\ln x + 1)^2} \, dx`,
+        finalAnswer: String.raw`2\ln 2 - \frac{1}{2}`,
+        subSteps: [
+          String.raw`נסמן $u = \ln x + 1$, ולכן $\ln x = u - 1$ ו-$du = \frac{1}{x}\,dx$.`,
+          String.raw`נשנה גבולות: עבור $x=1$ נקבל $u = 1$; עבור $x=e$ נקבל $u = 2$.`,
+          String.raw`נבטא את המונה בעזרת $u$: $2\ln x + 1 = 2(u-1) + 1 = 2u - 1$.`,
+          String.raw`נקבל ונפרק את השבר: $\int_{1}^{2} \frac{2u - 1}{u^2}\,du = \int_{1}^{2} \left(\frac{2}{u} - u^{-2}\right)du = \left[2\ln u + \frac{1}{u}\right]_{1}^{2}$.`,
+          String.raw`נציב גבולות: $\left(2\ln 2 + \frac{1}{2}\right) - (2\ln 1 + 1) = 2\ln 2 - \frac{1}{2}$.`
+        ],
+        innerSteps: [
+          String.raw`נפרק את המונה בהתאמה למכנה: $2\ln x + 1 = 2(\ln x + 1) - 1$, ונפרק את השבר: $\int_{1}^{e} \left(2\cdot\frac{\frac{1}{x}}{\ln x + 1} - \frac{1}{x}\cdot (\ln x + 1)^{-2}\right)dx$.`,
+          String.raw`נזהה $f(x) = \ln x + 1$ ו-$f'(x) = \frac{1}{x}$ בשני המחוברים.`,
+          String.raw`נציג באמצעות הנוסחאות $\frac{f'(x)}{f(x)}$ ו-$f'(x)\cdot f^n(x)$: $\int_{1}^{e} \left(2\cdot\frac{f'(x)}{f(x)} - f'(x)\cdot f^{-2}(x)\right)dx$.`,
+          String.raw`נפעיל את הנוסחאות ונחזור ל-$x$: $\left[2\ln|f(x)| - \frac{(f(x))^{-1}}{-1}\right]_{1}^{e} = \left[2\ln(\ln x + 1) + \frac{1}{\ln x + 1}\right]_{1}^{e}$.`,
+          String.raw`נציב גבולות: $\left(2\ln 2 + \frac{1}{2}\right) - (0 + 1) = 2\ln 2 - \frac{1}{2}$.`
+        ]
+      },
+      {
+        id: 9,
+        func: 'ln',
+        type: 'indefinite',
+        typeLabel: 'אינטגרל לא מסוים',
+        difficulty: 'רמת בגרות 572',
+        splitFraction: false,
+        integral: String.raw`\int \frac{x}{(x^2 + 1)\sqrt{\ln(x^2 + 1) + 4}} \, dx`,
+        finalAnswer: String.raw`\sqrt{\ln(x^2 + 1) + 4} + C`,
+        subSteps: [
+          String.raw`נסמן $u = \ln(x^2 + 1) + 4$.`,
+          String.raw`נגזור באמצעות כלל השרשרת: $du = \frac{2x}{x^2 + 1}\,dx \implies \frac{x}{x^2 + 1}\,dx = \frac{du}{2}$.`,
+          String.raw`נציב באינטגרל: $\int \frac{1}{2\sqrt{u}}\,du = \frac{1}{2}\int u^{-\frac{1}{2}}\,du = \frac{1}{2}\cdot 2\sqrt{u} + C = \sqrt{u} + C$.`,
+          String.raw`נחזור למשתנה $x$: $\sqrt{\ln(x^2 + 1) + 4} + C$.`
+        ],
+        innerSteps: [
+          String.raw`נבחר $f(x) = \ln(x^2 + 1) + 4$, ולכן הנגזרת הפנימית היא $f'(x) = \frac{2x}{x^2 + 1}$, והמעריך הוא $n = -\frac{1}{2}$.`,
+          String.raw`נרשום עם חזקה שלילית, נשלים קבוע $2$ ונציג לפי הנוסחה $f'(x)\cdot f^n(x)$: $\int \frac{1}{2}\cdot \frac{2x}{x^2 + 1}\cdot [\ln(x^2 + 1) + 4]^{-\frac{1}{2}}\,dx = \int \frac{1}{2}\cdot f'(x)\cdot f^{-\frac{1}{2}}(x)\,dx$.`,
+          String.raw`נפעיל את הנוסחה ונחזור ל-$x$: $\frac{1}{2}\cdot \frac{f^{\frac{1}{2}}(x)}{\frac{1}{2}} + C = f^{\frac{1}{2}}(x) + C = \sqrt{\ln(x^2 + 1) + 4} + C$.`
+        ]
+      },
+      {
+        id: 10,
+        func: 'ln',
+        type: 'definite',
+        typeLabel: 'אינטגרל מסוים',
+        difficulty: 'רמת בגרות 572',
+        splitFraction: true,
+        integral: String.raw`\int_{e}^{e^4} \frac{\ln^2 x + 3\ln x}{x\sqrt{\ln x}} \, dx`,
+        finalAnswer: String.raw`\frac{132}{5}`,
+        subSteps: [
+          String.raw`נסמן $u = \ln x$, ולכן $du = \frac{1}{x}\,dx$.`,
+          String.raw`נשנה גבולות: עבור $x=e$ נקבל $u=1$; עבור $x=e^4$ נקבל $u=4$.`,
+          String.raw`נציב ונפרק את השבר: $\int_{1}^{4} \frac{u^2 + 3u}{\sqrt{u}}\,du = \int_{1}^{4} \left(u^{\frac{3}{2}} + 3u^{\frac{1}{2}}\right)du$.`,
+          String.raw`נבצע אינטגרציה: $\left[\frac{2}{5}u^{\frac{5}{2}} + 2u^{\frac{3}{2}}\right]_{1}^{4} = \left(\frac{2}{5}\cdot 32 + 2\cdot 8\right) - \left(\frac{2}{5} + 2\right) = \frac{144}{5} - \frac{12}{5} = \frac{132}{5}$.`
+        ],
+        innerSteps: [
+          String.raw`נפרק את השבר ונשתמש בחוקי חזקות: $\int_{e}^{e^4} \left(\frac{1}{x}\cdot (\ln x)^{\frac{3}{2}} + 3\cdot \frac{1}{x}\cdot (\ln x)^{\frac{1}{2}}\right)dx$.`,
+          String.raw`בשני המחוברים נזהה $f(x)=\ln x$ ונגזרתה $f'(x)=\frac{1}{x}$ (עם מעריכים $n=\frac{3}{2}$ ו-$n=\frac{1}{2}$).`,
+          String.raw`נציג לפי הנוסחה $f'(x)\cdot f^n(x)$: $\int_{e}^{e^4} \left(f'(x)\cdot f^{\frac{3}{2}}(x) + 3\cdot f'(x)\cdot f^{\frac{1}{2}}(x)\right)dx$.`,
+          String.raw`נפעיל את הנוסחה ונחזור ל-$x$: $\left[\frac{f^{\frac{5}{2}}(x)}{\frac{5}{2}} + 3\cdot \frac{f^{\frac{3}{2}}(x)}{\frac{3}{2}}\right]_{e}^{e^4} = \left[\frac{2}{5}(\ln x)^{\frac{5}{2}} + 2(\ln x)^{\frac{3}{2}}\right]_{e}^{e^4}$.`,
+          String.raw`נציב גבולות: $\left(\frac{2}{5}\cdot 4^{\frac{5}{2}} + 2\cdot 4^{\frac{3}{2}}\right) - \left(\frac{2}{5}\cdot 1 + 2\cdot 1\right) = \left(\frac{64}{5} + 16\right) - \frac{12}{5} = \frac{132}{5}$.`
+        ]
+      },
+
+      // ==================== PART B: e (11-20) ====================
+      {
+        id: 11,
+        func: 'e',
+        type: 'indefinite',
+        typeLabel: 'אינטגרל לא מסוים',
+        difficulty: 'קל',
+        splitFraction: false,
+        integral: String.raw`\int x \cdot e^{x^2} \, dx`,
+        finalAnswer: String.raw`\frac{1}{2}e^{x^2} + C`,
+        subSteps: [
+          String.raw`נסמן $u = x^2$, ולכן $du = 2x\,dx \implies x\,dx = \frac{du}{2}$.`,
+          String.raw`נציב באינטגרל: $\int e^u \cdot \frac{du}{2} = \frac{1}{2}e^u + C$.`,
+          String.raw`נחזור למשתנה $x$: $\frac{1}{2}e^{x^2} + C$.`
+        ],
+        innerSteps: [
+          String.raw`נשתמש בנוסחה $\int f'(x)\cdot e^{f(x)}\,dx = e^{f(x)} + C$.`,
+          String.raw`נבחר $f(x) = x^2$, ולכן הנגזרת הפנימית היא $f'(x) = 2x$.`,
+          String.raw`נשלים את הקבוע $2$ ונציג באמצעות $f(x)$ ו-$f'(x)$: $\int \frac{1}{2}\cdot 2x\cdot e^{x^2}\,dx = \int \frac{1}{2}\cdot f'(x)\cdot e^{f(x)}\,dx$.`,
+          String.raw`נפעיל את הנוסחה ונחזור ל-$x$: $\frac{1}{2}e^{f(x)} + C = \frac{1}{2}e^{x^2} + C$.`
+        ]
+      },
+      {
+        id: 12,
+        func: 'e',
+        type: 'definite',
+        typeLabel: 'אינטגרל מסוים',
+        difficulty: 'קל',
+        splitFraction: false,
+        integral: String.raw`\int_{0}^{1} e^x(e^x + 1)^2 \, dx`,
+        finalAnswer: String.raw`\frac{(e + 1)^3 - 8}{3}`,
+        subSteps: [
+          String.raw`נסמן $u = e^x + 1$, ולכן $du = e^x\,dx$.`,
+          String.raw`נשנה גבולות: עבור $x=0$ נקבל $u = e^0 + 1 = 2$; עבור $x=1$ נקבל $u = e + 1$.`,
+          String.raw`נחשב: $\int_{2}^{e+1} u^2\,du = \left[\frac{u^3}{3}\right]_{2}^{e+1} = \frac{(e+1)^3 - 2^3}{3} = \frac{(e+1)^3 - 8}{3}$.`
+        ],
+        innerSteps: [
+          String.raw`נשתמש בנוסחה $\int f'(x)\cdot f^n(x)\,dx = \frac{f^{n+1}(x)}{n+1} + C$.`,
+          String.raw`נזהה $f(x) = e^x + 1$, $f'(x) = e^x$ והמעריך $n = 2$.`,
+          String.raw`נציג את האינטגרל לפי הנוסחה: $\int_{0}^{1} e^x\cdot (e^x + 1)^2\,dx = \int_{0}^{1} f'(x)\cdot f^2(x)\,dx$.`,
+          String.raw`נפעיל את הנוסחה ונציב גבולות: $\left[\frac{f^3(x)}{3}\right]_{0}^{1} = \left[\frac{(e^x + 1)^3}{3}\right]_{0}^{1} = \frac{(e+1)^3}{3} - \frac{(1+1)^3}{3} = \frac{(e+1)^3 - 8}{3}$.`
+        ]
+      },
+      {
+        id: 13,
+        func: 'e',
+        type: 'indefinite',
+        typeLabel: 'אינטגרל לא מסוים',
+        difficulty: 'קל-בינוני',
+        splitFraction: false,
+        integral: String.raw`\int \frac{e^{\sqrt{x}}}{\sqrt{x}} \, dx`,
+        finalAnswer: String.raw`2e^{\sqrt{x}} + C`,
+        subSteps: [
+          String.raw`נסמן $u = \sqrt{x}$, ולכן $du = \frac{1}{2\sqrt{x}}\,dx \implies \frac{dx}{\sqrt{x}} = 2\,du$.`,
+          String.raw`נציב באינטגרל: $\int 2e^u\,du = 2e^u + C$.`,
+          String.raw`נחזור למשתנה $x$: $2e^{\sqrt{x}} + C$.`
+        ],
+        innerSteps: [
+          String.raw`נשתמש בנוסחה $\int f'(x)\cdot e^{f(x)}\,dx = e^{f(x)} + C$.`,
+          String.raw`נבחר $f(x) = \sqrt{x}$, ולכן הנגזרת הפנימית היא $f'(x) = \frac{1}{2\sqrt{x}}$.`,
+          String.raw`נשלים קבוע $2$ ונציג באמצעות $f(x)$ ו-$f'(x)$: $\int 2\cdot \frac{1}{2\sqrt{x}}\cdot e^{\sqrt{x}}\,dx = \int 2\cdot f'(x)\cdot e^{f(x)}\,dx$.`,
+          String.raw`נפעיל את הנוסחה ונחזור ל-$x$: $2e^{f(x)} + C = 2e^{\sqrt{x}} + C$.`
+        ]
+      },
+      {
+        id: 14,
+        func: 'e',
+        type: 'definite',
+        typeLabel: 'אינטגרל מסוים',
+        difficulty: 'בינוני',
+        splitFraction: false,
+        integral: String.raw`\int_{0}^{\ln 6} \frac{e^x}{\sqrt{e^x + 3}} \, dx`,
+        finalAnswer: String.raw`2`,
+        subSteps: [
+          String.raw`נסמן $u = e^x + 3$, ולכן $du = e^x\,dx$.`,
+          String.raw`נשנה גבולות: עבור $x=0$ נקבל $u = 1+3 = 4$; עבור $x=\ln 6$ נקבל $u = 6+3 = 9$.`,
+          String.raw`נחשב: $\int_{4}^{9} \frac{1}{\sqrt{u}}\,du = \left[2\sqrt{u}\right]_{4}^{9} = 2\sqrt{9} - 2\sqrt{4} = 6 - 4 = 2$.`
+        ],
+        innerSteps: [
+          String.raw`נרשום כחזקה ונזהה $f(x) = e^x + 3$, $f'(x) = e^x$ ו-$n = -\frac{1}{2}$.`,
+          String.raw`נציג את האינטגרל לפי הנוסחה $f'(x)\cdot f^n(x)$: $\int_{0}^{\ln 6} e^x\cdot (e^x + 3)^{-\frac{1}{2}}\,dx = \int_{0}^{\ln 6} f'(x)\cdot f^{-\frac{1}{2}}(x)\,dx$.`,
+          String.raw`נפעיל את הנוסחה ונחזור ל-$x$: $\left[\frac{f^{\frac{1}{2}}(x)}{\frac{1}{2}}\right]_{0}^{\ln 6} = \left[2\sqrt{e^x + 3}\right]_{0}^{\ln 6}$.`,
+          String.raw`נציב גבולות: $2\sqrt{9} - 2\sqrt{4} = 6 - 4 = 2$.`
+        ]
+      },
+      {
+        id: 15,
+        func: 'e',
+        type: 'indefinite',
+        typeLabel: 'אינטגרל לא מסוים',
+        difficulty: 'בינוני',
+        splitFraction: true,
+        integral: String.raw`\int \frac{e^{2x} - e^x}{e^x + 2} \, dx`,
+        finalAnswer: String.raw`e^x - 3\ln(e^x + 2) + C`,
+        subSteps: [
+          String.raw`נוציא גורם $e^x$ במונה: $\int \frac{e^x - 1}{e^x + 2}\cdot e^x\,dx$.`,
+          String.raw`נסמן $u = e^x + 2 \implies e^x = u - 2$ ו-$du = e^x\,dx$.`,
+          String.raw`נציב ונפרק את השבר: $\int \frac{(u-2)-1}{u}\,du = \int \frac{u-3}{u}\,du = \int \left(1 - \frac{3}{u}\right)du = u - 3\ln|u| + C_1$.`,
+          String.raw`נחזור ל-$x$ (הקבוע $2$ נבלע בקבוע האינטגרציה $C$): $e^x - 3\ln(e^x + 2) + C$.`
+        ],
+        innerSteps: [
+          String.raw`נתאים את המונה למכנה ונפרק את השבר: $e^{2x} - e^x = e^x(e^x + 2) - 3e^x$, ולכן נקבל $\int \left(e^x - 3\cdot\frac{e^x}{e^x + 2}\right)dx$.`,
+          String.raw`במחובר השני נזהה $f(x) = e^x + 2 > 0$ ו-$f'(x) = e^x$, ונציג לפי הנוסחה $\frac{f'(x)}{f(x)}$: $\int e^x\,dx - \int 3\cdot\frac{f'(x)}{f(x)}\,dx$.`,
+          String.raw`נפעיל את הנוסחה ונחזור ל-$x$: $e^x - 3\ln|f(x)| + C = e^x - 3\ln(e^x + 2) + C$.`
+        ]
+      },
+      {
+        id: 16,
+        func: 'e',
+        type: 'definite',
+        typeLabel: 'אינטגרל מסוים',
+        difficulty: 'בינוני-מתקדם',
+        splitFraction: false,
+        integral: String.raw`\int_{0}^{\ln 2} \frac{e^{2x}}{e^{2x} + 4} \, dx`,
+        finalAnswer: String.raw`\frac{1}{2}\ln\left(\frac{8}{5}\right)`,
+        subSteps: [
+          String.raw`נסמן $u = e^{2x} + 4$, ולכן $du = 2e^{2x}\,dx \implies e^{2x}\,dx = \frac{du}{2}$.`,
+          String.raw`נשנה גבולות: עבור $x=0$ נקבל $u = 1+4 = 5$; עבור $x=\ln 2$ נקבל $u = e^{2\ln 2}+4 = 4+4 = 8$.`,
+          String.raw`נחשב: $\int_{5}^{8} \frac{1}{2u}\,du = \left[\frac{1}{2}\ln u\right]_{5}^{8} = \frac{1}{2}(\ln 8 - \ln 5) = \frac{1}{2}\ln\left(\frac{8}{5}\right)$.`
+        ],
+        innerSteps: [
+          String.raw`נבחר $f(x) = e^{2x} + 4 > 0$, ולכן הנגזרת הפנימית היא $f'(x) = 2e^{2x}$.`,
+          String.raw`נשלים קבוע $2$ ונציג לפי הנוסחה $\frac{f'(x)}{f(x)}$: $\int_{0}^{\ln 2} \frac{1}{2}\cdot\frac{2e^{2x}}{e^{2x} + 4}\,dx = \int_{0}^{\ln 2} \frac{1}{2}\cdot\frac{f'(x)}{f(x)}\,dx$.`,
+          String.raw`נפעיל את הנוסחה ונציב גבולות: $\left[\frac{1}{2}\ln|f(x)|\right]_{0}^{\ln 2} = \left[\frac{1}{2}\ln(e^{2x} + 4)\right]_{0}^{\ln 2} = \frac{1}{2}\ln(4+4) - \frac{1}{2}\ln(1+4) = \frac{1}{2}\ln\left(\frac{8}{5}\right)$.`
+        ]
+      },
+      {
+        id: 17,
+        func: 'e',
+        type: 'indefinite',
+        typeLabel: 'אינטגרל לא מסוים',
+        difficulty: 'מתקדם',
+        splitFraction: true,
+        integral: String.raw`\int \frac{2e^{2x} + 3e^x}{(e^x + 1)^2} \, dx`,
+        finalAnswer: String.raw`2\ln(e^x + 1) - \frac{1}{e^x + 1} + C`,
+        subSteps: [
+          String.raw`נוציא $e^x$ מהמונה: $\int \frac{2e^x + 3}{(e^x + 1)^2}\cdot e^x\,dx$.`,
+          String.raw`נסמן $u = e^x + 1 \implies e^x = u - 1$ ו-$du = e^x\,dx$.`,
+          String.raw`נציב ונפרק את השבר: $\int \frac{2(u-1)+3}{u^2}\,du = \int \frac{2u+1}{u^2}\,du = \int \left(\frac{2}{u} + u^{-2}\right)du = 2\ln|u| - \frac{1}{u} + C$.`,
+          String.raw`נחזור למשתנה $x$: $2\ln(e^x + 1) - \frac{1}{e^x + 1} + C$.`
+        ],
+        innerSteps: [
+          String.raw`נתאים את המונה למכנה: $2e^{2x} + 3e^x = 2e^x(e^x + 1) + e^x$, ונפרק את השבר: $\int \left(2\cdot\frac{e^x}{e^x + 1} + e^x\cdot (e^x + 1)^{-2}\right)dx$.`,
+          String.raw`נזהה $f(x) = e^x + 1 > 0$ ו-$f'(x) = e^x$ בשני המחוברים.`,
+          String.raw`נציג באמצעות הנוסחאות $\frac{f'(x)}{f(x)}$ ו-$f'(x)\cdot f^n(x)$: $\int \left(2\cdot\frac{f'(x)}{f(x)} + f'(x)\cdot f^{-2}(x)\right)dx$.`,
+          String.raw`נפעיל את הנוסחאות ונחזור ל-$x$: $2\ln|f(x)| + \frac{(f(x))^{-1}}{-1} + C = 2\ln(e^x + 1) - \frac{1}{e^x + 1} + C$.`
+        ]
+      },
+      {
+        id: 18,
+        func: 'e',
+        type: 'definite',
+        typeLabel: 'אינטגרל מסוים',
+        difficulty: 'מתקדם',
+        splitFraction: true,
+        integral: String.raw`\int_{0}^{\ln 3} \frac{e^{2x} - 3e^x}{(e^x + 1)^3} \, dx`,
+        finalAnswer: String.raw`-\frac{1}{8}`,
+        subSteps: [
+          String.raw`נכתוב $\int_{0}^{\ln 3} \frac{e^x - 3}{(e^x + 1)^3}\cdot e^x\,dx$ ונסמן $u = e^x + 1 \implies e^x = u - 1$, $du = e^x\,dx$.`,
+          String.raw`נשנה גבולות: עבור $x=0$ נקבל $u = 2$; עבור $x=\ln 3$ נקבל $u = 4$.`,
+          String.raw`נציב ונפרק את השבר: $\int_{2}^{4} \frac{(u-1)-3}{u^3}\,du = \int_{2}^{4} \frac{u-4}{u^3}\,du = \int_{2}^{4} \left(u^{-2} - 4u^{-3}\right)du$.`,
+          String.raw`נחשב: $\left[-\frac{1}{u} + \frac{2}{u^2}\right]_{2}^{4} = \left(-\frac{1}{4} + \frac{2}{16}\right) - \left(-\frac{1}{2} + \frac{2}{4}\right) = -\frac{1}{8} - 0 = -\frac{1}{8}$.`
+        ],
+        innerSteps: [
+          String.raw`נתאים את המונה למכנה: $e^{2x} - 3e^x = e^x(e^x + 1) - 4e^x$, ונפרק לשני שברים: $\int_{0}^{\ln 3} \left(e^x\cdot (e^x + 1)^{-2} - 4\cdot e^x\cdot (e^x + 1)^{-3}\right)dx$.`,
+          String.raw`נזהה $f(x) = e^x + 1$ ו-$f'(x) = e^x$ (עם מעריכים $n=-2$ ו-$n=-3$).`,
+          String.raw`נציג לפי הנוסחה $f'(x)\cdot f^n(x)$: $\int_{0}^{\ln 3} \left(f'(x)\cdot f^{-2}(x) - 4\cdot f'(x)\cdot f^{-3}(x)\right)dx$.`,
+          String.raw`נפעיל את הנוסחה ונחזור ל-$x$: $\left[\frac{(f(x))^{-1}}{-1} - 4\cdot\frac{(f(x))^{-2}}{-2}\right]_{0}^{\ln 3} = \left[-\frac{1}{e^x + 1} + \frac{2}{(e^x + 1)^2}\right]_{0}^{\ln 3}$.`,
+          String.raw`נציב גבולות: $\left(-\frac{1}{4} + \frac{1}{8}\right) - \left(-\frac{1}{2} + \frac{1}{2}\right) = -\frac{1}{8}$.`
+        ]
+      },
+      {
+        id: 19,
+        func: 'e',
+        type: 'indefinite',
+        typeLabel: 'אינטגרל לא מסוים',
+        difficulty: 'רמת בגרות 572',
+        splitFraction: false,
+        integral: String.raw`\int \frac{e^x + e^{-x}}{(e^x - e^{-x})^3} \, dx`,
+        finalAnswer: String.raw`-\frac{1}{2(e^x - e^{-x})^2} + C`,
+        subSteps: [
+          String.raw`נסמן $u = e^x - e^{-x}$.`,
+          String.raw`נגזור: $du = (e^x - (-e^{-x}))\,dx = (e^x + e^{-x})\,dx$.`,
+          String.raw`נציב באינטגרל: $\int \frac{1}{u^3}\,du = \int u^{-3}\,du = \frac{u^{-2}}{-2} + C = -\frac{1}{2u^2} + C$.`,
+          String.raw`נחזור למשתנה $x$: $-\frac{1}{2(e^x - e^{-x})^2} + C$.`
+        ],
+        innerSteps: [
+          String.raw`נכתוב כחזקה שלילית ונזהה $f(x) = e^x - e^{-x}$, שנגזרתה הפנימית היא $f'(x) = e^x + e^{-x}$, והמעריך $n = -3$.`,
+          String.raw`נציג את האינטגרל לפי הנוסחה $f'(x)\cdot f^n(x)$: $\int (e^x + e^{-x})\cdot (e^x - e^{-x})^{-3}\,dx = \int f'(x)\cdot f^{-3}(x)\,dx$.`,
+          String.raw`נפעיל את הנוסחה ונחזור ל-$x$: $\frac{(f(x))^{-2}}{-2} + C = -\frac{1}{2f^2(x)} + C = -\frac{1}{2(e^x - e^{-x})^2} + C$.`
+        ]
+      },
+      {
+        id: 20,
+        func: 'e',
+        type: 'definite',
+        typeLabel: 'אינטגרל מסוים',
+        difficulty: 'רמת בגרות 572',
+        splitFraction: true,
+        integral: String.raw`\int_{0}^{\ln 6} \frac{e^{2x} + 5e^x}{\sqrt{e^x + 3}} \, dx`,
+        finalAnswer: String.raw`\frac{50}{3}`,
+        subSteps: [
+          String.raw`נוציא $e^x$ מהמונה: $\int_{0}^{\ln 6} \frac{e^x + 5}{\sqrt{e^x + 3}}\cdot e^x\,dx$.`,
+          String.raw`נסמן $u = e^x + 3 \implies e^x = u - 3$, $du = e^x\,dx$.`,
+          String.raw`נשנה גבולות: עבור $x=0$ נקבל $u = 4$; עבור $x=\ln 6$ נקבל $u = 9$.`,
+          String.raw`נציב ונפרק את השבר: $\int_{4}^{9} \frac{(u-3)+5}{\sqrt{u}}\,du = \int_{4}^{9} \frac{u+2}{\sqrt{u}}\,du = \int_{4}^{9} \left(u^{\frac{1}{2}} + 2u^{-\frac{1}{2}}\right)du$.`,
+          String.raw`נחשב: $\left[\frac{2}{3}u^{\frac{3}{2}} + 4u^{\frac{1}{2}}\right]_{4}^{9} = \left(\frac{2}{3}\cdot 27 + 4\cdot 3\right) - \left(\frac{2}{3}\cdot 8 + 4\cdot 2\right) = 30 - \frac{40}{3} = \frac{50}{3}$.`
+        ],
+        innerSteps: [
+          String.raw`נתאים את המונה לביטוי שמתחת לשורש: $e^{2x} + 5e^x = e^x(e^x + 3) + 2e^x$, ונפרק את השבר: $\int_{0}^{\ln 6} \left(e^x\cdot (e^x + 3)^{\frac{1}{2}} + 2\cdot e^x\cdot (e^x + 3)^{-\frac{1}{2}}\right)dx$.`,
+          String.raw`בשני המחוברים נזהה $f(x) = e^x + 3$ ו-$f'(x) = e^x$ (עם מעריכים $n=\frac{1}{2}$ ו-$n=-\frac{1}{2}$).`,
+          String.raw`נציג לפי הנוסחה $f'(x)\cdot f^n(x)$: $\int_{0}^{\ln 6} \left(f'(x)\cdot f^{\frac{1}{2}}(x) + 2\cdot f'(x)\cdot f^{-\frac{1}{2}}(x)\right)dx$.`,
+          String.raw`נפעיל את הנוסחה ונחזור ל-$x$: $\left[\frac{f^{\frac{3}{2}}(x)}{\frac{3}{2}} + 2\cdot\frac{f^{\frac{1}{2}}(x)}{\frac{1}{2}}\right]_{0}^{\ln 6} = \left[\frac{2}{3}(e^x + 3)^{\frac{3}{2}} + 4\sqrt{e^x + 3}\right]_{0}^{\ln 6}$.`,
+          String.raw`נציב גבולות: $(18 + 12) - \left(\frac{16}{3} + 8\right) = 30 - \frac{40}{3} = \frac{50}{3}$.`
+        ]
+      }
+    ];
+
+    // State
+    let activeFunc = 'all';
+    let activeType = 'all';
+
+    // Helper: wrap inline $...$ expressions with explicit dir="ltr" spans before KaTeX runs
+    function wrapInlineMathLTR(text) {
+      return text.replace(/\$([^$]+)\$/g, '<span class="math-ltr">\\($1\\)</span>');
+    }
+
+    // Helper: difficulty badge styling
+    function getDifficultyBadgeClass(diff) {
+      if (diff === 'קל') return 'bg-slate-100 text-slate-700 border-slate-200';
+      if (diff === 'קל-בינוני') return 'bg-sky-50 text-sky-700 border-sky-200';
+      if (diff === 'בינוני') return 'bg-blue-50 text-blue-700 border-blue-200';
+      if (diff === 'בינוני-מתקדם') return 'bg-violet-50 text-violet-700 border-violet-200';
+      if (diff === 'מתקדם') return 'bg-purple-50 text-purple-800 border-purple-200';
+      return 'bg-rose-50 text-rose-800 border-rose-200 font-bold';
+    }
+
+    // Render KaTeX on a given DOM element
+    function renderMathIn(element) {
+      if (typeof renderMathInElement === 'function') {
+        renderMathInElement(element, {
+          delimiters: [
+            { left: '$$', right: '$$', display: true },
+            { left: '\\[', right: '\\]', display: true },
+            { left: '\\(', right: '\\)', display: false }
+          ],
+          throwOnError: false
+        });
+      }
+    }
+
+    // Build interactive exercise cards
+    function renderInteractiveCards() {
+      const container = document.getElementById('exercises-container');
+      container.innerHTML = '';
+
+      const filtered = EXERCISES.filter(ex => {
+        const matchFunc = activeFunc === 'all' || ex.func === activeFunc;
+        const matchType =
+          activeType === 'all' ||
+          (activeType === 'indefinite' && ex.type === 'indefinite') ||
+          (activeType === 'definite' && ex.type === 'definite') ||
+          (activeType === 'split' && ex.splitFraction);
+        return matchFunc && matchType;
+      });
+
+      document.getElementById('visible-count').textContent =
+        `מציג ${filtered.length} מתוך ${EXERCISES.length} תרגילים`;
+
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div class="bg-white border border-slate-200 rounded-2xl p-10 text-center text-slate-500">
+            לא נמצאו תרגילים התואמים לסינון שנבחר.
+          </div>`;
+        return;
+      }
+
+      filtered.forEach(ex => {
+        const isLn = ex.func === 'ln';
+        const accentBorder = isLn ? 'border-t-emerald-500' : 'border-t-indigo-500';
+        const funcPillClass = isLn
+          ? 'bg-emerald-50 text-emerald-800 border-emerald-200'
+          : 'bg-indigo-50 text-indigo-800 border-indigo-200';
+
+        const card = document.createElement('article');
+        card.className = `bg-white rounded-2xl border border-slate-200 border-t-4 ${accentBorder} shadow-sm hover:shadow-md transition-shadow p-5 sm:p-6`;
+        card.innerHTML = `
+          <!-- Card Header Row -->
+          <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-slate-100">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="text-base sm:text-lg font-extrabold text-slate-900">תרגיל ${ex.id}</span>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-bold border ${funcPillClass}">
+                פונקציית <span class="math-ltr">${ex.func}</span>
+              </span>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 border border-slate-200">
+                ${ex.typeLabel}
+              </span>
+              ${ex.splitFraction ? `
+                <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-50 text-amber-800 border border-amber-200">
+                  פירוק שבר
+                </span>
+              ` : ''}
+            </div>
+            <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold border ${getDifficultyBadgeClass(ex.difficulty)}">
+              ${ex.difficulty}
+            </span>
+          </div>
+
+          <!-- Centered Large Math Formula -->
+          <div class="my-5 py-4 px-3 bg-slate-50/80 rounded-xl border border-slate-100 text-center">
+            <div class="math-display-box text-lg sm:text-2xl text-slate-900">
+              \\[${ex.integral}\\]
+            </div>
+          </div>
+
+          <!-- Action Buttons Row -->
+          <div class="flex flex-wrap items-center gap-2.5">
+            <button
+              type="button"
+              data-action="sub"
+              data-id="${ex.id}"
+              class="btn-toggle-sub flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold border border-teal-200 bg-teal-50 text-teal-800 hover:bg-teal-100 transition-colors cursor-pointer"
+            >
+              <span>הצג פתרון – שיטת ההצבה</span>
+            </button>
+
+            <button
+              type="button"
+              data-action="inner"
+              data-id="${ex.id}"
+              class="btn-toggle-inner flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold border border-indigo-200 bg-indigo-50 text-indigo-800 hover:bg-indigo-100 transition-colors cursor-pointer"
+            >
+              <span>הצג פתרון – שיטת זיהוי הנגזרת הפנימית</span>
+            </button>
+
+            <button
+              type="button"
+              data-action="ans"
+              data-id="${ex.id}"
+              class="btn-toggle-ans inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold border border-slate-200 bg-white text-slate-700 hover:bg-slate-50 transition-colors cursor-pointer mr-auto"
+            >
+              <span>תשובה סופית</span>
+            </button>
+          </div>
+
+          <!-- Final Answer Quick Peek Panel -->
+          <div id="panel-ans-${ex.id}" class="hidden solution-panel mt-4 p-3.5 rounded-xl bg-amber-50/70 border border-amber-200 flex flex-wrap items-center gap-3">
+            <span class="text-sm font-bold text-amber-900">תשובה סופית:</span>
+            <span class="math-ltr text-base sm:text-lg font-semibold text-slate-900">\\(${ex.finalAnswer}\\)</span>
+          </div>
+
+          <!-- Solutions Grid (can display one or both simultaneously) -->
+          <div id="solutions-wrap-${ex.id}" class="mt-4 space-y-4">
+            <!-- Substitution Solution Panel -->
+            <div id="panel-sub-${ex.id}" class="hidden solution-panel rounded-xl border border-teal-200 bg-teal-50/30 p-4 sm:p-5">
+              <div class="flex items-center gap-2 mb-3 pb-2 border-b border-teal-200/70">
+                <span class="w-2.5 h-2.5 rounded-full bg-teal-500"></span>
+                <h3 class="text-sm sm:text-base font-bold text-teal-900">פתרון בשיטת ההצבה</h3>
+              </div>
+              <ol class="list-decimal list-inside space-y-2.5 text-sm sm:text-base text-slate-800 leading-relaxed">
+                ${ex.subSteps.map(step => `<li>${wrapInlineMathLTR(step)}</li>`).join('')}
+              </ol>
+              <div class="mt-4 pt-3 border-t border-teal-200/70 flex flex-wrap items-center gap-2">
+                <span class="text-sm font-bold text-teal-900">תשובה סופית:</span>
+                <span class="math-ltr px-3 py-1 rounded-lg bg-white border border-teal-200 text-slate-900 font-semibold">\\(${ex.finalAnswer}\\)</span>
+              </div>
+            </div>
+
+            <!-- Inner Derivative Solution Panel -->
+            <div id="panel-inner-${ex.id}" class="hidden solution-panel rounded-xl border border-indigo-200 bg-indigo-50/30 p-4 sm:p-5">
+              <div class="flex items-center gap-2 mb-3 pb-2 border-b border-indigo-200/70">
+                <span class="w-2.5 h-2.5 rounded-full bg-indigo-500"></span>
+                <h3 class="text-sm sm:text-base font-bold text-indigo-900">פתרון בשיטת זיהוי הנגזרת הפנימית</h3>
+              </div>
+              <ol class="list-decimal list-inside space-y-2.5 text-sm sm:text-base text-slate-800 leading-relaxed">
+                ${ex.innerSteps.map(step => `<li>${wrapInlineMathLTR(step)}</li>`).join('')}
+              </ol>
+              <div class="mt-4 pt-3 border-t border-indigo-200/70 flex flex-wrap items-center gap-2">
+                <span class="text-sm font-bold text-indigo-900">תשובה סופית:</span>
+                <span class="math-ltr px-3 py-1 rounded-lg bg-white border border-indigo-200 text-slate-900 font-semibold">\\(${ex.finalAnswer}\\)</span>
+              </div>
+            </div>
+          </div>
+        `;
+
+        container.appendChild(card);
+      });
+
+      // Render KaTeX for all interactive cards
+      renderMathIn(container);
+    }
+
+    // Build dedicated print worksheet (always all 20 exercises)
+    function buildPrintSheet() {
+      const lnList = document.getElementById('print-list-ln');
+      const eList = document.getElementById('print-list-e');
+      lnList.innerHTML = '';
+      eList.innerHTML = '';
+
+      EXERCISES.forEach(ex => {
+        const card = document.createElement('div');
+        card.className = 'print-card';
+        card.innerHTML = `
+          <div class="print-card-meta">
+            <span class="print-card-num">תרגיל ${ex.id}</span>
+            <span>${ex.typeLabel} • ${ex.difficulty}${ex.splitFraction ? ' • פירוק שבר' : ''}</span>
+          </div>
+          <div class="print-card-integral">
+            \\[${ex.integral}\\]
+          </div>
+          <div class="print-card-answer">
+            <span class="print-card-answer-label">תשובה סופית:</span>
+            <span class="math-ltr">\\(${ex.finalAnswer}\\)</span>
+          </div>
+        `;
+
+        if (ex.func === 'ln') {
+          lnList.appendChild(card);
+        } else {
+          eList.appendChild(card);
+        }
+      });
+
+      // Render KaTeX immediately on the hidden print sheet so PDF is always crisp
+      renderMathIn(document.getElementById('print-sheet'));
+    }
+
+    // Event delegation for solution & answer toggle buttons
+    document.getElementById('exercises-container').addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-action]');
+      if (!btn) return;
+
+      const action = btn.dataset.action;
+      const id = btn.dataset.id;
+
+      if (action === 'sub') {
+        const panel = document.getElementById(`panel-sub-${id}`);
+        const isHidden = panel.classList.toggle('hidden');
+        btn.querySelector('span').textContent = isHidden
+          ? 'הצג פתרון – שיטת ההצבה'
+          : 'הסתר פתרון – שיטת ההצבה';
+        btn.classList.toggle('bg-teal-600', !isHidden);
+        btn.classList.toggle('text-white', !isHidden);
+        btn.classList.toggle('border-teal-600', !isHidden);
+        btn.classList.toggle('bg-teal-50', isHidden);
+        btn.classList.toggle('text-teal-800', isHidden);
+      } else if (action === 'inner') {
+        const panel = document.getElementById(`panel-inner-${id}`);
+        const isHidden = panel.classList.toggle('hidden');
+        btn.querySelector('span').textContent = isHidden
+          ? 'הצג פתרון – שיטת זיהוי הנגזרת הפנימית'
+          : 'הסתר פתרון – שיטת זיהוי הנגזרת הפנימית';
+        btn.classList.toggle('bg-indigo-600', !isHidden);
+        btn.classList.toggle('text-white', !isHidden);
+        btn.classList.toggle('border-indigo-600', !isHidden);
+        btn.classList.toggle('bg-indigo-50', isHidden);
+        btn.classList.toggle('text-indigo-800', isHidden);
+      } else if (action === 'ans') {
+        const panel = document.getElementById(`panel-ans-${id}`);
+        const isHidden = panel.classList.toggle('hidden');
+        btn.querySelector('span').textContent = isHidden ? 'תשובה סופית' : 'הסתר תשובה';
+      }
+    });
+
+    // Filter tabs: Function (all / ln / e)
+    document.querySelectorAll('.func-tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        activeFunc = tab.dataset.func;
+        document.querySelectorAll('.func-tab').forEach(t => {
+          t.className = 'func-tab px-3.5 py-2 rounded-xl text-sm font-semibold transition-all bg-slate-100 text-slate-700 hover:bg-slate-200';
+        });
+        if (activeFunc === 'ln') {
+          tab.className = 'func-tab px-3.5 py-2 rounded-xl text-sm font-semibold transition-all bg-emerald-600 text-white shadow-sm';
+        } else if (activeFunc === 'e') {
+          tab.className = 'func-tab px-3.5 py-2 rounded-xl text-sm font-semibold transition-all bg-indigo-600 text-white shadow-sm';
+        } else {
+          tab.className = 'func-tab px-3.5 py-2 rounded-xl text-sm font-semibold transition-all bg-slate-900 text-white shadow-sm';
+        }
+        renderInteractiveCards();
+      });
+    });
+
+    // Filter tabs: Type (all / indefinite / definite / split)
+    document.querySelectorAll('.type-tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        activeType = tab.dataset.type;
+        document.querySelectorAll('.type-tab').forEach(t => {
+          t.className = 'type-tab px-3 py-1.5 rounded-lg text-xs font-semibold transition-all bg-white text-slate-600 border border-slate-200 hover:bg-slate-50';
+        });
+        tab.className = 'type-tab px-3 py-1.5 rounded-lg text-xs font-semibold transition-all bg-indigo-100 text-indigo-800 border border-indigo-200';
+        renderInteractiveCards();
+      });
+    });
+
+    // Print / PDF button
+    document.getElementById('btn-print-pdf').addEventListener('click', () => {
+      window.print();
+    });
+
+    // Initialize once DOM & deferred KaTeX scripts are loaded
+    window.addEventListener('DOMContentLoaded', () => {
+      const initApp = () => {
+        if (typeof renderMathInElement === 'function') {
+          renderInteractiveCards();
+          buildPrintSheet();
+        } else {
+          setTimeout(initApp, 60);
+        }
+      };
+      initApp();
+    });
+  </script>
+</body>
+</html>
