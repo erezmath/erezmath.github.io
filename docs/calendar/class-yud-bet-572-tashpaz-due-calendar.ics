@@ -231,6 +231,16 @@ DESCRIPTION:קישור למשימה באתר:\nhttps://erezmath.github.io/
 URL:https://erezmath.github.io/class-yud-bet-572-tashpaz.html#1-25
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:ש.ב 1. חדוא / 26. חקירת לן שיש בתוכה מנה 
+ וחורים - בעקבות אי הצלחה בשאלה דומה במבחן
+  דצמבר
+DTSTART;VALUE=DATE:20261227
+UID:due-1-26-27-12-2026@erezmath
+DESCRIPTION:קישור למשימה באתר:\nhttps://erezmath.github.io/
+ class-yud-bet-572-tashpaz.html#1-26
+URL:https://erezmath.github.io/class-yud-bet-572-tashpaz.html#1-26
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:ש.ב 2. אנליטית / 1. הנקודה - נוסחת מרחק\, 
  נוסחת אמצע קטע\, שימוש בפרמטר - ש.ב לחופשת 
  סוכות
@@ -412,6 +422,16 @@ UID:due-3-2-24-12-2026@erezmath
 DESCRIPTION:קישור למשימה באתר:\nhttps://erezmath.github.io/
  class-yud-bet-572-tashpaz.html#3-2
 URL:https://erezmath.github.io/class-yud-bet-572-tashpaz.html#3-2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ש.ב 3. מרוכבים / 3. תצוגה אלגברית - פתרו
+ ן משוואה ריבועית עם דיסקרימיננטה מרוכבת\
+ , ופרמטר כמה פתרונות יש למשוואה
+DTSTART;VALUE=DATE:20261230
+UID:due-3-3-30-12-2026@erezmath
+DESCRIPTION:קישור למשימה באתר:\nhttps://erezmath.github.io/
+ class-yud-bet-572-tashpaz.html#3-3
+URL:https://erezmath.github.io/class-yud-bet-572-tashpaz.html#3-3
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ש.ב 9. עבודות / 1. עבודת חנוכה

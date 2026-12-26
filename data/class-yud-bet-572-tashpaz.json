@@ -860,6 +860,42 @@
             "lesson_date_display": "שני, 14.12.2026",
             "num_hours_display": 1
           }
+        },
+        {
+          "name": "26. חקירת לן שיש בתוכה מנה וחורים - בעקבות אי הצלחה בשאלה דומה במבחן דצמבר",
+          "desc": "<p>בעקבות אי הצלחה בתרגיל הזה במבחן - תרגול נוסף על חקירת לן שיש בתוכה מנה וחורים.</p>\n<p>נעבור על מציאת תחום הגדרה, נגזור, ופונקציה מצומצמת.</p>\n<p>נעשה בכיתה שאלות 1, 4, 6</p>\n<p>לא נעשה חקירה מלאה, זה לכם לתרגול רשות למועד ב</p>",
+          "id": "1-26",
+          "content": [
+            {
+              "type": "file",
+              "name": "1. שאלות ותשובות - עם אפליקציה - לפתוח בדפדפן.html",
+              "url": "https://drive.google.com/file/d/1_LXt2uPgCHBfHlhhDPY9TOp6P8aOJhFo/view",
+              "base_name": "1. שאלות ותשובות - עם אפליקציה - לפתוח בדפדפן",
+              "file_extension": ".html"
+            },
+            {
+              "type": "file",
+              "name": "2. שאלות עם תשובות סופיות",
+              "url": "https://drive.google.com/file/d/12WHpDGRg2pi1iXog6V-AsSESeimNUrnP/view",
+              "base_name": "2. שאלות עם תשובות סופיות",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "3. שאלות בלבד",
+              "url": "https://drive.google.com/file/d/13vO-AMFfxF4tDuo87jSk_ZDdDSEGvhdk/view",
+              "base_name": "3. שאלות בלבד",
+              "file_extension": ".pdf"
+            }
+          ],
+          "lesson_json": {
+            "lesson_date": "27-12-2026",
+            "due_date": "27-12-2026",
+            "num_hours": 1,
+            "due_date_display": "ראשון, 27.12.2026",
+            "lesson_date_display": "ראשון, 27.12.2026",
+            "num_hours_display": 1
+          }
         }
       ]
     },
@@ -1568,6 +1604,42 @@
             "num_hours": 2,
             "due_date_display": "חמישי, 24.12.2026",
             "lesson_date_display": "חמישי, 24.12.2026",
+            "num_hours_display": 2
+          }
+        },
+        {
+          "name": "3. תצוגה אלגברית - פתרון משוואה ריבועית עם דיסקרימיננטה מרוכבת, ופרמטר כמה פתרונות יש למשוואה",
+          "desc": "<p>פתרון משוואות ריבועיות עם דיסקרימיננטה מרוכבת.</p>\n<p>כמה פתרונות יש בהתאם לדיסקרימיננטה</p>",
+          "id": "3-3",
+          "content": [
+            {
+              "type": "file",
+              "name": "1. סיכום",
+              "url": "https://drive.google.com/file/d/1pJaAKe-96aqfmvafrHK7eZDFKW6mOxFC/view",
+              "base_name": "1. סיכום",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "2. ש.ב - שורש ריבועי",
+              "url": "https://drive.google.com/file/d/1ubn-6d14e7sXkDG9zp5KQLXra21sRd0l/view",
+              "base_name": "2. ש.ב - שורש ריבועי",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "3. דוגמאות איפה נתקלים בזה בבגרויות",
+              "url": "https://drive.google.com/file/d/1ImNG8Q2Gen2wJELyy86t9Fu1rX-VRJ-R/view",
+              "base_name": "3. דוגמאות איפה נתקלים בזה בבגרויות",
+              "file_extension": ".pdf"
+            }
+          ],
+          "lesson_json": {
+            "lesson_date": "27-12-2026",
+            "due_date": "30-12-2026",
+            "num_hours": 2,
+            "due_date_display": "רביעי, 30.12.2026",
+            "lesson_date_display": "ראשון, 27.12.2026",
             "num_hours_display": 2
           }
         }
