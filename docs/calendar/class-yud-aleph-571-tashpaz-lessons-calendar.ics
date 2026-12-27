@@ -42,6 +42,15 @@ DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
 URL:https://erezmath.github.io/class-yud-aleph-571-tashpaz.html#1-5
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:1. אינדוקציה / 5. אוסף שאלות ממתכונות - 
+ תרגול למבחן ינואר ברמת בגרות ללא עצרת
+DTSTART;VALUE=DATE:20261228
+UID:lesson-1-6-28-12-2026@erezmath
+DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
+ class-yud-aleph-571-tashpaz.html#1-6
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpaz.html#1-6
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:1. שאלות קצרות / 1. הצגת מבנה הבגרות וה
  גשות\, שאלות קצרות מבגרות 2022 מועד ב
 DTSTART;VALUE=DATE:20261011
@@ -208,6 +217,16 @@ UID:lesson-6-1-21-12-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
  class-yud-aleph-571-tashpaz.html#6-1
 URL:https://erezmath.github.io/class-yud-aleph-571-tashpaz.html#6-1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:6. חדוא - אינטגרלים / 4. אינטגרל סעיפי ח
+ שיבה - סידור ביטויים לפי גודל\, אי שוויוני
+ ם\, הזזות
+DTSTART;VALUE=DATE:20261228
+UID:lesson-6-2-28-12-2026@erezmath
+DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
+ class-yud-aleph-571-tashpaz.html#6-2
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpaz.html#6-2
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:7. חדוא טריגונומטרי / 1. משנה שעברה - המ

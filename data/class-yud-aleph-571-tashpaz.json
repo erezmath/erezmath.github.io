@@ -168,6 +168,42 @@
             "lesson_date_display": "ראשון, 20.12.2026",
             "num_hours_display": 1
           }
+        },
+        {
+          "name": "5. אוסף שאלות ממתכונות - תרגול למבחן ינואר ברמת בגרות ללא עצרת",
+          "desc": "<p>אינדוקציה - תרגול סעיפי חשיבה עד רמת בגרות</p>",
+          "id": "1-6",
+          "content": [
+            {
+              "type": "file",
+              "name": "1. אינדוקציה - תרגול עד רמת בגרות, סעיפי ב, לא כולל עצרת.html",
+              "url": "https://drive.google.com/file/d/1LyXoOlCW6TQ8sUce-gCwUVitbko4x_9G/view",
+              "base_name": "1. אינדוקציה - תרגול עד רמת בגרות, סעיפי ב, לא כולל עצרת",
+              "file_extension": ".html"
+            },
+            {
+              "type": "file",
+              "name": "2. שאלות בלבד",
+              "url": "https://drive.google.com/file/d/119Oy7OVYBrYr_aXJB-p8UC1RsTl1jQsT/view",
+              "base_name": "2. שאלות בלבד",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "3. שאלות ותשובות סופיות",
+              "url": "https://drive.google.com/file/d/1zFn3caB75gyS5LYXG07tTpvEjWF-bBE3/view",
+              "base_name": "3. שאלות ותשובות סופיות",
+              "file_extension": ".pdf"
+            }
+          ],
+          "lesson_json": {
+            "lesson_date": "28-12-2026",
+            "due_date": "28-12-2026",
+            "num_hours": 1,
+            "due_date_display": "שני, 28.12.2026",
+            "lesson_date_display": "שני, 28.12.2026",
+            "num_hours_display": 1
+          }
         }
       ]
     },
@@ -989,6 +1025,70 @@
             "num_hours": 2,
             "due_date_display": "ראשון, 27.12.2026",
             "lesson_date_display": "שני, 21.12.2026",
+            "num_hours_display": 2
+          }
+        },
+        {
+          "name": "4. אינטגרל סעיפי חשיבה - סידור ביטויים לפי גודל, אי שוויונים, הזזות",
+          "desc": "<p>שעתיים - אינטגרל סעיפי חשיבה.</p>\n<p>כולל סידור ביטויים לפי גדול/קטן, אי שוויונים בעזרת משולש/מלבן/טרפז, והזזות</p>\n<p>לאחר סיכום שיעור, נקרין על מחשב ונפתור בהתחלה יחד שאלות שיצרתי, אח\"כ לבד</p>\n<p>לאחר מכן, יש גם שאלות מהספרים</p>",
+          "id": "6-2",
+          "content": [
+            {
+              "type": "file",
+              "name": "1. סיכום שיעור - אי שוויונים",
+              "url": "https://drive.google.com/file/d/189t1EOo6IgdJY7FZqMQYosuH54cDFOrS/view",
+              "base_name": "1. סיכום שיעור - אי שוויונים",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "1. סיכום שיעור - אינטגרל של הזזות",
+              "url": "https://drive.google.com/file/d/1LX-TjWyqAPmEAI8HGcfbmbxxP52xa7wu/view",
+              "base_name": "1. סיכום שיעור - אינטגרל של הזזות",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "1.5. סיכום שיעור למי שלא נמצא בכיתה - לפתוח בדפדפן.html",
+              "url": "https://drive.google.com/file/d/1Q4IMLYkPMYlF5cfLz2x32PmAzNI1wLDD/view",
+              "base_name": "1.5. סיכום שיעור למי שלא נמצא בכיתה - לפתוח בדפדפן",
+              "file_extension": ".html"
+            },
+            {
+              "type": "file",
+              "name": "2. אינטגרלים - סעיפי חשיבה - תרגילים - לפתוח בדפדפן.html",
+              "url": "https://drive.google.com/file/d/1o-08HBwGzzTFR553OFrBMd3LZZToksFq/view",
+              "base_name": "2. אינטגרלים - סעיפי חשיבה - תרגילים - לפתוח בדפדפן",
+              "file_extension": ".html"
+            },
+            {
+              "type": "file",
+              "name": "3. שאלות בלבד",
+              "url": "https://drive.google.com/file/d/1xT04HOJFCugeyAS3lGlXOx4ptCCwfAv1/view",
+              "base_name": "3. שאלות בלבד",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "4. שאלות עם פתרונות",
+              "url": "https://drive.google.com/file/d/1H4HrD54obg5ZlMcaS8CoCa95sVEPZR1r/view",
+              "base_name": "4. שאלות עם פתרונות",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "5. קובץ שאלות אינטגרלים מהספרים",
+              "url": "https://drive.google.com/file/d/1efLAV2uz9pwoxOXaz1hFUIF8m0S2sFT8/view",
+              "base_name": "5. קובץ שאלות אינטגרלים מהספרים",
+              "file_extension": ".pdf"
+            }
+          ],
+          "lesson_json": {
+            "lesson_date": "28-12-2026",
+            "due_date": "28-12-2026",
+            "num_hours": 2,
+            "due_date_display": "שני, 28.12.2026",
+            "lesson_date_display": "שני, 28.12.2026",
             "num_hours_display": 2
           }
         }
@@ -3129,6 +3229,13 @@
               "type": "folder",
               "name": "1. שאלות קצרות",
               "content": [
+                {
+                  "type": "file",
+                  "name": "2011 - חורף - אינדוקציה - עם הוספת שני איברים בצעד",
+                  "url": "https://drive.google.com/file/d/1zLnBWYGDJ5nXLuEZ6tlvPu0C3O5Mj8wg/view",
+                  "base_name": "2011 - חורף - אינדוקציה - עם הוספת שני איברים בצעד",
+                  "file_extension": ".pdf"
+                },
                 {
                   "type": "file",
                   "name": "2020 - קיץ מועד א - שאלות קצרות",
