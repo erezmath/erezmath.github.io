@@ -782,7 +782,7 @@ def crawl_class(service, class_name, folder_id, banner_url, url_name, category, 
                     lesson_obj = {
                         'name': cached_lesson['name'],
                         'desc': cached_lesson['desc'],
-                        'id': f"{topic_index}-{lesson_index}",
+                        'id': lesson['id'][-6:],
                         'content': cached_lesson['content'],
                         'lesson_json': cached_lesson['lesson_json'],
                     }
@@ -823,7 +823,7 @@ def crawl_class(service, class_name, folder_id, banner_url, url_name, category, 
             lesson_obj = {
                 'name': lesson['name'],
                 'desc': lesson_description,
-                'id': f"{topic_index}-{lesson_index}",
+                'id': lesson['id'][-6:],
                 'content': lesson_content,
                 'lesson_json': lesson_meta
             }

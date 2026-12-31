@@ -7,411 +7,411 @@ BEGIN:VEVENT
 SUMMARY:0. שאלון 572 / 1. פונקציה מעריכית - מבוא ו
  קדם אנליזה\, משוואות\, אי שוויונים
 DTSTART;VALUE=DATE:20260519
-UID:lesson-1-1-19-05-2026@erezmath
+UID:lesson-vzFRJN-19-05-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#1-1
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#1-1
+ class-yud-aleph-571-tashpav.html#vzFRJN
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#vzFRJN
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:0. שאלון 572 / 2. לוגים - הגדרה
 DTSTART;VALUE=DATE:20260526
-UID:lesson-1-2-26-05-2026@erezmath
+UID:lesson-rN4c1k-26-05-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#1-2
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#1-2
+ class-yud-aleph-571-tashpav.html#rN4c1k
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#rN4c1k
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:0. שאלון 572 / 3. לוגים - חוקים בסיסיים (כ
  פל\, חילוק\, חזקה\, שורש)
 DTSTART;VALUE=DATE:20260526
-UID:lesson-1-3-26-05-2026@erezmath
+UID:lesson-O_RwVo-26-05-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#1-3
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#1-3
+ class-yud-aleph-571-tashpav.html#O_RwVo
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#O_RwVo
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:0. שאלון 572 / 4. לוגים - יתר החוקים ומשוו
  אות
 DTSTART;VALUE=DATE:20260528
-UID:lesson-1-4-28-05-2026@erezmath
+UID:lesson-olmA0D-28-05-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#1-4
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#1-4
+ class-yud-aleph-571-tashpav.html#olmA0D
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#olmA0D
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:0. שאלון 572 / 5. חקירת פונקציה מעריכית - 
  המספר e\, תחום הגדרה\, חיתוך עם הצירים\, קצת
   אי שוויון
 DTSTART;VALUE=DATE:20260602
-UID:lesson-1-5-02-06-2026@erezmath
+UID:lesson-yUZ-Yi-02-06-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#1-5
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#1-5
+ class-yud-aleph-571-tashpav.html#yUZ-Yi
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#yUZ-Yi
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:0. שאלון 572 / 6. חקירת פונקציה מעריכית - 
  נגזרת\, פרמטרים\, משוואת משיק\, נקודות קיצ
  ון
 DTSTART;VALUE=DATE:20260602
-UID:lesson-1-6-02-06-2026@erezmath
+UID:lesson-hHsmuE-02-06-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#1-6
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#1-6
+ class-yud-aleph-571-tashpav.html#hHsmuE
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#hHsmuE
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:0. שאלון 572 / 7. חקירת פונקציה מעריכית - 
  אסימפטוטות אופקיות\, חקירה מלאה - רמה בסי
  סית
 DTSTART;VALUE=DATE:20260609
-UID:lesson-1-7-09-06-2026@erezmath
+UID:lesson-3UmKNF-09-06-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#1-7
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#1-7
+ class-yud-aleph-571-tashpav.html#3UmKNF
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#3UmKNF
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:0. שאלון 572 / 8. חקירת פונקציה מעריכית - 
  מתקדם - אסימפטוטות וחקירה מלאה עם פרמטרי
  ם
 DTSTART;VALUE=DATE:20260609
-UID:lesson-1-8-09-06-2026@erezmath
+UID:lesson-YEb2BR-09-06-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#1-8
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#1-8
+ class-yud-aleph-571-tashpav.html#YEb2BR
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#YEb2BR
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:0. שאלון 572 / 9. עבודת הקיץ
 DTSTART;VALUE=DATE:20260620
-UID:lesson-1-9-20-06-2026@erezmath
+UID:lesson-hG2-6X-20-06-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#1-9
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#1-9
+ class-yud-aleph-571-tashpav.html#hG2-6X
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#hG2-6X
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:1. אינדוקציה / 5. אינדוקציה עם עצרת
 DTSTART;VALUE=DATE:20260226
-UID:lesson-2-6-26-02-2026@erezmath
+UID:lesson-mbCnyb-26-02-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#2-6
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#2-6
+ class-yud-aleph-571-tashpav.html#mbCnyb
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#mbCnyb
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:1. שאלות קצרות / 3. אימון שאלות קצרות ל
  מתכונת ולבגרות
 DTSTART;VALUE=DATE:20260308
-UID:lesson-3-3-08-03-2026@erezmath
+UID:lesson-p9GulA-08-03-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#3-3
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#3-3
+ class-yud-aleph-571-tashpav.html#p9GulA
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#p9GulA
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:2. סדרות / 1. סדרה הנדסית
 DTSTART;VALUE=DATE:20250911
-UID:lesson-4-2-11-09-2025@erezmath
+UID:lesson-1xaM7B-11-09-2025@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#4-2
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#4-2
+ class-yud-aleph-571-tashpav.html#1xaM7B
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#1xaM7B
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:2. סדרות / 13. סדרות עם סעיפי חשיבה וטרי
  ק - בר אילן 2022
 DTSTART;VALUE=DATE:20260412
-UID:lesson-4-14-12-04-2026@erezmath
+UID:lesson-wKXR7t-12-04-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#4-14
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#4-14
+ class-yud-aleph-571-tashpav.html#wKXR7t
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#wKXR7t
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:2. סדרות / 14. שאלה שכתבתי בסגנון בגרות
 DTSTART;VALUE=DATE:20260423
-UID:lesson-4-15-23-04-2026@erezmath
+UID:lesson-N-Kncy-23-04-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#4-15
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#4-15
+ class-yud-aleph-571-tashpav.html#N-Kncy
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#N-Kncy
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:3. הסתברות / 1. מבוא\, שאלות פשוטות לפני
   עץ
 DTSTART;VALUE=DATE:20260118
-UID:lesson-5-2-18-01-2026@erezmath
+UID:lesson-Ws_MIt-18-01-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#5-2
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#5-2
+ class-yud-aleph-571-tashpav.html#Ws_MIt
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#Ws_MIt
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:3. הסתברות / 2. דיאגרמת עץ בלי פרמטרים -
   מאורעות בלתי תלויים\, כפל וחיבור הסתברוי
  ות
 DTSTART;VALUE=DATE:20260122
-UID:lesson-5-3-22-01-2026@erezmath
+UID:lesson-01l_sh-22-01-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#5-3
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#5-3
+ class-yud-aleph-571-tashpav.html#01l_sh
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#01l_sh
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:3. הסתברות / 3. דיאגרמת עץ עם פרמטרים
 DTSTART;VALUE=DATE:20260122
-UID:lesson-5-4-22-01-2026@erezmath
+UID:lesson-T20fVz-22-01-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#5-4
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#5-4
+ class-yud-aleph-571-tashpav.html#T20fVz
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#T20fVz
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:3. הסתברות / 4. טבלת הסתברות מותנה
 DTSTART;VALUE=DATE:20260122
-UID:lesson-5-5-22-01-2026@erezmath
+UID:lesson-8qoAsX-22-01-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#5-5
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#5-5
+ class-yud-aleph-571-tashpav.html#8qoAsX
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#8qoAsX
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:4. גאומטריה / 4. חזרה מבגרויות אחרי מבח
  ן ינואר
 DTSTART;VALUE=DATE:20260115
-UID:lesson-6-4-15-01-2026@erezmath
+UID:lesson-lAHZfQ-15-01-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#6-4
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#6-4
+ class-yud-aleph-571-tashpav.html#lAHZfQ
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#lAHZfQ
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:6. חדוא / 11. חקירת הבע באמצעות - פרמטר ק
  טן מאפס - תרגיל ממתכונת בר אילן - אימון למ
  תכונת הראשונה
 DTSTART;VALUE=DATE:20260310
-UID:lesson-8-11-10-03-2026@erezmath
+UID:lesson-AaYk_9-10-03-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#8-11
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#8-11
+ class-yud-aleph-571-tashpav.html#AaYk_9
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#AaYk_9
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:6. חדוא / 12. שאלות חקירה הפוכות - עם קשר
   גרף הפונקציה נגזרת
 DTSTART;VALUE=DATE:20260322
-UID:lesson-8-12-22-03-2026@erezmath
+UID:lesson-EaFQEn-22-03-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#8-12
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#8-12
+ class-yud-aleph-571-tashpav.html#EaFQEn
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#EaFQEn
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:6. חדוא / 13. בטא באמצעות\, טריק אינטגרל\
  , חור - חורף 2025
 DTSTART;VALUE=DATE:20260409
-UID:lesson-8-13-09-04-2026@erezmath
+UID:lesson-f8PwtQ-09-04-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#8-13
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#8-13
+ class-yud-aleph-571-tashpav.html#f8PwtQ
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#f8PwtQ
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:6. חדוא / 14. תחום מפוצל\, ואינטגרל מצטב
  ר קצרה פשוטה - תזכורת אחרי חופשת פסח
 DTSTART;VALUE=DATE:20260409
-UID:lesson-8-14-09-04-2026@erezmath
+UID:lesson-U5JE7J-09-04-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#8-14
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#8-14
+ class-yud-aleph-571-tashpav.html#U5JE7J
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#U5JE7J
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:6. חדוא - אינטגרלים / 1. אינטגרל לא מסוי
  ם - פולינום\, מורכבת\, מנה
 DTSTART;VALUE=DATE:20251223
-UID:lesson-9-1-23-12-2025@erezmath
+UID:lesson-MbdJBI-23-12-2025@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#9-1
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#9-1
+ class-yud-aleph-571-tashpav.html#MbdJBI
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#MbdJBI
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:6. חדוא - אינטגרלים / 2. אינטגרל מסוים ו
  מציאת פונקציה קדומה
 DTSTART;VALUE=DATE:20251225
-UID:lesson-9-2-25-12-2025@erezmath
+UID:lesson-DDExKi-25-12-2025@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#9-2
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#9-2
+ class-yud-aleph-571-tashpav.html#DDExKi
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#DDExKi
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:6. חדוא - אינטגרלים / 3. אינטגרל הצבה
 DTSTART;VALUE=DATE:20251228
-UID:lesson-9-3-28-12-2025@erezmath
+UID:lesson-BWOwHY-28-12-2025@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#9-3
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#9-3
+ class-yud-aleph-571-tashpav.html#BWOwHY
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#BWOwHY
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:6. חדוא - אינטגרלים / 4. אינטגרל סעיפי ח
  שיבה ושאלות קצרות
 DTSTART;VALUE=DATE:20260104
-UID:lesson-9-4-04-01-2026@erezmath
+UID:lesson-8Heyz0-04-01-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#9-4
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#9-4
+ class-yud-aleph-571-tashpav.html#8Heyz0
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#8Heyz0
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:6. חדוא - אינטגרלים / 8. אימון אינטגרלי
  ם למתכונת ולבגרות
 DTSTART;VALUE=DATE:20260308
-UID:lesson-9-8-08-03-2026@erezmath
+UID:lesson-Mpvn9v-08-03-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#9-8
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#9-8
+ class-yud-aleph-571-tashpav.html#Mpvn9v
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#Mpvn9v
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:6. חדוא - אינטגרלים / 9. אינטגרל הזזות - 
  חזרה והרחבה לקראת מתכונת ראשונה
 DTSTART;VALUE=DATE:20260310
-UID:lesson-9-9-10-03-2026@erezmath
+UID:lesson-skpgMV-10-03-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#9-9
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#9-9
+ class-yud-aleph-571-tashpav.html#skpgMV
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#skpgMV
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:7. חדוא טריגונומטרי / 8. חקירה מבגרויו
  ת 2022 ו-2024
 DTSTART;VALUE=DATE:20251206
-UID:lesson-10-9-06-12-2025@erezmath
+UID:lesson-TT4YDg-06-12-2025@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#10-9
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#10-9
+ class-yud-aleph-571-tashpav.html#TT4YDg
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#TT4YDg
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:7. חדוא טריגונומטרי / 9. חקירה מבגרויו
  ת  2015-2017\,2019\,2021
 DTSTART;VALUE=DATE:20251230
-UID:lesson-10-10-30-12-2025@erezmath
+UID:lesson-3T1twM-30-12-2025@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#10-10
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#10-10
+ class-yud-aleph-571-tashpav.html#3T1twM
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#3T1twM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:7. חדוא טריגונומטרי / 11. חקירה טריגונו
  מטרית - מסימולציות 2021 של סרור אסעד
 DTSTART;VALUE=DATE:20260319
-UID:lesson-10-12-19-03-2026@erezmath
+UID:lesson-6wFIrA-19-03-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#10-12
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#10-12
+ class-yud-aleph-571-tashpav.html#6wFIrA
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#6wFIrA
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:7. חדוא טריגונומטרי / 12. חקירה טריגונו
  מטרית עם טנגנס - מסימולציות 2021 של סרור אס
  עד
 DTSTART;VALUE=DATE:20260409
-UID:lesson-10-13-09-04-2026@erezmath
+UID:lesson-4Ow1YJ-09-04-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#10-13
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#10-13
+ class-yud-aleph-571-tashpav.html#4Ow1YJ
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#4Ow1YJ
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:8. בעיות קיצון / 3. אימון בעיות קיצון ל
  מתכונת ולבגרות
 DTSTART;VALUE=DATE:20260305
-UID:lesson-11-3-05-03-2026@erezmath
+UID:lesson-a7dgpR-05-03-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#11-3
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#11-3
+ class-yud-aleph-571-tashpav.html#a7dgpR
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#a7dgpR
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:10. בגרויות ומתכונות / 3. אימון מתכונות
   מבתי ספר
 DTSTART;VALUE=DATE:20260308
-UID:lesson-13-4-08-03-2026@erezmath
+UID:lesson-ospLCn-08-03-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#13-4
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#13-4
+ class-yud-aleph-571-tashpav.html#ospLCn
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#ospLCn
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:11. עבודות ומבחנים / 9. מבחן לדוגמא - אפ
  י כהן - ש.ב לפני חנוכה
 DTSTART;VALUE=DATE:20251206
-UID:lesson-14-7-06-12-2025@erezmath
+UID:lesson-40i5ca-06-12-2025@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#14-7
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#14-7
+ class-yud-aleph-571-tashpav.html#40i5ca
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#40i5ca
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:11. עבודות ומבחנים / 10. עבודת חנוכה
 DTSTART;VALUE=DATE:20251214
-UID:lesson-14-8-14-12-2025@erezmath
+UID:lesson-DWYz0r-14-12-2025@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#14-8
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#14-8
+ class-yud-aleph-571-tashpav.html#DWYz0r
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#DWYz0r
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:11. עבודות ומבחנים / 14. מבחן ינואר מועד
   ב
 DTSTART;VALUE=DATE:20260120
-UID:lesson-14-11-20-01-2026@erezmath
+UID:lesson-bIqx1n-20-01-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#14-11
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#14-11
+ class-yud-aleph-571-tashpav.html#bIqx1n
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#bIqx1n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:11. עבודות ומבחנים / 16. מריאן מתכונת 2 ב
  כיתה מבחן לדוגמא - עבודת כיתה
 DTSTART;VALUE=DATE:20260203
-UID:lesson-14-13-03-02-2026@erezmath
+UID:lesson-6qQEWS-03-02-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#14-13
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#14-13
+ class-yud-aleph-571-tashpav.html#6qQEWS
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#6qQEWS
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:11. עבודות ומבחנים / 18. בוחן פברואר בהס
  תברות
 DTSTART;VALUE=DATE:20260214
-UID:lesson-14-16-14-02-2026@erezmath
+UID:lesson-Whb329-14-02-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#14-16
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#14-16
+ class-yud-aleph-571-tashpav.html#Whb329
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#Whb329
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:11. עבודות ומבחנים / 19. עבודת חג פסח
 DTSTART;VALUE=DATE:20260320
-UID:lesson-14-17-20-03-2026@erezmath
+UID:lesson-kVTAJV-20-03-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#14-17
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#14-17
+ class-yud-aleph-571-tashpav.html#kVTAJV
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#kVTAJV
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:11. עבודות ומבחנים / 20. סימולציה למתכו
  נת
 DTSTART;VALUE=DATE:20260414
-UID:lesson-14-18-14-04-2026@erezmath
+UID:lesson-8-aZWM-14-04-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#14-18
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#14-18
+ class-yud-aleph-571-tashpav.html#8-aZWM
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#8-aZWM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:11. עבודות ומבחנים / 21. סימולציה 2 למתכ
  ונת
 DTSTART;VALUE=DATE:20260416
-UID:lesson-14-19-16-04-2026@erezmath
+UID:lesson-CNUUXT-16-04-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#14-19
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#14-19
+ class-yud-aleph-571-tashpav.html#CNUUXT
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#CNUUXT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:11. עבודות ומבחנים / 22. עבודת בונוס לצי
  ון המגן
 DTSTART;VALUE=DATE:20260425
-UID:lesson-14-20-25-04-2026@erezmath
+UID:lesson-KqY60U-25-04-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#14-20
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#14-20
+ class-yud-aleph-571-tashpav.html#KqY60U
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#KqY60U
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:11. עבודות ומבחנים / 25. מתכונות נוספות 
  - מרתון לבגרות
 DTSTART;VALUE=DATE:20260508
-UID:lesson-14-23-08-05-2026@erezmath
+UID:lesson-evzNl6-08-05-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#14-23
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#14-23
+ class-yud-aleph-571-tashpav.html#evzNl6
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#evzNl6
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:11. עבודות ומבחנים / 26. עקרונות לבדיקת 
  בגרויות - לפני הבגרות ושאלות חידוד שלי
 DTSTART;VALUE=DATE:20260510
-UID:lesson-14-24-10-05-2026@erezmath
+UID:lesson-ull0qD-10-05-2026@erezmath
 DESCRIPTION:קישור לשיעור באתר:\nhttps://erezmath.github.io/
- class-yud-aleph-571-tashpav.html#14-24
-URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#14-24
+ class-yud-aleph-571-tashpav.html#ull0qD
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpav.html#ull0qD
 END:VEVENT
 END:VCALENDAR
