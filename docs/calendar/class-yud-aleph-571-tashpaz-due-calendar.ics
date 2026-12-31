@@ -141,6 +141,15 @@ DESCRIPTION:קישור למשימה באתר:\nhttps://erezmath.github.io/
 URL:https://erezmath.github.io/class-yud-aleph-571-tashpaz.html#5aAtDP
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:ש.ב 2. סדרות / 9. סדרות הנדסיות בכיתה - ח
+ זרה למבחן ינואר
+DTSTART;VALUE=DATE:20261228
+UID:due-m54fgk-28-12-2026@erezmath
+DESCRIPTION:קישור למשימה באתר:\nhttps://erezmath.github.io/
+ class-yud-aleph-571-tashpaz.html#m54fgk
+URL:https://erezmath.github.io/class-yud-aleph-571-tashpaz.html#m54fgk
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:ש.ב 5. טריגו במישור / 1. חזרה למבחן תחיל
  ת שנה - מעגל חסום וחוסם
 DTSTART;VALUE=DATE:20260902

@@ -685,6 +685,42 @@
             "lesson_date_display": "שני, 09.11.2026",
             "num_hours_display": 2
           }
+        },
+        {
+          "name": "9. סדרות הנדסיות בכיתה - חזרה למבחן ינואר",
+          "desc": "<p>תרגול נוסף בסדרות לקראת מבחן ינואר</p>",
+          "id": "m54fgk",
+          "content": [
+            {
+              "type": "file",
+              "name": "1. שאלות",
+              "url": "https://drive.google.com/file/d/1DIzaAaQmEoeJ7pTVERmz3IBysUh5_rip/view",
+              "base_name": "1. שאלות",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "2. פתרון סדרות שלי",
+              "url": "https://drive.google.com/file/d/1GFBYQS1NmJ9OZPICbOesEDrWvcD6iKIr/view",
+              "base_name": "2. פתרון סדרות שלי",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "3. יצחק נבון יבנה-35571-מתכונת 1 כולל פתרון מלא",
+              "url": "https://drive.google.com/file/d/1nVf7qXZ8Bg6P1KGMKgqUvgePY2oXg0yQ/view",
+              "base_name": "3. יצחק נבון יבנה-35571-מתכונת 1 כולל פתרון מלא",
+              "file_extension": ".pdf"
+            }
+          ],
+          "lesson_json": {
+            "lesson_date": "28-12-2026",
+            "due_date": "28-12-2026",
+            "num_hours": 2,
+            "due_date_display": "שני, 28.12.2026",
+            "lesson_date_display": "שני, 28.12.2026",
+            "num_hours_display": 2
+          }
         }
       ]
     },
