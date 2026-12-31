@@ -175,11 +175,9 @@
           "id": "1-6",
           "content": [
             {
-              "type": "file",
-              "name": "1. אינדוקציה - תרגול עד רמת בגרות, סעיפי ב, לא כולל עצרת.html",
-              "url": "https://drive.google.com/file/d/1LyXoOlCW6TQ8sUce-gCwUVitbko4x_9G/view",
-              "base_name": "1. אינדוקציה - תרגול עד רמת בגרות, סעיפי ב, לא כולל עצרת",
-              "file_extension": ".html"
+              "type": "external_link",
+              "name": "1. אינדוקציה - תרגול עד רמת בגרות, סעיפי ב, לא כולל עצרת",
+              "url": "https://erezmath.github.io/ext_links/571/induction_exam_level"
             },
             {
               "type": "file",
@@ -1048,18 +1046,14 @@
               "file_extension": ".pdf"
             },
             {
-              "type": "file",
-              "name": "1.5. סיכום שיעור למי שלא נמצא בכיתה - לפתוח בדפדפן.html",
-              "url": "https://drive.google.com/file/d/1Q4IMLYkPMYlF5cfLz2x32PmAzNI1wLDD/view",
-              "base_name": "1.5. סיכום שיעור למי שלא נמצא בכיתה - לפתוח בדפדפן",
-              "file_extension": ".html"
+              "type": "external_link",
+              "name": "1.5. סיכום שיעור בדפדפן - רק למי שלא היה בכיתה",
+              "url": "https://erezmath.github.io/ext_links/571/integrals_thinking_questions"
             },
             {
-              "type": "file",
-              "name": "2. אינטגרלים - סעיפי חשיבה - תרגילים - לפתוח בדפדפן.html",
-              "url": "https://drive.google.com/file/d/1o-08HBwGzzTFR553OFrBMd3LZZToksFq/view",
-              "base_name": "2. אינטגרלים - סעיפי חשיבה - תרגילים - לפתוח בדפדפן",
-              "file_extension": ".html"
+              "type": "external_link",
+              "name": "2. אינטגרלים - סעיפי חשיבה - תרגילים - בדפדפן",
+              "url": "https://erezmath.github.io/ext_links/571/integrals_thinking_questions"
             },
             {
               "type": "file",

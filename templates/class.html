@@ -73,7 +73,9 @@
                 {% for item in items %}
                   {% if item.type == 'file' %}
                     <li><a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.name[:-4] if item.name.lower().endswith('.pdf') else item.name }}</a></li>
-                  {% elif item.type == 'folder' %}
+                    {% elif item.type == 'external_link' %}
+                    <li><a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.name }}</a></li>
+                    {% elif item.type == 'folder' %}
                     <li class="lesson-folder">
                       <div class="folder-row" tabindex="0">
                         <span class="folder-icon" data-state="closed">

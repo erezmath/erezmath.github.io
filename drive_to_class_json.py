@@ -53,6 +53,7 @@ IGNORED_FILENAMES = [
     'folder.gif',           # folder images
     'albumart.gif',          # folder images
     'lesson.json',          # lesson json files
+    'lesson_external_links.json',  # external links json files
 ]
 
 # List of file types to ignore during crawling (case-insensitive)
@@ -324,6 +325,36 @@ def read_lesson_json(service, folder_id, folder_items):
         print(f"Error reading lesson.json from folder {folder_id}: {str(e)}")
         log_event(f"Error reading lesson.json from folder {folder_id}: {str(e)}")
         return {}
+
+def read_lesson_external_links_json(service, folder_id, folder_items):
+    """
+    Read lesson_external_links.json from a Google Drive folder and return a list of link dicts.
+    Supports either a JSON list [...] or an object {"external_links": [...]}.
+    Returns an empty list if the file does not exist or cannot be parsed.
+    """
+    try:
+        links_json_id = None
+        for item in folder_items:
+            if item.get('name') == 'lesson_external_links.json' and item.get('mimeType') != 'application/vnd.google-apps.folder':
+                links_json_id = item.get('id')
+                break
+
+        if not links_json_id:
+            return []
+
+        file_content = service.files().get_media(fileId=links_json_id).execute()
+        parsed_json = json.loads(file_content.decode('utf-8'))
+
+        if isinstance(parsed_json, list):
+            return parsed_json
+        if isinstance(parsed_json, dict):
+            return parsed_json.get('external_links', [])
+        return []
+    except Exception as e:
+        print(f"Error reading lesson_external_links.json from folder {folder_id}: {str(e)}")
+        log_event(f"Error reading lesson_external_links.json from folder {folder_id}: {str(e)}")
+        return []
+
 
 def _hebrew_day_name(weekday: int) -> str:
     # Python weekday(): Monday=0 ... Sunday=6
@@ -761,6 +792,7 @@ def crawl_class(service, class_name, folder_id, banner_url, url_name, category, 
             # Build lesson object (folder changed or no cache)
             lesson_description = read_readme_file(service, lesson['id'], lesson_folder_items)
             lesson_meta = read_lesson_json(service, lesson['id'], lesson_folder_items)
+            external_links = read_lesson_external_links_json(service, lesson['id'], lesson_folder_items)
             if 'due_date' in lesson_meta:
                 display = _format_date_with_hebrew_day(lesson_meta.get('due_date', ''))
                 if display:
@@ -772,11 +804,27 @@ def crawl_class(service, class_name, folder_id, banner_url, url_name, category, 
             if 'num_hours' in lesson_meta:
                 lesson_meta['num_hours_display'] = lesson_meta['num_hours']
             
+
+            # Add external links to lesson content
+            lesson_content = crawl_lesson_content(service, lesson['id'], use_cache=use_cache, invalidated_ids=invalidated_ids)
+            all_external_links = lesson_meta.get('external_links', []) + external_links
+            if all_external_links:
+                for link in all_external_links:
+                    link_url = link.get('url', '')
+                    link_name = link.get('title') or link_url
+                    if link_url:
+                        lesson_content.append({
+                            'type': 'external_link',
+                            'name': link_name,
+                            'url': link_url
+                        })
+                lesson_content.sort(key=lambda x: (extract_lesson_number(x['name']), x['name']))
+
             lesson_obj = {
                 'name': lesson['name'],
                 'desc': lesson_description,
                 'id': f"{topic_index}-{lesson_index}",
-                'content': crawl_lesson_content(service, lesson['id'], use_cache=use_cache, invalidated_ids=invalidated_ids),
+                'content': lesson_content,
                 'lesson_json': lesson_meta
             }
             topic_obj['lessons'].append(lesson_obj)
