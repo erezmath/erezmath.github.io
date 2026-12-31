@@ -1991,7 +1991,7 @@
         },
         {
           "name": "4. הכנה למבחן ינואר - משימת הגשה",
-          "desc": "<p>להגשה לווטסאפ</p>",
+          "desc": "<p>המבחן לדוגמא ה1 להגשה לווטסאפ.</p>\n<p>השני אין חובת הגשה</p>",
           "id": "8-6",
           "content": [
             {
@@ -2006,6 +2006,13 @@
               "name": "2. מבחן לדוגמא ינואר - עם תשובות ומאיפה הגיע",
               "url": "https://drive.google.com/file/d/1LvmK4aKhmn5Ofb_9gQNB3gFkgGrndEvY/view",
               "base_name": "2. מבחן לדוגמא ינואר - עם תשובות ומאיפה הגיע",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
+              "name": "3. מבחן לדוגמא 2 ינואר - עם תשובות ומאיפה הגיע",
+              "url": "https://drive.google.com/file/d/1Md9YAZGVOEYOOhskKXvfltL4MBGPlxpx/view",
+              "base_name": "3. מבחן לדוגמא 2 ינואר - עם תשובות ומאיפה הגיע",
               "file_extension": ".pdf"
             }
           ],
@@ -2129,6 +2136,13 @@
                 }
               ],
               "file_extension": ""
+            },
+            {
+              "type": "file",
+              "name": "חוברת בגרויות 571 - 2009-2026 - ערן שחר",
+              "url": "https://drive.google.com/file/d/1I2kZsRTwI72ednwwA9WfMYzRJs0WIou_/view",
+              "base_name": "חוברת בגרויות 571 - 2009-2026 - ערן שחר",
+              "file_extension": ".pdf"
             },
             {
               "type": "file",

@@ -125,6 +125,13 @@
             },
             {
               "type": "file",
+              "name": "חוברת בגרויות 571 - 2009-2026 - ערן שחר",
+              "url": "https://drive.google.com/file/d/1I2kZsRTwI72ednwwA9WfMYzRJs0WIou_/view",
+              "base_name": "חוברת בגרויות 571 - 2009-2026 - ערן שחר",
+              "file_extension": ".pdf"
+            },
+            {
+              "type": "file",
               "name": "חוברת בגרויות 571 אילון פרץ - 2021-2026",
               "url": "https://drive.google.com/file/d/1_qo8NloOQpyQOr0zTpuVeVdf4onG5gT0/view",
               "base_name": "חוברת בגרויות 571 אילון פרץ - 2021-2026",
@@ -4796,6 +4803,13 @@
                 }
               ],
               "file_extension": ""
+            },
+            {
+              "type": "file",
+              "name": "מריאן - שאלות קצרות לפי נושאים",
+              "url": "https://drive.google.com/file/d/1z90U_3c8UkMuPegr-aoV0_gNzIxykDMK/view",
+              "base_name": "מריאן - שאלות קצרות לפי נושאים",
+              "file_extension": ".pdf"
             },
             {
               "type": "folder",
