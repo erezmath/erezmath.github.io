@@ -1,0 +1,1382 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>אינדוקציה מתמטית — דף תרגול אינטראקטיבי | שאלון 571</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <style>
+    :root {
+      --bg-page: #f4f6fb;
+      --bg-card: #ffffff;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --border-soft: #e2e8f0;
+      --border-mid: #cbd5e1;
+      --indigo-dark: #1e3a8a;
+      --indigo: #2563eb;
+      --indigo-soft: #eff6ff;
+      --emerald-dark: #065f46;
+      --emerald: #059669;
+      --emerald-soft: #ecfdf5;
+      --emerald-border: #a7f3d0;
+      --header-height: 112px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Heebo', 'Segoe UI', Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.65;
+      direction: rtl;
+    }
+
+    /* Force math to render strictly LTR inside RTL Hebrew prose */
+    .katex,
+    .katex-display {
+      direction: ltr !important;
+      unicode-bidi: isolate;
+    }
+
+    .katex-display {
+      margin: 0.75rem 0;
+      padding: 0.2rem 0;
+      overflow-x: auto;
+      overflow-y: hidden;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .katex-display > .katex {
+      white-space: nowrap;
+    }
+
+    /* Header */
+    .app-header {
+      background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+      color: #ffffff;
+      padding: 1.25rem 1.25rem 1.1rem;
+      box-shadow: 0 4px 18px rgba(30, 58, 138, 0.2);
+    }
+
+    .header-inner {
+      max-width: 1020px;
+      margin: 0 auto;
+    }
+
+    .app-header h1 {
+      margin: 0;
+      font-size: 1.6rem;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+
+    .app-subtitle {
+      margin: 0.25rem 0 0.9rem;
+      font-size: 0.98rem;
+      color: #dbeafe;
+      font-weight: 500;
+    }
+
+    .action-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+
+    .action-btn {
+      appearance: none;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: 10px;
+      padding: 0.55rem 1rem;
+      font-family: inherit;
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .action-btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .action-btn:active {
+      transform: translateY(0);
+    }
+
+    .btn-global-toggle {
+      background: #10b981;
+      color: #ffffff;
+      border-color: #059669;
+    }
+
+    .btn-global-toggle:hover {
+      background: #059669;
+    }
+
+    .btn-print-solutions {
+      background: #ffffff;
+      color: var(--indigo-dark);
+      border-color: #ffffff;
+    }
+
+    .btn-print-solutions:hover {
+      background: #eff6ff;
+    }
+
+    .btn-print-questions {
+      background: rgba(255, 255, 255, 0.15);
+      color: #ffffff;
+    }
+
+    .btn-print-questions:hover {
+      background: rgba(255, 255, 255, 0.25);
+    }
+
+    /* Quick navigation */
+    .quick-nav {
+      background: #ffffff;
+      border-bottom: 1px solid var(--border-soft);
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+      padding: 0.55rem 1rem;
+    }
+
+    .quick-nav-inner {
+      max-width: 1020px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      flex-wrap: wrap;
+    }
+
+    .quick-nav-label {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-left: 0.25rem;
+      white-space: nowrap;
+    }
+
+    .nav-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 32px;
+      height: 32px;
+      padding: 0 0.45rem;
+      border-radius: 8px;
+      background: #f1f5f9;
+      color: var(--text-main);
+      text-decoration: none;
+      font-size: 0.86rem;
+      font-weight: 700;
+      border: 1px solid var(--border-soft);
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+      flex-shrink: 0;
+    }
+
+    .nav-pill:hover,
+    .nav-pill:focus-visible {
+      background: var(--indigo);
+      color: #ffffff;
+      border-color: var(--indigo);
+      outline: none;
+    }
+
+    /* Desktop sticky behavior */
+    @media (min-width: 769px) {
+      .app-header {
+        position: sticky;
+        top: 0;
+        z-index: 60;
+      }
+
+      .quick-nav {
+        position: sticky;
+        top: var(--header-height, 112px);
+        z-index: 50;
+      }
+
+      .question-card {
+        scroll-margin-top: calc(var(--header-height, 112px) + 60px);
+      }
+    }
+
+    /* Mobile sticky behavior */
+    @media (max-width: 768px) {
+      .app-header {
+        position: static;
+        padding: 1rem;
+      }
+
+      .app-header h1 {
+        font-size: 1.35rem;
+      }
+
+      .action-bar {
+        flex-direction: column;
+      }
+
+      .action-btn {
+        width: 100%;
+        text-align: center;
+      }
+
+      .quick-nav {
+        position: sticky;
+        top: 0;
+        z-index: 50;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        padding: 0.55rem 0.75rem;
+      }
+
+      .quick-nav-inner {
+        flex-wrap: nowrap;
+        white-space: nowrap;
+        gap: 0.45rem;
+        width: max-content;
+      }
+
+      .question-card {
+        scroll-margin-top: 64px;
+      }
+    }
+
+    /* Method Accordion */
+    .content-wrap {
+      max-width: 1020px;
+      margin: 1.25rem auto 2.5rem;
+      padding: 0 1rem;
+    }
+
+    .method-accordion {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: 14px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+      margin-bottom: 1.5rem;
+      overflow: hidden;
+    }
+
+    .accordion-trigger {
+      width: 100%;
+      background: #ffffff;
+      border: none;
+      padding: 0.95rem 1.2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--indigo-dark);
+      cursor: pointer;
+      text-align: right;
+      transition: background-color 0.15s ease;
+    }
+
+    .accordion-trigger:hover {
+      background: var(--indigo-soft);
+    }
+
+    .accordion-icon {
+      font-size: 0.9rem;
+      color: var(--indigo);
+      transition: transform 0.2s ease;
+    }
+
+    .accordion-trigger[aria-expanded="true"] .accordion-icon {
+      transform: rotate(180deg);
+    }
+
+    .accordion-panel {
+      padding: 0 1.25rem 1.15rem;
+      border-top: 1px solid var(--border-soft);
+      background: #f8fafc;
+    }
+
+    .accordion-panel ul {
+      margin: 0.85rem 0 0;
+      padding-right: 1.25rem;
+    }
+
+    .accordion-panel li {
+      margin-bottom: 0.45rem;
+      font-size: 0.95rem;
+      color: #1e293b;
+    }
+
+    /* Category banners */
+    .category-banner {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      margin: 1.75rem 0 0.85rem;
+      padding: 0.55rem 0.95rem;
+      background: #ffffff;
+      border-right: 5px solid var(--indigo);
+      border-radius: 10px;
+      box-shadow: 0 1px 4px rgba(15, 23, 42, 0.05);
+    }
+
+    .category-banner h2 {
+      margin: 0;
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .category-banner .cat-count {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: #f1f5f9;
+      padding: 0.12rem 0.55rem;
+      border-radius: 999px;
+    }
+
+    /* Question Cards */
+    .question-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: 14px;
+      box-shadow: 0 3px 12px rgba(15, 23, 42, 0.05);
+      margin-bottom: 1.15rem;
+      overflow: hidden;
+    }
+
+    .pdf-page-inner {
+      padding: 1.15rem 1.35rem;
+    }
+
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.8rem;
+      padding-bottom: 0.6rem;
+      border-bottom: 1px solid #f1f5f9;
+    }
+
+    .q-badge {
+      display: inline-flex;
+      align-items: center;
+      background: var(--indigo-dark);
+      color: #ffffff;
+      font-size: 0.88rem;
+      font-weight: 700;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+    }
+
+    .cat-pill {
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 0.22rem 0.7rem;
+      border-radius: 999px;
+      border: 1px solid transparent;
+    }
+
+    .cat-fractions { background: #eff6ff; color: #1d4ed8; border-color: #bfdbfe; }
+    .cat-powers    { background: #f5f3ff; color: #6d28d9; border-color: #ddd6fe; }
+    .cat-alt       { background: #fff7ed; color: #c2410c; border-color: #fed7aa; }
+    .cat-partb     { background: #ecfeff; color: #0e7490; border-color: #a5f3fc; }
+    .cat-bagrut    { background: #fef2f2; color: #b91c1c; border-color: #fecaca; }
+    .cat-barilan   { background: #f0fdf4; color: #15803d; border-color: #bbf7d0; }
+
+    .question-body {
+      font-size: 1.02rem;
+      color: var(--text-main);
+    }
+
+    .question-body p {
+      margin: 0.45rem 0;
+    }
+
+    .sub-part {
+      margin: 0.6rem 0;
+    }
+
+    .instruction-below {
+      margin-top: 0.25rem !important;
+      font-size: 0.96rem;
+      color: #334155;
+      font-weight: 500;
+    }
+
+    /* Hidden workspace on screen */
+    .pdf-workspace {
+      display: none;
+    }
+
+    /* Answer Toggle & Box */
+    .answer-toggle-wrap {
+      margin-top: 0.95rem;
+    }
+
+    .toggle-answer-btn {
+      appearance: none;
+      background: var(--emerald-soft);
+      color: var(--emerald-dark);
+      border: 1px solid var(--emerald-border);
+      border-radius: 9px;
+      padding: 0.45rem 0.95rem;
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .toggle-answer-btn:hover {
+      background: #d1fae5;
+    }
+
+    .answer-box {
+      margin-top: 0.85rem;
+      padding: 0.9rem 1.05rem;
+      background: #f0fdf4;
+      border: 1px solid var(--emerald-border);
+      border-right: 4px solid var(--emerald);
+      border-radius: 10px;
+      font-size: 0.95rem;
+      color: #0f172a;
+    }
+
+    .answer-box-title {
+      font-weight: 800;
+      color: var(--emerald-dark);
+      margin-bottom: 0.45rem;
+      font-size: 0.96rem;
+    }
+
+    .ans-row {
+      margin: 0.35rem 0;
+      padding: 0.15rem 0;
+    }
+
+    .app-footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      padding: 1.5rem 1rem 2rem;
+    }
+
+    /* =============================================
+       PRINT STYLES (DUAL VECTOR PDF MODES)
+       ============================================= */
+    @page {
+      size: A4;
+      margin: 10mm;
+    }
+
+    @media print {
+      body {
+        background: #ffffff !important;
+        color: #000000 !important;
+        font-size: 10.5pt;
+        line-height: 1.5;
+      }
+
+      .app-header,
+      .quick-nav,
+      .method-accordion,
+      .answer-toggle-wrap,
+      .app-footer {
+        display: none !important;
+      }
+
+      .content-wrap {
+        max-width: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+      }
+
+      .questions-container {
+        display: block !important;
+        overflow: visible !important;
+      }
+
+      .katex-display {
+        overflow: visible !important;
+        margin: 0.4rem 0 !important;
+      }
+
+      /* Default Print Mode: Questions + Solutions (1 question per A4 page) */
+      .category-banner {
+        display: none !important;
+      }
+
+      .pdf-page {
+        display: block !important;
+        overflow: visible !important;
+        height: auto !important;
+        border: none !important;
+        box-shadow: none !important;
+        border-radius: 0 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        background: #ffffff !important;
+      }
+
+      .pdf-page:not(:first-child) {
+        break-before: page;
+        page-break-before: always;
+      }
+
+      .pdf-page-inner {
+        display: flex !important;
+        flex-direction: column !important;
+        min-height: 270mm;
+        padding: 2mm 1.5mm !important;
+      }
+
+      .card-top {
+        margin-bottom: 3mm;
+        padding-bottom: 2mm;
+        border-bottom: 1px solid #cbd5e1;
+      }
+
+      .pdf-workspace {
+        display: flex !important;
+        flex: 1 1 auto;
+        align-items: flex-end;
+        justify-content: flex-start;
+        margin-top: 6mm;
+        padding: 4mm 0 3mm;
+        border-top: 1px dashed #cbd5e1;
+      }
+
+      .workspace-label {
+        font-size: 8.5pt;
+        color: #94a3b8;
+        font-weight: 500;
+      }
+
+      .pdf-answers {
+        display: block !important;
+        margin-top: auto !important;
+        padding: 2mm 2.5mm !important;
+        background: #f8fafc !important;
+        border: 1px solid #cbd5e1 !important;
+        border-right: 3px solid #059669 !important;
+        border-radius: 6px !important;
+        break-inside: auto;
+        page-break-inside: auto;
+      }
+
+      .ans-row {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      /* Compact Exercises-Only Print Mode */
+      body.print-questions-only .category-banner {
+        display: flex !important;
+        margin: 5mm 0 2.5mm !important;
+        padding: 1.5mm 3mm !important;
+        background: #f8fafc !important;
+        border: 1px solid #cbd5e1 !important;
+        border-right: 4px solid #1e3a8a !important;
+        box-shadow: none !important;
+        break-after: avoid;
+        page-break-after: avoid;
+      }
+
+      body.print-questions-only .pdf-workspace,
+      body.print-questions-only .pdf-answers {
+        display: none !important;
+      }
+
+      body.print-questions-only .pdf-page {
+        break-inside: avoid;
+        page-break-inside: avoid;
+        margin-bottom: 5mm !important;
+        padding-bottom: 3mm !important;
+        border-bottom: 1px solid #cbd5e1 !important;
+      }
+
+      body.print-questions-only .pdf-page:not(:first-child) {
+        break-before: auto !important;
+        page-break-before: auto !important;
+      }
+
+      body.print-questions-only .pdf-page-inner {
+        display: block !important;
+        min-height: auto !important;
+        padding: 1mm 1.5mm !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="app-header">
+    <div class="header-inner">
+      <h1>אינדוקציה מתמטית — דף תרגול אינטראקטיבי</h1>
+      <p class="app-subtitle">כיתה י״א | 5 יח״ל | שאלון 571 | 19 תרגילים ב-6 קטגוריות</p>
+      <div class="action-bar">
+        <button type="button" class="action-btn btn-global-toggle" id="toggleAllBtn" onclick="toggleAllAnswers()">הצג את כל התשובות</button>
+        <button type="button" class="action-btn btn-print-solutions" onclick="printWithSolutions()">הדפס קובץ PDF (תרגילים ופתרונות)</button>
+        <button type="button" class="action-btn btn-print-questions" onclick="printQuestionsOnly()">הדפס קובץ PDF (תרגילים בלבד)</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="quick-nav" aria-label="מעבר מהיר">
+    <div class="quick-nav-inner">
+      <span class="quick-nav-label">מעבר מהיר:</span>
+      <a class="nav-pill" href="#q1">1</a>
+      <a class="nav-pill" href="#q2">2</a>
+      <a class="nav-pill" href="#q3">3</a>
+      <a class="nav-pill" href="#q4">4</a>
+      <a class="nav-pill" href="#q5">5</a>
+      <a class="nav-pill" href="#q6">6</a>
+      <a class="nav-pill" href="#q7">7</a>
+      <a class="nav-pill" href="#q8">8</a>
+      <a class="nav-pill" href="#q9">9</a>
+      <a class="nav-pill" href="#q10">10</a>
+      <a class="nav-pill" href="#q11">11</a>
+      <a class="nav-pill" href="#q12">12</a>
+      <a class="nav-pill" href="#q13">13</a>
+      <a class="nav-pill" href="#q14">14</a>
+      <a class="nav-pill" href="#q15">15</a>
+      <a class="nav-pill" href="#q16">16</a>
+      <a class="nav-pill" href="#q17">17</a>
+      <a class="nav-pill" href="#q18">18</a>
+      <a class="nav-pill" href="#q19">19</a>
+    </div>
+  </nav>
+
+  <div class="content-wrap">
+    <section class="method-accordion">
+      <button type="button" class="accordion-trigger" id="methodAccordionBtn" aria-expanded="false" onclick="toggleMethodAccordion()">
+        <span>דגשים לפתרון באינדוקציה מתמטית (שאלון 571)</span>
+        <span class="accordion-icon" aria-hidden="true">▼</span>
+      </button>
+      <div class="accordion-panel" id="methodAccordionPanel" style="display: none;">
+        <ul>
+          <li><strong>בדיקה (בסיס האינדוקציה):</strong> הצבת הערך הקטן ביותר בתחום (בדרך כלל $n=1$, או $n=2$ כאשר $n$ טבעי זוגי) והוכחת שוויון בנפרד בין אגף שמאל לאגף ימין.</li>
+          <li><strong>הנחת האינדוקציה:</strong> הנחה כי הטענה נכונה עבור מספר טבעי מסוים $k$ (או $k$ טבעי זוגי).</li>
+          <li><strong>צעד האינדוקציה:</strong> הוכחה כי הטענה נכונה עבור $k+1$ (או $k+2$ לזוגיים). בכל התרגילים בדף צעד האינדוקציה מוסיף <strong>איבר אחד בלבד</strong> לסכום.</li>
+          <li><strong>שימוש בהנחה וסיכום:</strong> סימון מפורש של שלב השימוש בהנחת האינדוקציה, אלגברה מסודרת והוספת משפט מסכם (מ.ש.ל.).</li>
+        </ul>
+      </div>
+    </section>
+
+    <main class="questions-container">
+
+      <!-- Category 1: שברים -->
+      <div class="category-banner">
+        <h2>שברים</h2>
+        <span class="cat-count">שאלות 1–2</span>
+      </div>
+
+      <article class="pdf-page question-card" id="q1">
+        <div class="pdf-page-inner">
+          <div class="card-top">
+            <span class="q-badge">שאלה 1</span>
+            <span class="cat-pill cat-fractions">שברים</span>
+          </div>
+          <div class="question-body">
+            <p>הוכיחו באינדוקציה (או בדרך אחרת) כי לכל $n$ טבעי מתקיים:</p>
+            $$\frac{1}{3\cdot4\cdot5}+\frac{2}{4\cdot5\cdot6}+\dots+\frac{n}{(n+2)(n+3)(n+4)}=\frac{1}{6}-\frac{n+2}{(n+3)(n+4)}$$
+          </div>
+          <div class="pdf-workspace"><span class="workspace-label">מקום לפתרון</span></div>
+          <div class="answer-toggle-wrap">
+            <button type="button" class="toggle-answer-btn" id="btn-ans1" onclick="toggleAnswer('ans1')">הצג סיכום תשובות סופיות</button>
+          </div>
+          <div class="answer-box pdf-answers" id="ans1" style="display: none;">
+            <div class="answer-box-title">סיכום תשובות סופיות</div>
+            <div class="ans-row"><strong>בדיקה ($n=1$):</strong> אגף שמאל $\frac{1}{60}$, אגף ימין $\frac{1}{6}-\frac{3}{20}=\frac{1}{60}$.</div>
+            <div class="ans-row"><strong>צעד ($k \to k+1$):</strong> מתווסף איבר אחד $\frac{k+1}{(k+3)(k+4)(k+5)}$. שימוש בהנחה נותן $\frac{1}{6}-\frac{(k+2)(k+5)-(k+1)}{(k+3)(k+4)(k+5)}=\frac{1}{6}-\frac{(k+3)^2}{(k+3)(k+4)(k+5)}=\frac{1}{6}-\frac{k+3}{(k+4)(k+5)}$.</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="pdf-page question-card" id="q2">
+        <div class="pdf-page-inner">
+          <div class="card-top">
+            <span class="q-badge">שאלה 2</span>
+            <span class="cat-pill cat-fractions">שברים</span>
+          </div>
+          <div class="question-body">
+            <p>הוכיחו באינדוקציה (או בדרך אחרת) כי לכל $n$ טבעי מתקיים:</p>
+            $$\frac{1}{1\cdot2\cdot3\cdot4}+\frac{1}{2\cdot3\cdot4\cdot5}+\dots+\frac{1}{n(n+1)(n+2)(n+3)}=\frac{1}{18}-\frac{1}{3(n+1)(n+2)(n+3)}$$
+          </div>
+          <div class="pdf-workspace"><span class="workspace-label">מקום לפתרון</span></div>
+          <div class="answer-toggle-wrap">
+            <button type="button" class="toggle-answer-btn" id="btn-ans2" onclick="toggleAnswer('ans2')">הצג סיכום תשובות סופיות</button>
+          </div>
+          <div class="answer-box pdf-answers" id="ans2" style="display: none;">
+            <div class="answer-box-title">סיכום תשובות סופיות</div>
+            <div class="ans-row"><strong>בדיקה ($n=1$):</strong> אגף שמאל $\frac{1}{24}$, אגף ימין $\frac{1}{18}-\frac{1}{72}=\frac{3}{72}=\frac{1}{24}$.</div>
+            <div class="ans-row"><strong>צעד ($k \to k+1$):</strong> מתווסף איבר אחד $\frac{1}{(k+1)(k+2)(k+3)(k+4)}$. שימוש בהנחה נותן $\frac{1}{18}-\frac{(k+4)-3}{3(k+1)(k+2)(k+3)(k+4)}=\frac{1}{18}-\frac{1}{3(k+2)(k+3)(k+4)}$.</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Category 2: חזקות -->
+      <div class="category-banner">
+        <h2>חזקות</h2>
+        <span class="cat-count">שאלות 3–5</span>
+      </div>
+
+      <article class="pdf-page question-card" id="q3">
+        <div class="pdf-page-inner">
+          <div class="card-top">
+            <span class="q-badge">שאלה 3</span>
+            <span class="cat-pill cat-powers">חזקות</span>
+          </div>
+          <div class="question-body">
+            <p>הוכיחו באינדוקציה (או בדרך אחרת) כי לכל $n$ טבעי מתקיים:</p>
+            $$\frac{2}{3}+\frac{6}{9}+\frac{10}{27}+\dots+\frac{4n-2}{3^{n}}=2-\frac{2n+2}{3^{n}}$$
+          </div>
+          <div class="pdf-workspace"><span class="workspace-label">מקום לפתרון</span></div>
+          <div class="answer-toggle-wrap">
+            <button type="button" class="toggle-answer-btn" id="btn-ans3" onclick="toggleAnswer('ans3')">הצג סיכום תשובות סופיות</button>
+          </div>
+          <div class="answer-box pdf-answers" id="ans3" style="display: none;">
+            <div class="answer-box-title">סיכום תשובות סופיות</div>
+            <div class="ans-row"><strong>בדיקה ($n=1$):</strong> אגף שמאל $\frac{2}{3}$, אגף ימין $2-\frac{4}{3}=\frac{2}{3}$.</div>
+            <div class="ans-row"><strong>צעד ($k \to k+1$):</strong> מתווסף איבר אחד $\frac{4k+2}{3^{k+1}}$. מתקבל $2-\frac{3(2k+2)-(4k+2)}{3^{k+1}}=2-\frac{2k+4}{3^{k+1}}=2-\frac{2(k+1)+2}{3^{k+1}}$.</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="pdf-page question-card" id="q4">
+        <div class="pdf-page-inner">
+          <div class="card-top">
+            <span class="q-badge">שאלה 4</span>
+            <span class="cat-pill cat-powers">חזקות</span>
+          </div>
+          <div class="question-body">
+            <p>הוכיחו באינדוקציה (או בדרך אחרת) כי לכל $n$ טבעי מתקיים:</p>
+            $$4+\frac{8}{5}+\frac{12}{25}+\dots+\frac{4n}{5^{n-1}}=\frac{1}{4}\left(25-\frac{4n+5}{5^{n-1}}\right)$$
+          </div>
+          <div class="pdf-workspace"><span class="workspace-label">מקום לפתרון</span></div>
+          <div class="answer-toggle-wrap">
+            <button type="button" class="toggle-answer-btn" id="btn-ans4" onclick="toggleAnswer('ans4')">הצג סיכום תשובות סופיות</button>
+          </div>
+          <div class="answer-box pdf-answers" id="ans4" style="display: none;">
+            <div class="answer-box-title">סיכום תשובות סופיות</div>
+            <div class="ans-row"><strong>בדיקה ($n=1$):</strong> אגף שמאל $4$, אגף ימין $\frac{1}{4}(25-9)=4$.</div>
+            <div class="ans-row"><strong>צעד ($k \to k+1$):</strong> מתווסף איבר אחד $\frac{4(k+1)}{5^{k}}$. מתקבל $\frac{25}{4}-\frac{5(4k+5)-4(4k+4)}{4\cdot5^{k}}=\frac{1}{4}\left(25-\frac{4k+9}{5^{k}}\right)$.</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="pdf-page question-card" id="q5">
+        <div class="pdf-page-inner">
+          <div class="card-top">
+            <span class="q-badge">שאלה 5</span>
+            <span class="cat-pill cat-powers">חזקות</span>
+          </div>
+          <div class="question-body">
+            <p>הוכיחו באינדוקציה (או בדרך אחרת) כי לכל $n$ טבעי מתקיים:</p>
+            $$2+\frac{8}{3}+\frac{26}{9}+\dots+\frac{3^{n}-1}{3^{n-1}}=\frac{3^{n}(2n-1)+1}{2\cdot3^{n-1}}$$
+          </div>
+          <div class="pdf-workspace"><span class="workspace-label">מקום לפתרון</span></div>
+          <div class="answer-toggle-wrap">
+            <button type="button" class="toggle-answer-btn" id="btn-ans5" onclick="toggleAnswer('ans5')">הצג סיכום תשובות סופיות</button>
+          </div>
+          <div class="answer-box pdf-answers" id="ans5" style="display: none;">
+            <div class="answer-box-title">סיכום תשובות סופיות</div>
+            <div class="ans-row"><strong>בדיקה ($n=1$):</strong> אגף שמאל $2$, אגף ימין $\frac{3\cdot1+1}{2}=2$.</div>
+            <div class="ans-row"><strong>צעד ($k \to k+1$):</strong> מתווסף איבר אחד $\frac{3^{k+1}-1}{3^{k}}$. מתקבל $\frac{3^{k+1}(2k-1)+3+2\cdot3^{k+1}-2}{2\cdot3^{k}}=\frac{3^{k+1}(2k+1)+1}{2\cdot3^{k}}$.</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Category 3: סימנים מתחלפים -->
+      <div class="category-banner">
+        <h2>סימנים מתחלפים</h2>
+        <span class="cat-count">שאלות 6–8</span>
+      </div>
+
+      <article class="pdf-page question-card" id="q6">
+        <div class="pdf-page-inner">
+          <div class="card-top">
+            <span class="q-badge">שאלה 6</span>
+            <span class="cat-pill cat-alt">סימנים מתחלפים</span>
+          </div>
+          <div class="question-body">
+            <p>הוכיחו באינדוקציה (או בדרך אחרת) כי לכל $n$ טבעי מתקיים:</p>
+            $$\frac{5}{4}-\frac{11}{28}+\frac{17}{70}-\dots+\frac{(-1)^{n-1}(6n-1)}{(3n-2)(3n+1)}=1+\frac{(-1)^{n+1}}{3n+1}$$
+          </div>
+          <div class="pdf-workspace"><span class="workspace-label">מקום לפתרון</span></div>
+          <div class="answer-toggle-wrap">
+            <button type="button" class="toggle-answer-btn" id="btn-ans6" onclick="toggleAnswer('ans6')">הצג סיכום תשובות סופיות</button>
+          </div>
+          <div class="answer-box pdf-answers" id="ans6" style="display: none;">
+            <div class="answer-box-title">סיכום תשובות סופיות</div>
+            <div class="ans-row"><strong>בדיקה ($n=1$):</strong> אגף שמאל $\frac{5}{4}$, אגף ימין $1+\frac{1}{4}=\frac{5}{4}$.</div>
+            <div class="ans-row"><strong>צעד ($k \to k+1$):</strong> מתווסף איבר אחד $\frac{(-1)^{k}(6k+5)}{(3k+1)(3k+4)}$. מתקבל $1+(-1)^{k}\frac{-(3k+4)+6k+5}{(3k+1)(3k+4)}=1+\frac{(-1)^{k+2}}{3k+4}$.</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="pdf-page question-card" id="q7">
+        <div class="pdf-page-inner">
+          <div class="card-top">
+            <span class="q-badge">שאלה 7</span>
+            <span class="cat-pill cat-alt">סימנים מתחלפים</span>
+          </div>
+          <div class="question-body">
+            <p>הוכיחו באינדוקציה (או בדרך אחרת) כי לכל $n$ טבעי מתקיים:</p>
+            $$1\cdot2-2\cdot6+\dots+2n(-3)^{n-1}=-\frac{1}{8}\left[(-3)^{n}(4n+1)-1\right]$$
+          </div>
+          <div class="pdf-workspace"><span class="workspace-label">מקום לפתרון</span></div>
+          <div class="answer-toggle-wrap">
+            <button type="button" class="toggle-answer-btn" id="btn-ans7" onclick="toggleAnswer('ans7')">הצג סיכום תשובות סופיות</button>
+          </div>
+          <div class="answer-box pdf-answers" id="ans7" style="display: none;">
+            <div class="answer-box-title">סיכום תשובות סופיות</div>
+            <div class="ans-row"><strong>בדיקה ($n=1$):</strong> אגף שמאל $2$, אגף ימין $-\frac{1}{8}[(-3)\cdot5-1]=2$.</div>
+            <div class="ans-row"><strong>צעד ($k \to k+1$):</strong> מתווסף איבר אחד $2(k+1)(-3)^{k}$. מתקבל $-\frac{1}{8}\left[(-3)^{k}(4k+1-16k-16)-1\right]=-\frac{1}{8}\left[(-3)^{k+1}(4k+5)-1\right]$.</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="pdf-page question-card" id="q8">
+        <div class="pdf-page-inner">
+          <div class="card-top">
+            <span class="q-badge">שאלה 8</span>
+            <span class="cat-pill cat-alt">סימנים מתחלפים</span>
+          </div>
+          <div class="question-body">
+            <p>הוכח באינדוקציה (או בדרך אחרת) שלכל $n$ טבעי <strong style="text-decoration: underline;">זוגי</strong> מתקיים:</p>
+            $$\frac{4}{1\cdot3}-\frac{8}{3\cdot5}+\frac{12}{5\cdot7}-\frac{16}{7\cdot9}+\dots+\frac{(-1)^{\frac{n}{2}-1}2n}{(n-1)(n+1)}=1+\frac{(-1)^{\frac{n}{2}+1}}{n+1}$$
+          </div>
+          <div class="pdf-workspace"><span class="workspace-label">מקום לפתרון</span></div>
+          <div class="answer-toggle-wrap">
+            <button type="button" class="toggle-answer-btn" id="btn-ans8" onclick="toggleAnswer('ans8')">הצג סיכום תשובות סופיות</button>
+          </div>
+          <div class="answer-box pdf-answers" id="ans8" style="display: none;">
+            <div class="answer-box-title">סיכום תשובות סופיות</div>
+            <div class="ans-row"><strong>בדיקה ($n=2$):</strong> אגף שמאל $\frac{4}{3}$, אגף ימין $1+\frac{(-1)^2}{3}=\frac{4}{3}$.</div>
+            <div class="ans-row"><strong>צעד ($k \to k+2$, $k$ טבעי זוגי):</strong> מתווסף איבר אחד $\frac{(-1)^{\frac{k}{2}}\cdot2(k+2)}{(k+1)(k+3)}$. מתקבל $1+(-1)^{\frac{k}{2}}\frac{-(k+3)+2k+4}{(k+1)(k+3)}=1+\frac{(-1)^{\frac{k+2}{2}+1}}{k+3}$.</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Category 4: עם סעיף ב' -->
+      <div class="category-banner">
+        <h2>עם סעיף ב׳</h2>
+        <span class="cat-count">שאלות 9–15</span>
+      </div>
+
+      <article class="pdf-page question-card" id="q9">
+        <div class="pdf-page-inner">
+          <div class="card-top">
+            <span class="q-badge">שאלה 9</span>
+            <span class="cat-pill cat-partb">עם סעיף ב׳</span>
+          </div>
+          <div class="question-body">
+            <div class="sub-part">
+              <p><strong>א. (1)</strong> הוכיחו באינדוקציה מתמטית (או בדרך אחרת) כי השוויון שלפניכם מתקיים בעבור כל $n$ טבעי:</p>
+              $$\frac{2}{4\cdot5}+\frac{2}{5\cdot6}+\frac{2}{6\cdot7}+\dots+\frac{2}{(n+3)(n+4)}=\frac{n}{2(n+4)}$$
+            </div>
+            <div class="sub-part">
+              <p><strong>(2)</strong> חשבו את הערך של הביטוי:</p>
+              $$\frac{2}{6\cdot7}+\frac{2}{7\cdot8}+\frac{2}{8\cdot9}+\dots+\frac{2}{53\cdot54}$$
+            </div>
+          </div>
+          <div class="pdf-workspace"><span class="workspace-label">מקום לפתרון</span></div>
+          <div class="answer-toggle-wrap">
+            <button type="button" class="toggle-answer-btn" id="btn-ans9" onclick="toggleAnswer('ans9')">הצג סיכום תשובות סופיות</button>
+          </div>
+          <div class="answer-box pdf-answers" id="ans9" style="display: none;">
+            <div class="answer-box-title">סיכום תשובות סופיות</div>
+            <div class="ans-row"><strong>סעיף א'(1):</strong> הוכחה באינדוקציה — בבדיקה $n=1$ שני האגפים $\frac{1}{10}$. בצעד מתווסף $\frac{2}{(k+4)(k+5)}$ ומקבלים $\frac{k^2+5k+4}{2(k+4)(k+5)}=\frac{k+1}{2(k+5)}$.</div>
+            <div class="ans-row"><strong>סעיף א'(2):</strong> $S_{50}-S_{2}=\frac{50}{2\cdot54}-\frac{2}{2\cdot6}=\frac{25}{54}-\frac{1}{6}=\frac{16}{54}=\frac{8}{27}$.</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="pdf-page question-card" id="q10">
+        <div class="pdf-page-inner">
+          <div class="card-top">
+            <span class="q-badge">שאלה 10</span>
+            <span class="cat-pill cat-partb">עם סעיף ב׳</span>
+          </div>
+          <div class="question-body">
+            <div class="sub-part">
+              <p><strong>א.</strong> הוכח באינדוקציה, או בדרך אחרת, שלכל $n$ טבעי מתקיים:</p>
+              $$\frac{2}{1\cdot2}+\frac{2}{2\cdot3}+\dots+\frac{2}{n(n+1)}=2-\frac{2}{n+1}$$
+            </div>
+            <div class="sub-part">
+              <p><strong>ב.</strong> $S_n$ הוא סכום $n$ האיברים הראשונים של הטור שבסעיף א'. חשב את $n$ אם נתון: $S_{n+1}-S_n=\frac{1}{78}$.</p>
+            </div>
+          </div>
+          <div class="pdf-workspace"><span class="workspace-label">מקום לפתרון</span></div>
+          <div class="answer-toggle-wrap">
+            <button type="button" class="toggle-answer-btn" id="btn-ans10" onclick="toggleAnswer('ans10')">הצג סיכום תשובות סופיות</button>
+          </div>
+          <div class="answer-box pdf-answers" id="ans10" style="display: none;">
+            <div class="answer-box-title">סיכום תשובות סופיות</div>
+            <div class="ans-row"><strong>סעיף א':</strong> הוכחה באינדוקציה — בבדיקה $n=1$ שני האגפים $1$. בצעד מתווסף $\frac{2}{(k+1)(k+2)}$ ומקבלים $2-\frac{2}{k+2}$.</div>
+            <div class="ans-row"><strong>סעיף ב':</strong> $S_{n+1}-S_n=\frac{2}{(n+1)(n+2)}=\frac{1}{78} \implies (n+1)(n+2)=156=12\cdot13 \implies n=11$.</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="pdf-page question-card" id="q11">
+        <div class="pdf-page-inner">
+          <div class="card-top">
+            <span class="q-badge">שאלה 11</span>
+            <span class="cat-pill cat-partb">עם סעיף ב׳</span>
+          </div>
+          <div class="question-body">
+            <div class="sub-part">
+              <p><strong>(1)</strong> הוכיחו באינדוקציה או בכל דרך אחרת כי לכל $n$ טבעי מתקיים:</p>
+              $$\frac{3}{2}+\frac{5}{4}+\frac{9}{8}+\dots+\frac{2^{n}+1}{2^{n}}=n+1-\frac{1}{2^{n}}$$
+            </div>
+            <div class="sub-part">
+              <p><strong>(2)</strong> חשבו את הסכום:</p>
+              $$\frac{9}{8}+\frac{17}{16}+\frac{33}{32}+\dots+\frac{1025}{1024}$$
+            </div>
+          </div>
+          <div class="pdf-workspace"><span class="workspace-label">מקום לפתרון</span></div>
+          <div class="answer-toggle-wrap">
+            <button type="button" class="toggle-answer-btn" id="btn-ans11" onclick="toggleAnswer('ans11')">הצג סיכום תשובות סופיות</button>
+          </div>
+          <div class="answer-box pdf-answers" id="ans11" style="display: none;">
+            <div class="answer-box-title">סיכום תשובות סופיות</div>
+            <div class="ans-row"><strong>סעיף (1):</strong> הוכחה באינדוקציה — בבדיקה $n=1$ שני האגפים $\frac{3}{2}$. בצעד מתווסף $1+\frac{1}{2^{k+1}}$ ומקבלים $k+2-\frac{1}{2^{k+1}}$.</div>
+            <div class="ans-row"><strong>סעיף (2):</strong> $S_{10}-S_{2}=\left(11-\frac{1}{1024}\right)-\left(3-\frac{1}{4}\right)=8+\frac{255}{1024}=8\frac{255}{1024}=\frac{8447}{1024}$.</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="pdf-page question-card" id="q12">
+        <div class="pdf-page-inner">
+          <div class="card-top">
+            <span class="q-badge">שאלה 12</span>
+            <span class="cat-pill cat-partb">עם סעיף ב׳</span>
+          </div>
+          <div class="question-body">
+            <p>בחוברת לימוד מופיע התרגיל הבא:</p>
+            $$2+5\cdot3+8\cdot3^{2}+11\cdot3^{3}+\dots+(3n-1)\cdot3^{n-1}=\frac{(6n-5)\cdot3^{n}+\square}{4}$$
+            <p>אחד המספרים באגף ימין של התרגיל נמחק.</p>
+            <div class="sub-part"><strong>(1)</strong> מצאו את המספר שנמחק.</div>
+            <div class="sub-part"><strong>(2)</strong> הציבו את המספר שמצאתם והוכיחו באינדוקציה או בדרך אחרת כי השוויון מתקיים לכל $n$ טבעי.</div>
+          </div>
+          <div class="pdf-workspace"><span class="workspace-label">מקום לפתרון</span></div>
+          <div class="answer-toggle-wrap">
+            <button type="button" class="toggle-answer-btn" id="btn-ans12" onclick="toggleAnswer('ans12')">הצג סיכום תשובות סופיות</button>
+          </div>
+          <div class="answer-box pdf-answers" id="ans12" style="display: none;">
+            <div class="answer-box-title">סיכום תשובות סופיות</div>
+            <div class="ans-row"><strong>סעיף (1):</strong> מהצבת $n=1$ מקבלים $\frac{3+\square}{4}=2 \implies \square=5$.</div>
+            <div class="ans-row"><strong>סעיף (2):</strong> הוכחה באינדוקציה עבור $5$ — בצעד מתווסף $(3k+2)\cdot3^{k}$ ומקבלים $\frac{3^{k}(18k+3)+5}{4}=\frac{(6(k+1)-5)\cdot3^{k+1}+5}{4}$.</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="pdf-page question-card" id="q13">
+        <div class="pdf-page-inner">
+          <div class="card-top">
+            <span class="q-badge">שאלה 13</span>
+            <span class="cat-pill cat-partb">עם סעיף ב׳</span>
+          </div>
+          <div class="question-body">
+            <div class="sub-part">
+              <p><strong>א.</strong> הוכח באינדוקציה (או בדרך אחרת) שלכל $n$ טבעי מתקיים:</p>
+              $$\frac{1}{3}+\frac{1}{8}+\frac{1}{15}+\dots+\frac{1}{n(n+2)}=\frac{1}{2}\left(\frac{3}{2}-\frac{1}{n+1}-\frac{1}{n+2}\right)$$
+            </div>
+            <div class="sub-part">
+              <p><strong>ב.</strong> מצא את האיבר האחרון בטור שמשמאל אם נתון שסכומו הוא $\frac{29}{45}$.</p>
+            </div>
+          </div>
+          <div class="pdf-workspace"><span class="workspace-label">מקום לפתרון</span></div>
+          <div class="answer-toggle-wrap">
+            <button type="button" class="toggle-answer-btn" id="btn-ans13" onclick="toggleAnswer('ans13')">הצג סיכום תשובות סופיות</button>
+          </div>
+          <div class="answer-box pdf-answers" id="ans13" style="display: none;">
+            <div class="answer-box-title">סיכום תשובות סופיות</div>
+            <div class="ans-row"><strong>סעיף א':</strong> הוכחה באינדוקציה — בבדיקה $n=1$ שני האגפים $\frac{1}{3}$. בצעד מתווסף $\frac{1}{(k+1)(k+3)}$ ומקבלים $\frac{1}{2}\left(\frac{3}{2}-\frac{1}{k+2}-\frac{1}{k+3}\right)$.</div>
+            <div class="ans-row"><strong>סעיף ב':</strong> משוואה $\frac{1}{n+1}+\frac{1}{n+2}=\frac{19}{90} \implies n=8$. האיבר האחרון הוא $\frac{1}{8\cdot10}=\frac{1}{80}$.</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="pdf-page question-card" id="q14">
+        <div class="pdf-page-inner">
+          <div class="card-top">
+            <span class="q-badge">שאלה 14</span>
+            <span class="cat-pill cat-partb">עם סעיף ב׳</span>
+          </div>
+          <div class="question-body">
+            <p>לפניכם טענה: לכל $n$ טבעי מתקיים:</p>
+            $$\frac{1}{2}+\frac{1}{6}+\frac{1}{12}+\dots+\frac{1}{n(n+1)}=\frac{nb}{n+a}$$
+            <p>כאשר $a$ ו-$b$ פרמטרים.</p>
+            <div class="sub-part"><strong>(1)</strong> מצאו את הערכים של $a$ ו-$b$ כך שהטענה תהיה נכונה.</div>
+            <div class="sub-part"><strong>(2)</strong> הוכיחו את הטענה באינדוקציה מתמטית.</div>
+          </div>
+          <div class="pdf-workspace"><span class="workspace-label">מקום לפתרון</span></div>
+          <div class="answer-toggle-wrap">
+            <button type="button" class="toggle-answer-btn" id="btn-ans14" onclick="toggleAnswer('ans14')">הצג סיכום תשובות סופיות</button>
+          </div>
+          <div class="answer-box pdf-answers" id="ans14" style="display: none;">
+            <div class="answer-box-title">סיכום תשובות סופיות</div>
+            <div class="ans-row"><strong>סעיף (1):</strong> מהצבת $n=1$ ו-$n=2$ מקבלים $a=1,\; b=1$.</div>
+            <div class="ans-row"><strong>סעיף (2):</strong> הוכחה באינדוקציה של $\frac{1}{2}+\frac{1}{6}+\dots+\frac{1}{n(n+1)}=\frac{n}{n+1}$ (בצעד מתווסף $\frac{1}{(k+1)(k+2)}$ ומקבלים $\frac{k+1}{k+2}$).</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="pdf-page question-card" id="q15">
+        <div class="pdf-page-inner">
+          <div class="card-top">
+            <span class="q-badge">שאלה 15</span>
+            <span class="cat-pill cat-partb">עם סעיף ב׳</span>
+          </div>
+          <div class="question-body">
+            <p>מצא איזו מהנוסחאות:</p>
+            $$(1)\;\frac{3n+1}{n+19} \qquad (2)\;\frac{3n}{n^{2}+14} \qquad (3)\;\frac{3n}{3n+12}$$
+            <p>מייצגת את סכום $n$ האיברים הראשונים של הטור:</p>
+            $$\frac{4}{4\cdot5}+\frac{4}{5\cdot6}+\frac{4}{6\cdot7}+\frac{4}{7\cdot8}+\dots$$
+            <p>והוכח זאת באינדוקציה או בדרך אחרת. (המכנה של כל איבר הוא מכפלה של שני איברים של שתי סדרות חשבוניות).</p>
+          </div>
+          <div class="pdf-workspace"><span class="workspace-label">מקום לפתרון</span></div>
+          <div class="answer-toggle-wrap">
+            <button type="button" class="toggle-answer-btn" id="btn-ans15" onclick="toggleAnswer('ans15')">הצג סיכום תשובות סופיות</button>
+          </div>
+          <div class="answer-box pdf-answers" id="ans15" style="display: none;">
+            <div class="answer-box-title">סיכום תשובות סופיות</div>
+            <div class="ans-row"><strong>בדיקת $n=3$:</strong> $S_{3}=\frac{1}{5}+\frac{2}{15}+\frac{2}{21}=\frac{3}{7}$. רק נוסחה (3) נותנת $\frac{9}{21}=\frac{3}{7}$.</div>
+            <div class="ans-row"><strong>הנוסחה המתאימה:</strong> <strong>(3)</strong> $\frac{3n}{3n+12}=\frac{n}{n+4}$ (איבר כללי $\frac{4}{(n+3)(n+4)}$, מוכחת באינדוקציה).</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Category 5: בגרות -->
+      <div class="category-banner">
+        <h2>בגרות</h2>
+        <span class="cat-count">שאלה 16</span>
+      </div>
+
+      <article class="pdf-page question-card" id="q16">
+        <div class="pdf-page-inner">
+          <div class="card-top">
+            <span class="q-badge">שאלה 16</span>
+            <span class="cat-pill cat-bagrut">בגרות</span>
+          </div>
+          <div class="question-body">
+            <p>נתונה סדרה המוגדרת לפי כלל הנסיגה:</p>
+            $$\begin{cases} a_{1}=2 \\ a_{n+1}=a_{n}+3 \end{cases}$$
+            <p>ונתונה סדרה המוגדרת לפי כלל הנסיגה:</p>
+            $$\begin{cases} b_{1}=5 \\ b_{n+1}=b_{n}+3 \end{cases}$$
+            <div class="sub-part">
+              <p><strong>א.</strong> הוכח באינדוקציה או בדרך אחרת כי לכל $n$ טבעי מתקיים:</p>
+              $$\frac{1}{a_{1}\cdot b_{1}}+\frac{1}{a_{2}\cdot b_{2}}+\frac{1}{a_{3}\cdot b_{3}}+\dots+\frac{1}{a_{n}\cdot b_{n}}=\frac{n}{2(3n+2)}$$
+            </div>
+            <div class="sub-part">
+              <p><strong>ב.</strong> הראה כי הסכום:</p>
+              $$\frac{1}{a_{n+1}\cdot b_{n+1}}+\frac{1}{a_{n+2}\cdot b_{n+2}}+\frac{1}{a_{n+3}\cdot b_{n+3}}+\dots+\frac{1}{a_{2n}\cdot b_{2n}}$$
+              <p>שווה ל- $\frac{n}{a_{n+1}\cdot a_{2n+1}}$.</p>
+            </div>
+          </div>
+          <div class="pdf-workspace"><span class="workspace-label">מקום לפתרון</span></div>
+          <div class="answer-toggle-wrap">
+            <button type="button" class="toggle-answer-btn" id="btn-ans16" onclick="toggleAnswer('ans16')">הצג סיכום תשובות סופיות</button>
+          </div>
+          <div class="answer-box pdf-answers" id="ans16" style="display: none;">
+            <div class="answer-box-title">סיכום תשובות סופיות</div>
+            <div class="ans-row"><strong>סעיף א':</strong> מתקיים $a_n=3n-1,\; b_n=3n+2$. בבדיקה $n=1$ שני האגפים $\frac{1}{10}$. בצעד מתווסף $\frac{1}{(3k+2)(3k+5)}$ ומקבלים $\frac{3k^2+5k+2}{2(3k+2)(3k+5)}=\frac{k+1}{2(3k+5)}$.</div>
+            <div class="ans-row"><strong>סעיף ב':</strong> $S_{2n}-S_n=\frac{2n}{2(6n+2)}-\frac{n}{2(3n+2)}=\frac{n}{2(3n+1)(3n+2)}$. מאחר ש-$a_{n+1}=3n+2$ ו-$a_{2n+1}=6n+2=2(3n+1)$, מקבלים $\frac{n}{a_{n+1}\cdot a_{2n+1}}$.</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Category 6: בר אילן -->
+      <div class="category-banner">
+        <h2>בר אילן</h2>
+        <span class="cat-count">שאלות 17–19</span>
+      </div>
+
+      <article class="pdf-page question-card" id="q17">
+        <div class="pdf-page-inner">
+          <div class="card-top">
+            <span class="q-badge">שאלה 17</span>
+            <span class="cat-pill cat-barilan">בר אילן</span>
+          </div>
+          <div class="question-body">
+            <div class="sub-part">
+              <p><strong>א. (1)</strong> הוכיחו באינדוקציה או בדרך אחרת כי לכל $n$ טבעי מתקיים:</p>
+              $$1\cdot4+2\cdot5+3\cdot6+4\cdot7+\dots+n(n+3)=\frac{n(n+1)(n+5)}{3}$$
+            </div>
+            <div class="sub-part">
+              <p><strong>(2)</strong> מצאו את $n$ עבורו מתקיים:</p>
+              $$3\cdot6+4\cdot7+\dots+n(n+3)+(n+1)(n+4)=\frac{1}{3}n^{3}+502$$
+            </div>
+          </div>
+          <div class="pdf-workspace"><span class="workspace-label">מקום לפתרון</span></div>
+          <div class="answer-toggle-wrap">
+            <button type="button" class="toggle-answer-btn" id="btn-ans17" onclick="toggleAnswer('ans17')">הצג סיכום תשובות סופיות</button>
+          </div>
+          <div class="answer-box pdf-answers" id="ans17" style="display: none;">
+            <div class="answer-box-title">סיכום תשובות סופיות</div>
+            <div class="ans-row"><strong>סעיף א'(1):</strong> בבדיקה $n=1$ שני האגפים $4$. בצעד מתווסף $(k+1)(k+4)$ ומקבלים $\frac{(k+1)(k+2)(k+6)}{3}$.</div>
+            <div class="ans-row"><strong>סעיף א'(2):</strong> $S_{n+1}-(1\cdot4+2\cdot5)=\frac{1}{3}n^3+502 \implies 9n^2+20n-1536=0 \implies n=12$.</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="pdf-page question-card" id="q18">
+        <div class="pdf-page-inner">
+          <div class="card-top">
+            <span class="q-badge">שאלה 18</span>
+            <span class="cat-pill cat-barilan">בר אילן</span>
+          </div>
+          <div class="question-body">
+            <div class="sub-part">
+              <p><strong>א. (1)</strong> הוכיחו באינדוקציה או בכל דרך אחרת כי לכל $n$ טבעי מתקיים:</p>
+              $$\frac{1}{4\cdot5}+\frac{1}{5\cdot6}+\frac{1}{6\cdot7}+\dots+\frac{1}{(n+3)(n+4)}=\frac{n}{4(n+4)}$$
+            </div>
+            <div class="sub-part">
+              <p><strong>(2)</strong> מצאו $x$ ו-$y$ טבעיים ($x \lt y$) המקיימים את המשוואה:</p>
+              $$\frac{1}{10}+\frac{1}{15}+\frac{1}{x}+\frac{1}{y}=\frac{1}{4}$$
+              <p class="instruction-below">הציגו דרך פתרון.</p>
+            </div>
+          </div>
+          <div class="pdf-workspace"><span class="workspace-label">מקום לפתרון</span></div>
+          <div class="answer-toggle-wrap">
+            <button type="button" class="toggle-answer-btn" id="btn-ans18" onclick="toggleAnswer('ans18')">הצג סיכום תשובות סופיות</button>
+          </div>
+          <div class="answer-box pdf-answers" id="ans18" style="display: none;">
+            <div class="answer-box-title">סיכום תשובות סופיות</div>
+            <div class="ans-row"><strong>סעיף א'(1):</strong> בבדיקה $n=1$ שני האגפים $\frac{1}{20}$. בצעד מתווסף $\frac{1}{(k+4)(k+5)}$ ומקבלים $\frac{k+1}{4(k+5)}$.</div>
+            <div class="ans-row"><strong>סעיף א'(2):</strong> מאחר ש-$\frac{1}{4}-\frac{1}{10}-\frac{1}{15}=\frac{1}{12}$, ומהצבת $n=2$ בסעיף א'(1) מתקבל $\frac{1}{20}+\frac{1}{30}=\frac{1}{12}$, הפתרון הישיר הוא $x=20,\; y=30$. (קיימים פתרונות טבעיים נוספים המקיימים $\frac{1}{x}+\frac{1}{y}=\frac{1}{12}$ עם $x \lt y$: $(13,156),\,(14,84),\,(15,60),\,(16,48),\,(18,36),\,(21,28)$.)</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="pdf-page question-card" id="q19">
+        <div class="pdf-page-inner">
+          <div class="card-top">
+            <span class="q-badge">שאלה 19</span>
+            <span class="cat-pill cat-barilan">בר אילן</span>
+          </div>
+          <div class="question-body">
+            <div class="sub-part">
+              <p><strong>א. (1)</strong> הוכיחו באינדוקציה או בכל דרך אחרת כי לכל $n$ טבעי <strong style="text-decoration: underline;">זוגי</strong> מתקיים:</p>
+              $$\frac{4}{1\cdot3}-\frac{8}{3\cdot5}+\frac{12}{5\cdot7}-\frac{16}{7\cdot9}+\dots+\frac{(-1)^{0.5n-1}\cdot2n}{(n-1)(n+1)}=1+\frac{(-1)^{0.5n+1}}{n+1}$$
+            </div>
+            <div class="sub-part">
+              <p><strong>(2)</strong> מצאו את הסכום:</p>
+              $$-\frac{20}{99}+\frac{24}{143}-\dots-\frac{100}{2499}$$
+            </div>
+          </div>
+          <div class="pdf-workspace"><span class="workspace-label">מקום לפתרון</span></div>
+          <div class="answer-toggle-wrap">
+            <button type="button" class="toggle-answer-btn" id="btn-ans19" onclick="toggleAnswer('ans19')">הצג סיכום תשובות סופיות</button>
+          </div>
+          <div class="answer-box pdf-answers" id="ans19" style="display: none;">
+            <div class="answer-box-title">סיכום תשובות סופיות</div>
+            <div class="ans-row"><strong>סעיף א'(1):</strong> בבדיקה $n=2$ שני האגפים $\frac{4}{3}$. בצעד ($k \to k+2$) מתווסף איבר אחד $\frac{(-1)^{0.5k}\cdot2(k+2)}{(k+1)(k+3)}$ ומקבלים $1+\frac{(-1)^{0.5(k+2)+1}}{k+3}$.</div>
+            <div class="ans-row"><strong>סעיף א'(2):</strong> כל הסימנים הפוכים לטור שבסעיף א'(1) עבור $n=10$ עד $n=50$, לכן הסכום הוא $-(S_{50}-S_{8})=-\left(\frac{52}{51}-\frac{8}{9}\right)=-\frac{20}{153}$.</div>
+          </div>
+        </div>
+      </article>
+
+    </main>
+  </div>
+
+  <footer class="app-footer">
+    אינדוקציה מתמטית — שאלון 571 | כל השאלות בדף נבדקו: צעד האינדוקציה מוסיף איבר אחד בלבד.
+  </footer>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script>
+    var mathRendered = false;
+
+    function renderAllMath() {
+      if (mathRendered || typeof window.renderMathInElement !== 'function') {
+        return;
+      }
+      mathRendered = true;
+      window.renderMathInElement(document.body, {
+        delimiters: [
+          { left: '$$', right: '$$', display: true },
+          { left: '$', right: '$', display: false },
+          { left: '\\[', right: '\\]', display: true },
+          { left: '\\(', right: '\\)', display: false }
+        ],
+        throwOnError: false
+      });
+    }
+
+    function updateHeaderHeight() {
+      var header = document.querySelector('.app-header');
+      if (header && window.innerWidth >= 769) {
+        document.documentElement.style.setProperty('--header-height', header.offsetHeight + 'px');
+      }
+    }
+
+    function updateGlobalToggleLabel() {
+      var boxes = document.querySelectorAll('.answer-box');
+      var allOpen = true;
+      for (var i = 0; i < boxes.length; i++) {
+        if (boxes[i].style.display === 'none' || window.getComputedStyle(boxes[i]).display === 'none') {
+          allOpen = false;
+          break;
+        }
+      }
+      var globalBtn = document.getElementById('toggleAllBtn');
+      if (globalBtn) {
+        globalBtn.textContent = allOpen ? 'הסתר את כל התשובות' : 'הצג את כל התשובות';
+      }
+    }
+
+    function toggleAnswer(id) {
+      var box = document.getElementById(id);
+      var btn = document.getElementById('btn-' + id);
+      if (!box) return;
+      var isHidden = (box.style.display === 'none' || box.style.display === '');
+      if (isHidden) {
+        box.style.display = 'block';
+        if (btn) btn.textContent = 'הסתר סיכום תשובות סופיות';
+      } else {
+        box.style.display = 'none';
+        if (btn) btn.textContent = 'הצג סיכום תשובות סופיות';
+      }
+      updateGlobalToggleLabel();
+    }
+
+    function toggleAllAnswers() {
+      var boxes = document.querySelectorAll('.answer-box');
+      var globalBtn = document.getElementById('toggleAllBtn');
+      var shouldOpen = globalBtn ? (globalBtn.textContent.indexOf('הצג') !== -1) : true;
+
+      for (var i = 0; i < boxes.length; i++) {
+        var box = boxes[i];
+        var btn = document.getElementById('btn-' + box.id);
+        if (shouldOpen) {
+          box.style.display = 'block';
+          if (btn) btn.textContent = 'הסתר סיכום תשובות סופיות';
+        } else {
+          box.style.display = 'none';
+          if (btn) btn.textContent = 'הצג סיכום תשובות סופיות';
+        }
+      }
+      if (globalBtn) {
+        globalBtn.textContent = shouldOpen ? 'הסתר את כל התשובות' : 'הצג את כל התשובות';
+      }
+    }
+
+    function toggleMethodAccordion() {
+      var btn = document.getElementById('methodAccordionBtn');
+      var panel = document.getElementById('methodAccordionPanel');
+      if (!btn || !panel) return;
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.style.display = expanded ? 'none' : 'block';
+    }
+
+    function fitEquationsForPrint() {
+      var probe = document.createElement('div');
+      probe.style.position = 'fixed';
+      probe.style.top = '-9999px';
+      probe.style.left = '0';
+      probe.style.width = '190mm';
+      probe.style.visibility = 'hidden';
+      probe.style.pointerEvents = 'none';
+      document.body.appendChild(probe);
+      var printableWidthPx = probe.getBoundingClientRect().width;
+      document.body.removeChild(probe);
+
+      var katexNodes = document.querySelectorAll('.katex-display > .katex');
+      for (var i = 0; i < katexNodes.length; i++) {
+        var katexEl = katexNodes[i];
+        katexEl.style.fontSize = '';
+
+        var answerBox = katexEl.closest('.answer-box');
+        var wasHidden = false;
+        var prevDisplay = '';
+        var prevVis = '';
+        var prevPos = '';
+
+        if (answerBox && window.getComputedStyle(answerBox).display === 'none') {
+          wasHidden = true;
+          prevDisplay = answerBox.style.display;
+          prevVis = answerBox.style.visibility;
+          prevPos = answerBox.style.position;
+          answerBox.style.display = 'block';
+          answerBox.style.visibility = 'hidden';
+          answerBox.style.position = 'absolute';
+        }
+
+        var eqWidth = katexEl.getBoundingClientRect().width;
+
+        if (wasHidden && answerBox) {
+          answerBox.style.display = prevDisplay;
+          answerBox.style.visibility = prevVis;
+          answerBox.style.position = prevPos;
+        }
+
+        var availWidth = answerBox ? (printableWidthPx - 26) : (printableWidthPx - 12);
+        if (eqWidth > availWidth - 2 && eqWidth > 0) {
+          var scale = Math.max(0.65, (availWidth - 2) / eqWidth);
+          katexEl.style.fontSize = (scale * 100).toFixed(2) + '%';
+        }
+      }
+    }
+
+    function restoreEquationsAfterPrint() {
+      var katexNodes = document.querySelectorAll('.katex-display > .katex');
+      for (var i = 0; i < katexNodes.length; i++) {
+        katexNodes[i].style.fontSize = '';
+      }
+      document.body.classList.remove('print-questions-only');
+    }
+
+    function printWithSolutions() {
+      document.body.classList.remove('print-questions-only');
+      fitEquationsForPrint();
+      window.print();
+    }
+
+    function printQuestionsOnly() {
+      document.body.classList.add('print-questions-only');
+      fitEquationsForPrint();
+      window.print();
+    }
+
+    document.addEventListener('DOMContentLoaded', function () {
+      updateHeaderHeight();
+      renderAllMath();
+    });
+
+    window.addEventListener('load', function () {
+      updateHeaderHeight();
+      renderAllMath();
+    });
+
+    window.addEventListener('resize', updateHeaderHeight);
+    window.addEventListener('beforeprint', fitEquationsForPrint);
+    window.addEventListener('afterprint', restoreEquationsAfterPrint);
+    window.onafterprint = restoreEquationsAfterPrint;
+  </script>
+</body>
+</html>

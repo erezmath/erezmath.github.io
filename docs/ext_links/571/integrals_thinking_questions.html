@@ -1,0 +1,2810 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>תרגול סעיפי חשיבה באינטגרלים – שאלון 571</title>
+
+  <!-- Google Fonts: Heebo & Rubik -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800&family=Rubik:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- KaTeX CSS & JS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --text-main: #1e293b;
+      --text-muted: #475569;
+      --border-soft: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --indigo-50: #eef2ff;
+      --indigo-100: #e0e7ff;
+      --indigo-600: #4f46e5;
+      --indigo-700: #4338ca;
+      --indigo-900: #312e81;
+      --teal-50: #f0fdfa;
+      --teal-100: #ccfbf1;
+      --teal-600: #0d9488;
+      --teal-700: #0f766e;
+      --violet-50: #f5f3ff;
+      --violet-100: #ede9fe;
+      --violet-600: #7c3aed;
+      --violet-700: #6d28d9;
+      --amber-50: #fffbeb;
+      --amber-200: #fde68a;
+      --amber-700: #b45309;
+      --amber-900: #78350f;
+      --header-height: 118px;
+      --radius-lg: 16px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+      --shadow-card: 0 4px 18px -4px rgba(15, 23, 42, 0.07), 0 1px 4px rgba(15, 23, 42, 0.04);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Heebo', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Math LTR isolation inside RTL Hebrew */
+    .katex,
+    .math-ltr {
+      direction: ltr;
+      unicode-bidi: isolate;
+    }
+
+    .katex-display {
+      direction: ltr;
+      unicode-bidi: isolate;
+      overflow-x: auto;
+      overflow-y: hidden;
+      margin: 0.65rem 0;
+      padding: 0.2rem 0;
+    }
+
+    /* =========================================
+       MAIN HEADER & QUICK NAV (DIRECT SIBLINGS)
+       ========================================= */
+    .main-header {
+      background: linear-gradient(135deg, #1e1b4b 0%, #312e81 55%, #3730a3 100%);
+      color: #ffffff;
+      padding: 1rem 1.25rem;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.16);
+    }
+
+    .header-inner {
+      max-width: 1060px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .header-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .main-header h1 {
+      margin: 0;
+      font-family: 'Rubik', 'Heebo', sans-serif;
+      font-size: 1.4rem;
+      font-weight: 700;
+      line-height: 1.25;
+    }
+
+    .header-subtitle {
+      margin: 0.25rem 0 0;
+      font-size: 0.9rem;
+      color: #c7d2fe;
+      font-weight: 500;
+    }
+
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      padding: 0.5rem 0.9rem;
+      border-radius: var(--radius-sm);
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 0.18s ease;
+      white-space: nowrap;
+    }
+
+    .btn-glass {
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      border-color: rgba(255, 255, 255, 0.28);
+    }
+
+    .btn-glass:hover {
+      background: rgba(255, 255, 255, 0.24);
+    }
+
+    .btn-white {
+      background: #ffffff;
+      color: var(--indigo-900);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+    }
+
+    .btn-white:hover {
+      background: #eef2ff;
+    }
+
+    .btn-emerald {
+      background: #10b981;
+      color: #ffffff;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.14);
+    }
+
+    .btn-emerald:hover {
+      background: #059669;
+    }
+
+    /* Quick Nav */
+    .quick-nav {
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-soft);
+      padding: 0.55rem 1.25rem;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    }
+
+    .quick-nav-inner {
+      max-width: 1060px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      flex-wrap: wrap;
+    }
+
+    .quick-nav-label {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-left: 0.25rem;
+      flex-shrink: 0;
+    }
+
+    .nav-topic-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.24rem 0.62rem;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-decoration: none;
+      flex-shrink: 0;
+      transition: all 0.16s ease;
+    }
+
+    .nav-topic-pill.t1 {
+      background: var(--indigo-600);
+      color: #ffffff;
+    }
+
+    .nav-topic-pill.t2 {
+      background: var(--teal-600);
+      color: #ffffff;
+    }
+
+    .nav-topic-pill.t3 {
+      background: var(--violet-600);
+      color: #ffffff;
+    }
+
+    .nav-topic-pill:hover {
+      opacity: 0.88;
+    }
+
+    .nav-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 28px;
+      padding: 0.22rem 0.5rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-decoration: none;
+      color: var(--indigo-700);
+      background: var(--indigo-50);
+      border: 1px solid var(--indigo-100);
+      transition: all 0.16s ease;
+      flex-shrink: 0;
+    }
+
+    .nav-pill:hover,
+    .nav-pill:focus-visible {
+      background: var(--indigo-600);
+      color: #ffffff;
+      border-color: var(--indigo-600);
+      outline: none;
+    }
+
+    .nav-pill.t2 {
+      color: var(--teal-700);
+      background: var(--teal-50);
+      border-color: var(--teal-100);
+    }
+
+    .nav-pill.t2:hover,
+    .nav-pill.t2:focus-visible {
+      background: var(--teal-600);
+      color: #ffffff;
+      border-color: var(--teal-600);
+    }
+
+    .nav-pill.t3 {
+      color: var(--violet-700);
+      background: var(--violet-50);
+      border-color: var(--violet-100);
+    }
+
+    .nav-pill.t3:hover,
+    .nav-pill.t3:focus-visible {
+      background: var(--violet-600);
+      color: #ffffff;
+      border-color: var(--violet-600);
+    }
+
+    .nav-divider {
+      width: 2px;
+      height: 18px;
+      background: var(--border-strong);
+      border-radius: 2px;
+      margin: 0 0.25rem;
+      flex-shrink: 0;
+    }
+
+    /* Desktop Sticky Stack */
+    @media (min-width: 769px) {
+      .main-header {
+        position: sticky;
+        top: 0;
+        z-index: 60;
+      }
+
+      .quick-nav {
+        position: sticky;
+        top: var(--header-height, 118px);
+        z-index: 50;
+      }
+
+      .pdf-page,
+      .topic-section {
+        scroll-margin-top: calc(var(--header-height, 118px) + 76px);
+      }
+    }
+
+    /* Mobile Responsive Behavior */
+    @media (max-width: 768px) {
+      .main-header {
+        position: static !important;
+        padding: 0.95rem 1rem;
+      }
+
+      .main-header h1 {
+        font-size: 1.18rem;
+      }
+
+      .header-actions {
+        width: 100%;
+      }
+
+      .header-actions .btn {
+        flex: 1 1 auto;
+        font-size: 0.8rem;
+        padding: 0.48rem 0.65rem;
+      }
+
+      .quick-nav {
+        position: sticky;
+        top: 0;
+        z-index: 50;
+        display: flex;
+        overflow-x: auto;
+        white-space: nowrap;
+        -webkit-overflow-scrolling: touch;
+        gap: 0.45rem;
+        padding: 0.5rem 0.8rem;
+      }
+
+      .quick-nav-inner {
+        flex-wrap: nowrap;
+        margin: 0;
+        gap: 0.45rem;
+      }
+
+      .pdf-page,
+      .topic-section {
+        scroll-margin-top: 68px;
+      }
+    }
+
+    /* =========================================
+       MAIN LAYOUT & METHOD ACCORDION
+       ========================================= */
+    main {
+      max-width: 1060px;
+      margin: 1.5rem auto 3rem;
+      padding: 0 1.25rem;
+    }
+
+    .method-accordion {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-card);
+      margin-bottom: 1.75rem;
+      overflow: hidden;
+    }
+
+    .accordion-trigger {
+      width: 100%;
+      background: linear-gradient(to left, #eef2ff, #ffffff);
+      border: none;
+      padding: 1rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      cursor: pointer;
+      font-family: 'Rubik', 'Heebo', sans-serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--indigo-900);
+      text-align: right;
+    }
+
+    .accordion-trigger:hover {
+      background: linear-gradient(to left, #e0e7ff, #f8fafc);
+    }
+
+    .accordion-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--indigo-100);
+      color: var(--indigo-700);
+      font-size: 1rem;
+      transition: transform 0.22s ease;
+      flex-shrink: 0;
+    }
+
+    .accordion-trigger[aria-expanded="true"] .accordion-icon {
+      transform: rotate(180deg);
+    }
+
+    .accordion-content {
+      padding: 1.15rem 1.25rem 1.35rem;
+      border-top: 1px solid var(--border-soft);
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      background: #ffffff;
+    }
+
+    .accordion-content[hidden] {
+      display: none;
+    }
+
+    .method-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 0.9rem;
+    }
+
+    .method-card {
+      background: #f8fafc;
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 0.9rem 1rem;
+    }
+
+    .method-card h3 {
+      margin: 0 0 0.5rem;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--indigo-700);
+      border-bottom: 2px solid var(--indigo-100);
+      padding-bottom: 0.3rem;
+    }
+
+    .method-card ul {
+      margin: 0;
+      padding-right: 1.15rem;
+      font-size: 0.89rem;
+      color: var(--text-main);
+    }
+
+    .method-card li {
+      margin-bottom: 0.4rem;
+    }
+
+    .method-card li:last-child {
+      margin-bottom: 0;
+    }
+
+    .transform-table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+    }
+
+    .transform-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      background: #ffffff;
+    }
+
+    .transform-table th {
+      background: var(--violet-50);
+      color: var(--violet-700);
+      font-weight: 700;
+      text-align: right;
+      padding: 0.65rem 0.9rem;
+      border-bottom: 2px solid var(--violet-100);
+    }
+
+    .transform-table td {
+      padding: 0.6rem 0.9rem;
+      border-bottom: 1px solid var(--border-soft);
+      vertical-align: middle;
+    }
+
+    .transform-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* =========================================
+       TOPIC SECTIONS & QUESTION CARDS
+       ========================================= */
+    .topic-section {
+      margin-bottom: 2rem;
+    }
+
+    .topic-banner {
+      margin: 1.75rem 0 1rem;
+      padding: 0.85rem 1.2rem;
+      border-radius: var(--radius-md);
+      background: linear-gradient(to left, #e0e7ff, #eef2ff);
+      border-right: 5px solid var(--indigo-600);
+    }
+
+    .topic-banner.t2 {
+      background: linear-gradient(to left, #ccfbf1, #f0fdfa);
+      border-right-color: var(--teal-600);
+    }
+
+    .topic-banner.t3 {
+      background: linear-gradient(to left, #ede9fe, #f5f3ff);
+      border-right-color: var(--violet-600);
+    }
+
+    .topic-banner h2 {
+      margin: 0;
+      font-family: 'Rubik', 'Heebo', sans-serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--indigo-900);
+    }
+
+    .topic-banner.t2 h2 {
+      color: #134e4a;
+    }
+
+    .topic-banner.t3 h2 {
+      color: #4c1d95;
+    }
+
+    .topic-banner p {
+      margin: 0.2rem 0 0;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .pdf-page {
+      margin-bottom: 1.45rem;
+    }
+
+    .pdf-page-inner {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-card);
+      padding: 1.35rem 1.45rem;
+    }
+
+    .question-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.7rem;
+      padding-bottom: 0.8rem;
+      margin-bottom: 1rem;
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .question-title-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    .question-num {
+      font-family: 'Rubik', 'Heebo', sans-serif;
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: var(--indigo-900);
+      margin: 0;
+    }
+
+    .question-subtopic {
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+      background: #f1f5f9;
+      color: #334155;
+      border: 1px solid var(--border-soft);
+    }
+
+    /* Difficulty Badges */
+    .diff-badge {
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 0.26rem 0.78rem;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      flex-shrink: 0;
+    }
+
+    .diff-1 { background: #ecfdf5; color: #047857; border-color: #a7f3d0; }
+    .diff-2 { background: #ecfeff; color: #0e7490; border-color: #a5f3fc; }
+    .diff-3 { background: #eff6ff; color: #1d4ed8; border-color: #bfdbfe; }
+    .diff-4 { background: #fff7ed; color: #c2410c; border-color: #fed7aa; }
+    .diff-5 { background: #fdf2f8; color: #9d174d; border-color: #fbcfe8; }
+
+    .question-body {
+      display: grid;
+      grid-template-columns: 1.18fr 0.82fr;
+      gap: 1.35rem;
+      align-items: start;
+    }
+
+    .question-text p {
+      margin: 0 0 0.7rem;
+      font-size: 0.97rem;
+    }
+
+    /* 3 Expressions Grid for Topic 1 */
+    .expr-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.65rem;
+      margin-top: 0.75rem;
+    }
+
+    .expr-card {
+      background: #f8fafc;
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-sm);
+      padding: 0.65rem 0.55rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-size: 0.96rem;
+    }
+
+    /* Claims / Subquestions list */
+    .claims-list {
+      list-style: none;
+      padding: 0;
+      margin: 0.65rem 0 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .claims-list li {
+      background: #f8fafc;
+      border: 1px solid var(--border-soft);
+      border-right: 3px solid var(--teal-600);
+      border-radius: var(--radius-sm);
+      padding: 0.55rem 0.85rem;
+      font-size: 0.96rem;
+    }
+
+    .claims-list.t3 li {
+      border-right-color: var(--violet-600);
+    }
+
+    /* SVG Container */
+    .svg-box {
+      background: #ffffff;
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 0.55rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .svg-box svg {
+      width: 100%;
+      max-width: 330px;
+      height: auto;
+      display: block;
+    }
+
+    .svg-caption {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-top: 0.35rem;
+      text-align: center;
+    }
+
+    /* Hint & Answer Action Row */
+    .card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.6rem;
+      margin-top: 1.05rem;
+      padding-top: 0.85rem;
+      border-top: 1px dashed var(--border-strong);
+    }
+
+    .hint-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: var(--amber-50);
+      color: var(--amber-700);
+      border: 1px solid var(--amber-200);
+      border-radius: var(--radius-sm);
+      padding: 0.46rem 0.9rem;
+      font-family: inherit;
+      font-size: 0.87rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .hint-btn:hover {
+      background: #fef3c7;
+      border-color: #f59e0b;
+    }
+
+    .answer-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: var(--indigo-50);
+      color: var(--indigo-700);
+      border: 1px solid var(--indigo-100);
+      border-radius: var(--radius-sm);
+      padding: 0.46rem 0.95rem;
+      font-family: inherit;
+      font-size: 0.87rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .answer-btn:hover {
+      background: var(--indigo-600);
+      color: #ffffff;
+      border-color: var(--indigo-600);
+    }
+
+    /* Hint Box (Amber) */
+    .hint-box {
+      margin-top: 0.8rem;
+      background: var(--amber-50);
+      border: 1px solid var(--amber-200);
+      border-right: 4px solid #f59e0b;
+      border-radius: var(--radius-md);
+      padding: 0.85rem 1.05rem;
+      color: var(--amber-900);
+      font-size: 0.93rem;
+    }
+
+    .hint-box[hidden] {
+      display: none;
+    }
+
+    .hint-title {
+      font-weight: 700;
+      margin-bottom: 0.3rem;
+      color: var(--amber-700);
+    }
+
+    /* Workspace (Print Mode 1 only) */
+    .pdf-workspace {
+      display: none;
+      color: #94a3b8;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+
+    /* Answer Box */
+    .pdf-answers {
+      margin-top: 0.85rem;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-right: 4px solid var(--indigo-600);
+      border-radius: var(--radius-md);
+      padding: 1rem 1.15rem;
+    }
+
+    .pdf-answers[hidden] {
+      display: none;
+    }
+
+    .answer-heading {
+      font-family: 'Rubik', 'Heebo', sans-serif;
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--indigo-900);
+      margin: 0 0 0.55rem;
+    }
+
+    .final-badge {
+      display: inline-block;
+      background: #eef2ff;
+      border: 1px solid #c7d2fe;
+      border-radius: var(--radius-sm);
+      padding: 0.32rem 0.78rem;
+      font-weight: 700;
+      color: var(--indigo-900);
+      margin-bottom: 0.6rem;
+    }
+
+    .answer-step {
+      margin-bottom: 0.5rem;
+      font-size: 0.93rem;
+    }
+
+    .answer-step:last-child {
+      margin-bottom: 0;
+    }
+
+    .answer-with-svg {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 1rem;
+      align-items: start;
+    }
+
+    /* Mobile adjustments for grids */
+    @media (max-width: 768px) {
+      main {
+        padding: 0 0.85rem;
+        margin-top: 1rem;
+      }
+
+      .pdf-page-inner {
+        padding: 1rem;
+      }
+
+      .question-body,
+      .answer-with-svg {
+        grid-template-columns: 1fr;
+      }
+
+      .expr-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .svg-box svg {
+        max-width: 300px;
+      }
+    }
+
+    /* =========================================
+       PRINT STYLES (DUAL-MODE VECTOR PDF)
+       ========================================= */
+    @page {
+      size: A4;
+      margin: 10mm;
+    }
+
+    @media print {
+      body {
+        background: #ffffff !important;
+        color: #0f172a !important;
+        font-size: 10.5pt;
+        line-height: 1.45;
+      }
+
+      .main-header .header-actions,
+      .quick-nav,
+      .method-accordion,
+      .card-actions,
+      .hint-btn,
+      .answer-btn,
+      .hint-box {
+        display: none !important;
+      }
+
+      .main-header {
+        position: static !important;
+        background: #ffffff !important;
+        color: #1e1b4b !important;
+        box-shadow: none !important;
+        border-bottom: 2px solid #312e81;
+        padding: 0 0 6px 0 !important;
+        margin-bottom: 8px;
+      }
+
+      .main-header h1 {
+        font-size: 14pt;
+        color: #1e1b4b;
+      }
+
+      .header-subtitle {
+        color: #475569;
+        font-size: 9.5pt;
+      }
+
+      main,
+      .topic-section,
+      .pdf-page {
+        display: block !important;
+        overflow: visible !important;
+        height: auto !important;
+        max-width: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+      }
+
+      .topic-banner {
+        display: none !important;
+      }
+
+      .pdf-page.page-break-before {
+        break-before: page;
+        page-break-before: always;
+      }
+
+      .pdf-page-inner {
+        display: flex !important;
+        flex-direction: column !important;
+        min-height: 270mm;
+        border: none !important;
+        box-shadow: none !important;
+        padding: 0 !important;
+        border-radius: 0 !important;
+      }
+
+      .question-header {
+        padding-bottom: 5px;
+        margin-bottom: 8px;
+      }
+
+      .question-body {
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 10px;
+      }
+
+      .expr-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .svg-box,
+      svg {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      .svg-box {
+        border: 1px solid #cbd5e1;
+        padding: 4px;
+      }
+
+      .svg-box svg {
+        max-width: 255px;
+      }
+
+      .pdf-workspace {
+        display: flex !important;
+        flex: 1 1 auto;
+        align-items: center;
+        justify-content: center;
+        border-top: 1px dashed #94a3b8;
+        border-bottom: 1px dashed #94a3b8;
+        margin: 4mm 0;
+        min-height: 18mm;
+      }
+
+      .pdf-answers,
+      .pdf-answers[hidden] {
+        display: block !important;
+        margin-top: auto;
+        break-inside: auto;
+        padding: 8px 10px;
+        background: #f8fafc !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .answer-step {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      .answer-with-svg {
+        grid-template-columns: 1.25fr 0.75fr;
+        gap: 10px;
+      }
+
+      .diff-badge,
+      .question-subtopic,
+      .final-badge {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      /* MODE 2: QUESTIONS ONLY (COMPACT WORKSHEET) */
+      body.print-questions-only .pdf-answers,
+      body.print-questions-only .pdf-workspace,
+      body.print-questions-only .hint-box,
+      body.print-questions-only .hint-btn,
+      body.print-questions-only .method-accordion,
+      body.print-questions-only .quick-nav,
+      body.print-questions-only .header-actions {
+        display: none !important;
+      }
+
+      body.print-questions-only .topic-banner {
+        display: block !important;
+        margin: 8px 0 6px !important;
+        padding: 5px 10px !important;
+        break-after: avoid;
+        page-break-after: avoid;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      body.print-questions-only .pdf-page,
+      body.print-questions-only .pdf-page.page-break-before {
+        break-before: auto !important;
+        page-break-before: auto !important;
+        margin-bottom: 5.5mm !important;
+      }
+
+      body.print-questions-only .pdf-page-inner {
+        display: block !important;
+        min-height: 0 !important;
+        border: 1px solid #cbd5e1 !important;
+        border-radius: 8px !important;
+        padding: 8px 10px !important;
+      }
+
+      body.print-questions-only .question-card {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- DIRECT SIBLING 1: MAIN HEADER -->
+  <header class="main-header" id="mainHeader">
+    <div class="header-inner">
+      <div class="header-top">
+        <div>
+          <h1>תרגול סעיפי חשיבה באינטגרלים – שאלון 571</h1>
+          <p class="header-subtitle">27 שאלות קצרות ברוח הבגרות (ללא ביטוי מפורש לפונקציה) | 3 נושאים ברמות קושי עולות</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button type="button" class="btn btn-glass" id="toggleAllBtn" onclick="toggleAllAnswers()">
+          הצג את כל התשובות
+        </button>
+        <button type="button" class="btn btn-white" onclick="printWithSolutions()">
+          הדפס קובץ PDF (תרגילים ופתרונות)
+        </button>
+        <button type="button" class="btn btn-emerald" onclick="printQuestionsOnly()">
+          הדפס קובץ PDF (תרגילים בלבד)
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- DIRECT SIBLING 2: QUICK NAV -->
+  <nav class="quick-nav" aria-label="מעבר מהיר">
+    <div class="quick-nav-inner">
+      <span class="quick-nav-label">מעבר מהיר:</span>
+      <a class="nav-topic-pill t1" href="#topic1">נושא 1</a>
+      <a class="nav-pill" href="#q1">1</a>
+      <a class="nav-pill" href="#q2">2</a>
+      <a class="nav-pill" href="#q3">3</a>
+      <a class="nav-pill" href="#q4">4</a>
+      <a class="nav-pill" href="#q5">5</a>
+      <a class="nav-pill" href="#q6">6</a>
+      <a class="nav-pill" href="#q7">7</a>
+      <a class="nav-pill" href="#q8">8</a>
+      <a class="nav-pill" href="#q9">9</a>
+      <a class="nav-pill" href="#q10">10</a>
+      <span class="nav-divider" aria-hidden="true"></span>
+      <a class="nav-topic-pill t2" href="#topic2">נושא 2</a>
+      <a class="nav-pill t2" href="#q11">11</a>
+      <a class="nav-pill t2" href="#q12">12</a>
+      <a class="nav-pill t2" href="#q13">13</a>
+      <a class="nav-pill t2" href="#q14">14</a>
+      <a class="nav-pill t2" href="#q15">15</a>
+      <span class="nav-divider" aria-hidden="true"></span>
+      <a class="nav-topic-pill t3" href="#topic3">נושא 3</a>
+      <a class="nav-pill t3" href="#q16">16</a>
+      <a class="nav-pill t3" href="#q17">17</a>
+      <a class="nav-pill t3" href="#q18">18</a>
+      <a class="nav-pill t3" href="#q19">19</a>
+      <a class="nav-pill t3" href="#q20">20</a>
+      <a class="nav-pill t3" href="#q21">21</a>
+      <a class="nav-pill t3" href="#q22">22</a>
+      <a class="nav-pill t3" href="#q23">23</a>
+      <a class="nav-pill t3" href="#q24">24</a>
+      <a class="nav-pill t3" href="#q25">25</a>
+      <a class="nav-pill t3" href="#q26">26</a>
+      <a class="nav-pill t3" href="#q27">27</a>
+    </div>
+  </nav>
+
+  <main>
+    <!-- METHOD HIGHLIGHTS ACCORDION -->
+    <section class="method-accordion" aria-label="דגשי עבודה וחוקי מפתח לבגרות 571">
+      <button
+        type="button"
+        class="accordion-trigger"
+        id="methodAccordionBtn"
+        aria-expanded="false"
+        aria-controls="methodAccordionContent"
+        onclick="toggleMethodAccordion()"
+      >
+        <span>דגשי עבודה וחוקי מפתח לבגרות 571</span>
+        <span class="accordion-icon" aria-hidden="true">▾</span>
+      </button>
+      <div class="accordion-content" id="methodAccordionContent" hidden>
+        <div class="method-grid">
+          <div class="method-card">
+            <h3>זוגיות ואי-זוגיות</h3>
+            <ul>
+              <li>$f$ זוגית $\iff f'$ אי-זוגית; $f$ אי-זוגית $\iff f'$ זוגית.</li>
+              <li>אינטגרל של פונקציה אי-זוגית בקטע סימטרי $[-a,a]$ הוא $0$.</li>
+              <li>אינטגרל של פונקציה זוגית בקטע סימטרי $[-a,a]$ הוא $2\int_{0}^{a} f(x)\,dx$.</li>
+            </ul>
+          </div>
+          <div class="method-card">
+            <h3>השוואת ערכי טרנספורמציות</h3>
+            <ul>
+              <li>עבור $f(x) > 1$: $0 < \frac{1}{f} < 1 < \sqrt{f} < f < f^2$.</li>
+              <li>עבור $0 < f(x) < 1$: $0 < f^2 < f < \sqrt{f} < 1 < \frac{1}{f}$.</li>
+              <li>עבור $-1 < f(x) < 0$: $\frac{1}{f} < -1 < f < 0 < f^2 < |f| < 1$.</li>
+            </ul>
+          </div>
+          <div class="method-card">
+            <h3>קעירות ובניות עזר</h3>
+            <ul>
+              <li>$f''(x) < 0$ (קעורה כלפי מטה $\cap$): הגרף <strong>מעל</strong> המיתר ו<strong>מתחת</strong> למשיק.</li>
+              <li>$f''(x) > 0$ (קעורה כלפי מעלה $\cup$): הגרף <strong>מתחת</strong> למיתר ו<strong>מעל</strong> למשיק.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="transform-table-wrap">
+          <table class="transform-table">
+            <thead>
+              <tr>
+                <th>טרנספורמציה (עבור נושא 3)</th>
+                <th>נוסחת האינטגרל</th>
+                <th>משמעות גאומטרית</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>הזזה אנכית</strong></td>
+                <td>$\int_a^b (f(x)+c)\,dx = \int_a^b f(x)\,dx + c(b-a)$</td>
+                <td>הוספת/החסרת מלבן ברוחב $(b-a)$ ובגובה $c$</td>
+              </tr>
+              <tr>
+                <td><strong>הזזה אופקית</strong></td>
+                <td>$\int_{a+c}^{b+c} f(x-c)\,dx = \int_a^b f(x)\,dx$</td>
+                <td>הזזה ימינה/שמאלה משמרת את השטח</td>
+              </tr>
+              <tr>
+                <td><strong>מתיחה/כיווץ אנכי</strong></td>
+                <td>$\int_a^b k\cdot f(x)\,dx = k\int_a^b f(x)\,dx$</td>
+                <td>הגובה והשטח מוכפלים ב-$k$</td>
+              </tr>
+              <tr>
+                <td><strong>מתיחה/כיווץ אופקי ($k>0$)</strong></td>
+                <td>$\int_{a/k}^{b/k} f(kx)\,dx = \frac{1}{k}\int_a^b f(x)\,dx$</td>
+                <td>כיווץ אופקי פי $k$ מחלק את השטח ב-$k$</td>
+              </tr>
+              <tr>
+                <td><strong>שיקוף ציר $x$</strong></td>
+                <td>$\int_a^b (-f(x))\,dx = -\int_a^b f(x)\,dx$</td>
+                <td>היפוך סימן האינטגרל (גודל השטח נשמר)</td>
+              </tr>
+              <tr>
+                <td><strong>שיקוף ציר $y$</strong></td>
+                <td>$\int_{-b}^{-a} f(-x)\,dx = \int_a^b f(x)\,dx$</td>
+                <td>שיקוף הקטע לצד השני משמר את השטח והסימן</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         TOPIC 1: ORDERING 3 EXPRESSIONS (QUESTIONS 1-10)
+         ====================================================== -->
+    <section class="topic-section" id="topic1">
+      <div class="topic-banner">
+        <h2>נושא 1: סידור 3 ביטויים לפי גודלם (שאלות 1–10)</h2>
+        <p>סדרו בכל שאלה את שלושת הביטויים $\text{I}, \text{II}, \text{III}$ מהקטן אל הגדול ונמקו — ללא ביטוי מפורש לפונקציה</p>
+      </div>
+
+      <!-- Q1 -->
+      <div class="pdf-page" id="q1">
+        <div class="pdf-page-inner">
+          <article class="question-card">
+            <div class="question-header">
+              <div class="question-title-wrap">
+                <h3 class="question-num">שאלה 1</h3>
+                <span class="question-subtopic">פונקציה חיובית ויורדת ונגזרתה</span>
+              </div>
+              <span class="diff-badge diff-1">רמה 1 - בסיסי</span>
+            </div>
+            <div class="question-body">
+              <div class="question-text">
+                <p>בשרטוט מתואר גרף הפונקציה $f(x)$, החיובית והיורדת ממש בקטע $[1, 4]$ (מגובה $y=4$ ב-$x=1$ עד לגובה $y=1$ ב-$x=4$).</p>
+                <p><strong>סדרו את שלושת הביטויים מהקטן אל הגדול ונמקו:</strong></p>
+                <div class="expr-grid">
+                  <div class="expr-card">$\text{I.}\ \int_{1}^{2} f'(x)\,dx$</div>
+                  <div class="expr-card">$\text{II.}\ \int_{2}^{3} f(x)\,dx$</div>
+                  <div class="expr-card">$\text{III.}\ \int_{1}^{2} f(x)\,dx$</div>
+                </div>
+              </div>
+              <div class="svg-box">
+                <svg viewBox="0 0 320 205" role="img" aria-label="גרף פונקציה חיובית ויורדת בקטע [1,4]">
+                  <defs><marker id="a1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#475569"/></marker></defs>
+                  <line x1="20" y1="175" x2="300" y2="175" stroke="#475569" stroke-width="1.5" marker-end="url(#a1)"/>
+                  <line x1="42" y1="194" x2="42" y2="14" stroke="#475569" stroke-width="1.5" marker-end="url(#a1)"/>
+                  <text x="294" y="191" font-size="12.5" font-style="italic" fill="#334155">x</text>
+                  <text x="52" y="23" font-size="12.5" font-style="italic" fill="#334155">y</text>
+                  <!-- Shaded [1,2] and [2,3] -->
+                  <path d="M 92 175 L 92 43 C 115 62, 130 78, 148 92 L 148 175 Z" fill="rgba(79,70,229,0.12)"/>
+                  <path d="M 148 175 L 148 92 C 168 106, 185 117, 204 126 L 204 175 Z" fill="rgba(16,185,129,0.12)"/>
+                  <line x1="92" y1="175" x2="92" y2="43" stroke="#94a3b8" stroke-dasharray="4,4"/>
+                  <line x1="148" y1="175" x2="148" y2="92" stroke="#94a3b8" stroke-dasharray="4,4"/>
+                  <line x1="204" y1="175" x2="204" y2="126" stroke="#94a3b8" stroke-dasharray="4,4"/>
+                  <line x1="260" y1="175" x2="260" y2="142" stroke="#94a3b8" stroke-dasharray="4,4"/>
+                  <path d="M 92 43 C 132 82, 185 122, 260 142" fill="none" stroke="#4f46e5" stroke-width="2.6" stroke-linecap="round"/>
+                  <circle cx="92" cy="43" r="3.4" fill="#1e293b"/><circle cx="260" cy="142" r="3.4" fill="#1e293b"/>
+                  <text x="92" y="191" font-size="11.5" font-weight="600" text-anchor="middle">1</text>
+                  <text x="148" y="191" font-size="11.5" font-weight="600" text-anchor="middle">2</text>
+                  <text x="204" y="191" font-size="11.5" font-weight="600" text-anchor="middle">3</text>
+                  <text x="260" y="191" font-size="11.5" font-weight="600" text-anchor="middle">4</text>
+                  <text x="34" y="47" font-size="11" fill="#475569" text-anchor="end">4</text>
+                  <text x="34" y="146" font-size="11" fill="#475569" text-anchor="end">1</text>
+                  <text x="195" y="96" font-size="13" font-weight="700" font-style="italic" fill="#4f46e5">f(x)</text>
+                </svg>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="answer-btn" id="btn-ans-q1" onclick="toggleAnswer('ans-q1')">הצג סיכום תשובות סופיות</button>
+            </div>
+          </article>
+          <div class="pdf-workspace"><span>מקום לפתרון</span></div>
+          <div class="pdf-answers" id="ans-q1" hidden>
+            <div class="answer-heading">סיכום תשובות סופיות — שאלה 1</div>
+            <div class="final-badge">$\text{I} < \text{II} < \text{III}$</div>
+            <div class="answer-step">• $f(x)$ יורדת ממש ולכן $\text{I} = \int_1^2 f'(x)\,dx = f(2) - f(1) < 0$.</div>
+            <div class="answer-step">• $\text{II}$ ו-$\text{III}$ הם שטחים חיוביים על קטעים שווי-אורך ($1$). מאחר ש-$f(x)$ יורדת, השטח בקטע $[2,3]$ קטן מהשטח בקטע $[1,2]$, ולכן $0 < \text{II} < \text{III}$.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q2 -->
+      <div class="pdf-page page-break-before" id="q2">
+        <div class="pdf-page-inner">
+          <article class="question-card">
+            <div class="question-header">
+              <div class="question-title-wrap">
+                <h3 class="question-num">שאלה 2</h3>
+                <span class="question-subtopic">פונקציה אי-זוגית וערך מוחלט</span>
+              </div>
+              <span class="diff-badge diff-1">רמה 1 - בסיסי</span>
+            </div>
+            <div class="question-body">
+              <div class="question-text">
+                <p>בשרטוט מתואר גרף הפונקציה ה<strong>אי-זוגית</strong> $f(x)$, החיובית לכל $x > 0$ והשלילית לכל $x < 0$.</p>
+                <p><strong>סדרו את שלושת הביטויים מהקטן אל הגדול ונמקו:</strong></p>
+                <div class="expr-grid">
+                  <div class="expr-card">$\text{I.}\ \int_{-3}^{3} f(x)\,dx$</div>
+                  <div class="expr-card">$\text{II.}\ \int_{-3}^{3} |f(x)|\,dx$</div>
+                  <div class="expr-card">$\text{III.}\ \int_{-3}^{0} f(x)\,dx$</div>
+                </div>
+              </div>
+              <div class="svg-box">
+                <svg viewBox="0 0 320 205" role="img" aria-label="גרף פונקציה אי-זוגית">
+                  <defs><marker id="a2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#475569"/></marker></defs>
+                  <line x1="18" y1="103" x2="302" y2="103" stroke="#475569" stroke-width="1.5" marker-end="url(#a2)"/>
+                  <line x1="160" y1="194" x2="160" y2="14" stroke="#475569" stroke-width="1.5" marker-end="url(#a2)"/>
+                  <text x="296" y="120" font-size="12.5" font-style="italic" fill="#334155">x</text>
+                  <text x="170" y="23" font-size="12.5" font-style="italic" fill="#334155">y</text>
+                  <line x1="70" y1="103" x2="70" y2="143" stroke="#94a3b8" stroke-dasharray="4,4"/>
+                  <line x1="250" y1="103" x2="250" y2="63" stroke="#94a3b8" stroke-dasharray="4,4"/>
+                  <path d="M 32 128 C 58 138, 86 160, 118 160 C 138 160, 150 128, 160 103 C 170 78, 182 46, 202 46 C 234 46, 262 68, 288 78" fill="none" stroke="#4f46e5" stroke-width="2.6" stroke-linecap="round"/>
+                  <circle cx="160" cy="103" r="3.4" fill="#1e293b"/>
+                  <text x="70" y="94" font-size="11.5" font-weight="600" text-anchor="middle">-3</text>
+                  <text x="250" y="120" font-size="11.5" font-weight="600" text-anchor="middle">3</text>
+                  <text x="210" y="38" font-size="13" font-weight="700" font-style="italic" fill="#4f46e5">f(x)</text>
+                </svg>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="answer-btn" id="btn-ans-q2" onclick="toggleAnswer('ans-q2')">הצג סיכום תשובות סופיות</button>
+            </div>
+          </article>
+          <div class="pdf-workspace"><span>מקום לפתרון</span></div>
+          <div class="pdf-answers" id="ans-q2" hidden>
+            <div class="answer-heading">סיכום תשובות סופיות — שאלה 2</div>
+            <div class="final-badge">$\text{III} < \text{I} < \text{II}$</div>
+            <div class="answer-step">• $\text{III} < 0$ כי $f(x)$ שלילית בתחום $[-3,0]$.</div>
+            <div class="answer-step">• $\text{I} = 0$ כי $f(x)$ אי-זוגית והתחום $[-3,3]$ סימטרי סביב $0$.</div>
+            <div class="answer-step">• $\text{II} > 0$ כי $|f(x)| \ge 0$ (וחיובית פרט ל-$x=0$).</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q3 -->
+      <div class="pdf-page page-break-before" id="q3">
+        <div class="pdf-page-inner">
+          <article class="question-card">
+            <div class="question-header">
+              <div class="question-title-wrap">
+                <h3 class="question-num">שאלה 3</h3>
+                <span class="question-subtopic">טרנספורמציות $(f(x))^2$ ו-$\sqrt{f(x)}$ מעל $y=1$</span>
+              </div>
+              <span class="diff-badge diff-2">רמה 2 - בינוני</span>
+            </div>
+            <div class="question-body">
+              <div class="question-text">
+                <p>בשרטוט מתואר גרף הפונקציה $f(x)$ בקטע $[1, 4]$, הנמצא כולו מעל הישר המקווקו $y=1$ (כלומר $f(x) > 1$ לכל $x \in [1,4]$).</p>
+                <p><strong>סדרו את שלושת הביטויים מהקטן אל הגדול ונמקו:</strong></p>
+                <div class="expr-grid">
+                  <div class="expr-card">$\text{I.}\ \int_{1}^{4} f(x)\,dx$</div>
+                  <div class="expr-card">$\text{II.}\ \int_{1}^{4} (f(x))^2\,dx$</div>
+                  <div class="expr-card">$\text{III.}\ \int_{1}^{4} \sqrt{f(x)}\,dx$</div>
+                </div>
+              </div>
+              <div class="svg-box">
+                <svg viewBox="0 0 320 205" role="img" aria-label="גרף פונקציה מעל y=1 בקטע [1,4]">
+                  <defs><marker id="a3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#475569"/></marker></defs>
+                  <line x1="20" y1="175" x2="300" y2="175" stroke="#475569" stroke-width="1.5" marker-end="url(#a3)"/>
+                  <line x1="45" y1="194" x2="45" y2="14" stroke="#475569" stroke-width="1.5" marker-end="url(#a3)"/>
+                  <text x="294" y="191" font-size="12.5" font-style="italic" fill="#334155">x</text>
+                  <text x="55" y="23" font-size="12.5" font-style="italic" fill="#334155">y</text>
+                  <line x1="45" y1="135" x2="292" y2="135" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="6,4"/>
+                  <text x="36" y="139" font-size="11.5" font-weight="600" fill="#dc2626" text-anchor="end">1</text>
+                  <text x="288" y="128" font-size="11" font-weight="600" fill="#dc2626" text-anchor="end">y = 1</text>
+                  <line x1="97" y1="175" x2="97" y2="112" stroke="#94a3b8" stroke-dasharray="4,4"/>
+                  <line x1="253" y1="175" x2="253" y2="48" stroke="#94a3b8" stroke-dasharray="4,4"/>
+                  <path d="M 55 124 C 82 118, 145 102, 253 48 C 268 41, 278 37, 286 34" fill="none" stroke="#4f46e5" stroke-width="2.6" stroke-linecap="round"/>
+                  <text x="97" y="191" font-size="11.5" font-weight="600" text-anchor="middle">1</text>
+                  <text x="253" y="191" font-size="11.5" font-weight="600" text-anchor="middle">4</text>
+                  <text x="180" y="72" font-size="13" font-weight="700" font-style="italic" fill="#4f46e5">f(x)</text>
+                </svg>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="answer-btn" id="btn-ans-q3" onclick="toggleAnswer('ans-q3')">הצג סיכום תשובות סופיות</button>
+            </div>
+          </article>
+          <div class="pdf-workspace"><span>מקום לפתרון</span></div>
+          <div class="pdf-answers" id="ans-q3" hidden>
+            <div class="answer-heading">סיכום תשובות סופיות — שאלה 3</div>
+            <div class="final-badge">$\text{III} < \text{I} < \text{II}$</div>
+            <div class="answer-step">• עבור כל מספר $t > 1$ מתקיים $\sqrt{t} < t < t^2$, ולכן בקטע $[1,4]$ מתקיים $\sqrt{f(x)} < f(x) < (f(x))^2$.</div>
+            <div class="answer-step">• ממונוטוניות האינטגרל אי-השוויון נשמר: $\text{III} < \text{I} < \text{II}$.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q4 -->
+      <div class="pdf-page page-break-before" id="q4">
+        <div class="pdf-page-inner">
+          <article class="question-card">
+            <div class="question-header">
+              <div class="question-title-wrap">
+                <h3 class="question-num">שאלה 4</h3>
+                <span class="question-subtopic">טרנספורמציות בתחום $0 < f(x) < 1$</span>
+              </div>
+              <span class="diff-badge diff-2">רמה 2 - בינוני</span>
+            </div>
+            <div class="question-body">
+              <div class="question-text">
+                <p>בשרטוט מתואר גרף הפונקציה $f(x)$ בקטע $[1, 4]$, הנמצא כולו בין ציר ה-$x$ לישר המקווקו $y=1$ (כלומר $0 < f(x) < 1$ לכל $x \in [1,4]$).</p>
+                <p><strong>סדרו את שלושת הביטויים מהקטן אל הגדול ונמקו:</strong></p>
+                <div class="expr-grid">
+                  <div class="expr-card">$\text{I.}\ \int_{1}^{4} f(x)\,dx$</div>
+                  <div class="expr-card">$\text{II.}\ \int_{1}^{4} (f(x))^2\,dx$</div>
+                  <div class="expr-card">$\text{III.}\ \int_{1}^{4} \frac{1}{f(x)}\,dx$</div>
+                </div>
+              </div>
+              <div class="svg-box">
+                <svg viewBox="0 0 320 205" role="img" aria-label="גרף פונקציה בין 0 ל-1 בקטע [1,4]">
+                  <defs><marker id="a4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#475569"/></marker></defs>
+                  <line x1="20" y1="175" x2="300" y2="175" stroke="#475569" stroke-width="1.5" marker-end="url(#a4)"/>
+                  <line x1="45" y1="194" x2="45" y2="14" stroke="#475569" stroke-width="1.5" marker-end="url(#a4)"/>
+                  <text x="294" y="191" font-size="12.5" font-style="italic" fill="#334155">x</text>
+                  <text x="55" y="23" font-size="12.5" font-style="italic" fill="#334155">y</text>
+                  <line x1="45" y1="58" x2="292" y2="58" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="6,4"/>
+                  <text x="36" y="62" font-size="11.5" font-weight="600" fill="#dc2626" text-anchor="end">1</text>
+                  <text x="288" y="50" font-size="11" font-weight="600" fill="#dc2626" text-anchor="end">y = 1</text>
+                  <line x1="97" y1="175" x2="97" y2="90" stroke="#94a3b8" stroke-dasharray="4,4"/>
+                  <line x1="253" y1="175" x2="253" y2="142" stroke="#94a3b8" stroke-dasharray="4,4"/>
+                  <path d="M 65 72 C 95 92, 165 128, 253 142 C 272 145, 282 147, 290 148" fill="none" stroke="#4f46e5" stroke-width="2.6" stroke-linecap="round"/>
+                  <text x="97" y="191" font-size="11.5" font-weight="600" text-anchor="middle">1</text>
+                  <text x="253" y="191" font-size="11.5" font-weight="600" text-anchor="middle">4</text>
+                  <text x="180" y="108" font-size="13" font-weight="700" font-style="italic" fill="#4f46e5">f(x)</text>
+                </svg>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="answer-btn" id="btn-ans-q4" onclick="toggleAnswer('ans-q4')">הצג סיכום תשובות סופיות</button>
+            </div>
+          </article>
+          <div class="pdf-workspace"><span>מקום לפתרון</span></div>
+          <div class="pdf-answers" id="ans-q4" hidden>
+            <div class="answer-heading">סיכום תשובות סופיות — שאלה 4</div>
+            <div class="final-badge">$\text{II} < \text{I} < \text{III}$</div>
+            <div class="answer-step">• עבור $0 < t < 1$ מתקיים $t^2 < t < 1 < \frac{1}{t}$.</div>
+            <div class="answer-step">• לכן לכל $x \in [1,4]$ מתקיים $(f(x))^2 < f(x) < \frac{1}{f(x)}$, ומכאן $\text{II} < \text{I} < \text{III}$.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q5 -->
+      <div class="pdf-page page-break-before" id="q5">
+        <div class="pdf-page-inner">
+          <article class="question-card">
+            <div class="question-header">
+              <div class="question-title-wrap">
+                <h3 class="question-num">שאלה 5</h3>
+                <span class="question-subtopic">פונקציה זוגית ונגזרתה האי-זוגית</span>
+              </div>
+              <span class="diff-badge diff-3">רמה 3 - מתקדם</span>
+            </div>
+            <div class="question-body">
+              <div class="question-text">
+                <p>בשרטוט מתואר גרף הפונקציה ה<strong>זוגית</strong> $f(x)$, החיובית לכל $x$, יורדת עבור $x < 0$ ועולה עבור $x > 0$ (מינימום ב-$x=0$).</p>
+                <p><strong>סדרו את שלושת הביטויים מהקטן אל הגדול ונמקו:</strong></p>
+                <div class="expr-grid">
+                  <div class="expr-card">$\text{I.}\ \int_{-3}^{3} f'(x)\,dx$</div>
+                  <div class="expr-card">$\text{II.}\ \int_{-3}^{0} f'(x)\,dx$</div>
+                  <div class="expr-card">$\text{III.}\ \int_{0}^{3} f'(x)\,dx$</div>
+                </div>
+              </div>
+              <div class="svg-box">
+                <svg viewBox="0 0 320 205" role="img" aria-label="גרף פונקציה זוגית חיובית עם מינימום ב-x=0">
+                  <defs><marker id="a5" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#475569"/></marker></defs>
+                  <line x1="18" y1="175" x2="302" y2="175" stroke="#475569" stroke-width="1.5" marker-end="url(#a5)"/>
+                  <line x1="160" y1="194" x2="160" y2="14" stroke="#475569" stroke-width="1.5" marker-end="url(#a5)"/>
+                  <text x="296" y="191" font-size="12.5" font-style="italic" fill="#334155">x</text>
+                  <text x="170" y="23" font-size="12.5" font-style="italic" fill="#334155">y</text>
+                  <line x1="70" y1="175" x2="70" y2="60" stroke="#94a3b8" stroke-dasharray="4,4"/>
+                  <line x1="250" y1="175" x2="250" y2="60" stroke="#94a3b8" stroke-dasharray="4,4"/>
+                  <path d="M 54 32 Q 160 226 266 32" fill="none" stroke="#4f46e5" stroke-width="2.6" stroke-linecap="round"/>
+                  <circle cx="160" cy="129" r="3.5" fill="#1e293b"/>
+                  <text x="70" y="191" font-size="11.5" font-weight="600" text-anchor="middle">-3</text>
+                  <text x="250" y="191" font-size="11.5" font-weight="600" text-anchor="middle">3</text>
+                  <text x="226" y="55" font-size="13" font-weight="700" font-style="italic" fill="#4f46e5">f(x)</text>
+                </svg>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="answer-btn" id="btn-ans-q5" onclick="toggleAnswer('ans-q5')">הצג סיכום תשובות סופיות</button>
+            </div>
+          </article>
+          <div class="pdf-workspace"><span>מקום לפתרון</span></div>
+          <div class="pdf-answers" id="ans-q5" hidden>
+            <div class="answer-heading">סיכום תשובות סופיות — שאלה 5</div>
+            <div class="final-badge">$\text{II} < \text{I} < \text{III}$</div>
+            <div class="answer-step">• $f$ זוגית ולכן $f'$ אי-זוגית, מכאן $\text{I} = \int_{-3}^3 f'(x)\,dx = 0$ (או: $f(3)-f(-3)=0$).</div>
+            <div class="answer-step">• ב-$[-3,0]$ הפונקציה יורדת ולכן $f'(x) < 0 \implies \text{II} < 0$.</div>
+            <div class="answer-step">• ב-$[0,3]$ הפונקציה עולה ולכן $f'(x) > 0 \implies \text{III} > 0$.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q6 -->
+      <div class="pdf-page page-break-before" id="q6">
+        <div class="pdf-page-inner">
+          <article class="question-card">
+            <div class="question-header">
+              <div class="question-title-wrap">
+                <h3 class="question-num">שאלה 6</h3>
+                <span class="question-subtopic">פונקציה אי-זוגית עולה ונגזרתה הזוגית</span>
+              </div>
+              <span class="diff-badge diff-3">רמה 3 - מתקדם</span>
+            </div>
+            <div class="question-body">
+              <div class="question-text">
+                <p>בשרטוט מתואר גרף הפונקציה ה<strong>אי-זוגית</strong> $f(x)$, העולה ממש בכל התחום ועוברת דרך ראשית הצירים $(0,0)$.</p>
+                <p><strong>סדרו את שלושת הביטויים מהקטן אל הגדול ונמקו:</strong></p>
+                <div class="expr-grid">
+                  <div class="expr-card">$\text{I.}\ \int_{-2}^{2} f(x)\,dx$</div>
+                  <div class="expr-card">$\text{II.}\ \int_{-2}^{2} f'(x)\,dx$</div>
+                  <div class="expr-card">$\text{III.}\ \int_{-2}^{0} f(x)\,dx$</div>
+                </div>
+              </div>
+              <div class="svg-box">
+                <svg viewBox="0 0 320 205" role="img" aria-label="גרף פונקציה אי-זוגית עולה ממש">
+                  <defs><marker id="a6" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#475569"/></marker></defs>
+                  <line x1="18" y1="103" x2="302" y2="103" stroke="#475569" stroke-width="1.5" marker-end="url(#a6)"/>
+                  <line x1="160" y1="194" x2="160" y2="14" stroke="#475569" stroke-width="1.5" marker-end="url(#a6)"/>
+                  <text x="296" y="120" font-size="12.5" font-style="italic" fill="#334155">x</text>
+                  <text x="170" y="23" font-size="12.5" font-style="italic" fill="#334155">y</text>
+                  <line x1="80" y1="103" x2="80" y2="160" stroke="#94a3b8" stroke-dasharray="4,4"/>
+                  <line x1="240" y1="103" x2="240" y2="46" stroke="#94a3b8" stroke-dasharray="4,4"/>
+                  <path d="M 52 182 C 92 152, 128 124, 160 103 C 192 82, 228 54, 268 24" fill="none" stroke="#4f46e5" stroke-width="2.6" stroke-linecap="round"/>
+                  <circle cx="160" cy="103" r="3.4" fill="#1e293b"/>
+                  <text x="80" y="94" font-size="11.5" font-weight="600" text-anchor="middle">-2</text>
+                  <text x="240" y="120" font-size="11.5" font-weight="600" text-anchor="middle">2</text>
+                  <text x="245" y="34" font-size="13" font-weight="700" font-style="italic" fill="#4f46e5">f(x)</text>
+                </svg>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="answer-btn" id="btn-ans-q6" onclick="toggleAnswer('ans-q6')">הצג סיכום תשובות סופיות</button>
+            </div>
+          </article>
+          <div class="pdf-workspace"><span>מקום לפתרון</span></div>
+          <div class="pdf-answers" id="ans-q6" hidden>
+            <div class="answer-heading">סיכום תשובות סופיות — שאלה 6</div>
+            <div class="final-badge">$\text{III} < \text{I} < \text{II}$</div>
+            <div class="answer-step">• $\text{III} < 0$ כי $f(x) < 0$ בתחום $[-2,0]$.</div>
+            <div class="answer-step">• $\text{I} = 0$ מאי-זוגיות $f(x)$ בתחום הסימטרי $[-2,2]$.</div>
+            <div class="answer-step">• $f(x)$ עולה ולכן $f'(x) > 0$ (וגם זוגית), כך ש-$\text{II} = f(2) - f(-2) = 2f(2) > 0$.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q7 -->
+      <div class="pdf-page page-break-before" id="q7">
+        <div class="pdf-page-inner">
+          <article class="question-card">
+            <div class="question-header">
+              <div class="question-title-wrap">
+                <h3 class="question-num">שאלה 7</h3>
+                <span class="question-subtopic">אסימפטוטה אופקית $y=1$, קטעים סמוכים ו-$\frac{1}{f(x)}$</span>
+              </div>
+              <span class="diff-badge diff-4">רמה 4 - מאתגר</span>
+            </div>
+            <div class="question-body">
+              <div class="question-text">
+                <p>בשרטוט מתואר גרף הפונקציה $f(x)$ עבור $x > 2$: הפונקציה חיובית, עולה ממש ושואפת מלמטה לאסימפטוטה אופקית $y=1$ (כלומר $0 < f(x) < 1$). נתון פרמטר $a > 2$.</p>
+                <p><strong>סדרו את שלושת הביטויים מהקטן אל הגדול ונמקו:</strong></p>
+                <div class="expr-grid">
+                  <div class="expr-card">$\text{I.}\ \int_{a}^{a+1} f(x)\,dx$</div>
+                  <div class="expr-card">$\text{II.}\ \int_{a+1}^{a+2} f(x)\,dx$</div>
+                  <div class="expr-card">$\text{III.}\ \int_{a}^{a+1} \frac{1}{f(x)}\,dx$</div>
+                </div>
+              </div>
+              <div class="svg-box">
+                <svg viewBox="0 0 320 205" role="img" aria-label="גרף פונקציה עולה אל אסימפטוטה אופקית y=1">
+                  <defs><marker id="a7" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#475569"/></marker></defs>
+                  <line x1="20" y1="175" x2="300" y2="175" stroke="#475569" stroke-width="1.5" marker-end="url(#a7)"/>
+                  <line x1="40" y1="194" x2="40" y2="14" stroke="#475569" stroke-width="1.5" marker-end="url(#a7)"/>
+                  <line x1="40" y1="56" x2="294" y2="56" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="6,4"/>
+                  <text x="32" y="60" font-size="11.5" font-weight="600" fill="#dc2626" text-anchor="end">1</text>
+                  <text x="290" y="48" font-size="11" font-weight="600" fill="#dc2626" text-anchor="end">y = 1</text>
+                  <path d="M 80 175 C 98 106, 148 74, 290 63" fill="none" stroke="#4f46e5" stroke-width="2.6" stroke-linecap="round"/>
+                  <line x1="145" y1="175" x2="145" y2="90" stroke="#94a3b8" stroke-dasharray="4,4"/>
+                  <line x1="200" y1="175" x2="200" y2="74" stroke="#94a3b8" stroke-dasharray="4,4"/>
+                  <line x1="255" y1="175" x2="255" y2="66" stroke="#94a3b8" stroke-dasharray="4,4"/>
+                  <text x="80" y="191" font-size="11.5" font-weight="600" text-anchor="middle">2</text>
+                  <text x="145" y="191" font-size="11" font-weight="600" text-anchor="middle">a</text>
+                  <text x="200" y="191" font-size="11" font-weight="600" text-anchor="middle">a+1</text>
+                  <text x="255" y="191" font-size="11" font-weight="600" text-anchor="middle">a+2</text>
+                  <text x="172" y="102" font-size="13" font-weight="700" font-style="italic" fill="#4f46e5">f(x)</text>
+                </svg>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="answer-btn" id="btn-ans-q7" onclick="toggleAnswer('ans-q7')">הצג סיכום תשובות סופיות</button>
+            </div>
+          </article>
+          <div class="pdf-workspace"><span>מקום לפתרון</span></div>
+          <div class="pdf-answers" id="ans-q7" hidden>
+            <div class="answer-heading">סיכום תשובות סופיות — שאלה 7</div>
+            <div class="final-badge">$\text{I} < \text{II} < \text{III}$</div>
+            <div class="answer-step">• $f(x)$ עולה ממש על שני קטעים באורך $1$, ולכן $\text{I} < \text{II}$.</div>
+            <div class="answer-step">• בנוסף $f(x) < 1$ ולכן $\text{II} < \int_{a+1}^{a+2} 1\,dx = 1$, בעוד $\frac{1}{f(x)} > 1$ ולכן $\text{III} > \int_a^{a+1} 1\,dx = 1$.</div>
+            <div class="answer-step">• מכאן $\text{I} < \text{II} < 1 < \text{III}$.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q8 -->
+      <div class="pdf-page page-break-before" id="q8">
+        <div class="pdf-page-inner">
+          <article class="question-card">
+            <div class="question-header">
+              <div class="question-title-wrap">
+                <h3 class="question-num">שאלה 8</h3>
+                <span class="question-subtopic">ערכים שליליים בתחום $-1 < f(x) < 0$</span>
+              </div>
+              <span class="diff-badge diff-4">רמה 4 - מאתגר</span>
+            </div>
+            <div class="question-body">
+              <div class="question-text">
+                <p>בשרטוט מתואר גרף הפונקציה $f(x)$ בקטע $[1, 4]$, הנמצא כולו בין הישר המקווקו $y=-1$ לציר ה-$x$ (כלומר $-1 < f(x) < 0$).</p>
+                <p><strong>סדרו את שלושת הביטויים מהקטן אל הגדול ונמקו:</strong></p>
+                <div class="expr-grid">
+                  <div class="expr-card">$\text{I.}\ \int_{1}^{4} f(x)\,dx$</div>
+                  <div class="expr-card">$\text{II.}\ \int_{1}^{4} (f(x))^2\,dx$</div>
+                  <div class="expr-card">$\text{III.}\ \int_{1}^{4} |f(x)|\,dx$</div>
+                </div>
+              </div>
+              <div class="svg-box">
+                <svg viewBox="0 0 320 205" role="img" aria-label="גרף פונקציה בין -1 ל-0 בקטע [1,4]">
+                  <defs><marker id="a8" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#475569"/></marker></defs>
+                  <line x1="20" y1="54" x2="300" y2="54" stroke="#475569" stroke-width="1.5" marker-end="url(#a8)"/>
+                  <line x1="48" y1="194" x2="48" y2="14" stroke="#475569" stroke-width="1.5" marker-end="url(#a8)"/>
+                  <line x1="48" y1="164" x2="292" y2="164" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="6,4"/>
+                  <text x="38" y="168" font-size="11.5" font-weight="600" fill="#dc2626" text-anchor="end">-1</text>
+                  <text x="288" y="179" font-size="11" font-weight="600" fill="#dc2626" text-anchor="end">y = -1</text>
+                  <line x1="98" y1="54" x2="98" y2="140" stroke="#94a3b8" stroke-dasharray="4,4"/>
+                  <line x1="252" y1="54" x2="252" y2="86" stroke="#94a3b8" stroke-dasharray="4,4"/>
+                  <path d="M 60 152 C 95 144, 175 112, 252 86 C 270 80, 282 74, 290 68" fill="none" stroke="#4f46e5" stroke-width="2.6" stroke-linecap="round"/>
+                  <text x="98" y="45" font-size="11.5" font-weight="600" text-anchor="middle">1</text>
+                  <text x="252" y="45" font-size="11.5" font-weight="600" text-anchor="middle">4</text>
+                  <text x="180" y="132" font-size="13" font-weight="700" font-style="italic" fill="#4f46e5">f(x)</text>
+                </svg>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="answer-btn" id="btn-ans-q8" onclick="toggleAnswer('ans-q8')">הצג סיכום תשובות סופיות</button>
+            </div>
+          </article>
+          <div class="pdf-workspace"><span>מקום לפתרון</span></div>
+          <div class="pdf-answers" id="ans-q8" hidden>
+            <div class="answer-heading">סיכום תשובות סופיות — שאלה 8</div>
+            <div class="final-badge">$\text{I} < \text{II} < \text{III}$</div>
+            <div class="answer-step">• $\text{I} < 0$ כי $f(x) < 0$ בקטע $[1,4]$.</div>
+            <div class="answer-step">• שני הביטויים האחרים חיוביים, אך כיוון ש-$0 < |f(x)| < 1$, העלאה בריבוע מקטינה את הערכים: $(f(x))^2 = |f(x)|^2 < |f(x)|$, ולכן $0 < \text{II} < \text{III}$.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q9 -->
+      <div class="pdf-page page-break-before" id="q9">
+        <div class="pdf-page-inner">
+          <article class="question-card">
+            <div class="question-header">
+              <div class="question-title-wrap">
+                <h3 class="question-num">שאלה 9</h3>
+                <span class="question-subtopic">הסקה מתוך גרף הנגזרת $f'(x)$ (בסגנון בגרות)</span>
+              </div>
+              <span class="diff-badge diff-5">רמה 5 - אתגר בגרות</span>
+            </div>
+            <div class="question-body">
+              <div class="question-text">
+                <p>בשרטוט מתואר <strong>גרף הנגזרת $f'(x)$</strong> עבור $x > 0$: הגרף שלילי בתחום $0 < x < 6$, חותך את ציר ה-$x$ ב-$x=6$ וחיובי עבור $x > 6$. נתון שגרף הפונקציה $f(x)$ משיק לציר ה-$x$ בנקודה $x=6$. נתון פרמטר $0 < a < 4$.</p>
+                <p><strong>סדרו את שלושת הביטויים מהקטן אל הגדול ונמקו:</strong></p>
+                <div class="expr-grid">
+                  <div class="expr-card">$\text{I.}\ \int_{a}^{a+1} f'(x)\,dx$</div>
+                  <div class="expr-card">$\text{II.}\ \int_{a}^{a+1} f(x)\,dx$</div>
+                  <div class="expr-card">$\text{III.}\ \int_{a+1}^{a+2} f(x)\,dx$</div>
+                </div>
+              </div>
+              <div class="svg-box">
+                <svg viewBox="0 0 320 205" role="img" aria-label="גרף הנגזרת f'(x) החותך את ציר ה-x ב-x=6">
+                  <defs><marker id="a9" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#475569"/></marker></defs>
+                  <line x1="20" y1="106" x2="300" y2="106" stroke="#475569" stroke-width="1.5" marker-end="url(#a9)"/>
+                  <line x1="48" y1="194" x2="48" y2="14" stroke="#475569" stroke-width="1.5" marker-end="url(#a9)"/>
+                  <path d="M 64 190 C 90 158, 152 128, 205 106 C 242 90, 266 60, 286 26" fill="none" stroke="#dc2626" stroke-width="2.6" stroke-linecap="round"/>
+                  <circle cx="205" cy="106" r="3.6" fill="#1e293b"/>
+                  <text x="205" y="125" font-size="12" font-weight="700" text-anchor="middle">6</text>
+                  <rect x="218" y="20" width="52" height="23" rx="6" fill="#fef2f2" stroke="#fca5a5"/>
+                  <text x="244" y="36" font-size="13" font-weight="800" font-style="italic" fill="#dc2626" text-anchor="middle">f'(x)</text>
+                </svg>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="answer-btn" id="btn-ans-q9" onclick="toggleAnswer('ans-q9')">הצג סיכום תשובות סופיות</button>
+            </div>
+          </article>
+          <div class="pdf-workspace"><span>מקום לפתרון</span></div>
+          <div class="pdf-answers" id="ans-q9" hidden>
+            <div class="answer-heading">סיכום תשובות סופיות — שאלה 9</div>
+            <div class="final-badge">$\text{I} < \text{III} < \text{II}$</div>
+            <div class="answer-step">• בתחום $[a, a+2] \subset (0, 6)$ מתקיים $f'(x) < 0$, ולכן $\text{I} = \int_a^{a+1} f'(x)\,dx < 0$.</div>
+            <div class="answer-step">• מכיוון ש-$f$ יורדת ב-$(0,6)$ עד למינימום $f(6)=0$ (משיקה לציר ה-$x$), הפונקציה $f(x)$ חיובית ויורדת ב-$(0, 6)$.</div>
+            <div class="answer-step">• לכן $\text{II}$ ו-$\text{III}$ חיוביים, ומכיוון ש-$f$ יורדת מתקיים $0 < \text{III} < \text{II}$.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q10 -->
+      <div class="pdf-page page-break-before" id="q10">
+        <div class="pdf-page-inner">
+          <article class="question-card">
+            <div class="question-header">
+              <div class="question-title-wrap">
+                <h3 class="question-num">שאלה 10</h3>
+                <span class="question-subtopic">פונקציה זוגית מעל $y=1$, נגזרת וטרנספורמציות</span>
+              </div>
+              <span class="diff-badge diff-5">רמה 5 - אתגר בגרות</span>
+            </div>
+            <div class="question-body">
+              <div class="question-text">
+                <p>בשרטוט מתואר גרף הפונקציה ה<strong>זוגית</strong> $f(x)$ המוגדרת לכל $x$, בעלת מקסימום ב-$(0, 4)$, יורדת עבור $x > 0$ עם אסימפטוטה אופקית $y=1$ (ולכן $f(x) > 1$ לכל $x$). נתון פרמטר $a > 1$.</p>
+                <p><strong>סדרו את שלושת הביטויים מהקטן אל הגדול ונמקו:</strong></p>
+                <div class="expr-grid">
+                  <div class="expr-card">$\text{I.}\ \int_{-a}^{a} f'(x)\,dx$</div>
+                  <div class="expr-card">$\text{II.}\ \int_{1}^{3} \frac{1}{f(x)}\,dx$</div>
+                  <div class="expr-card">$\text{III.}\ \int_{1}^{3} \sqrt{f(x)}\,dx$</div>
+                </div>
+              </div>
+              <div class="svg-box">
+                <svg viewBox="0 0 320 205" role="img" aria-label="גרף פונקציה זוגית עם מקסימום ב-(0,4) ואסימפטוטה y=1">
+                  <defs><marker id="a10" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#475569"/></marker></defs>
+                  <line x1="18" y1="175" x2="302" y2="175" stroke="#475569" stroke-width="1.5" marker-end="url(#a10)"/>
+                  <line x1="160" y1="194" x2="160" y2="14" stroke="#475569" stroke-width="1.5" marker-end="url(#a10)"/>
+                  <line x1="22" y1="142" x2="298" y2="142" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="6,4"/>
+                  <text x="294" y="135" font-size="11" font-weight="600" fill="#dc2626" text-anchor="end">y = 1</text>
+                  <path d="M 24 136 C 74 134, 114 110, 134 72 C 145 50, 152 43, 160 43 C 168 43, 175 50, 186 72 C 206 110, 246 134, 296 136" fill="none" stroke="#4f46e5" stroke-width="2.6" stroke-linecap="round"/>
+                  <circle cx="160" cy="43" r="3.5" fill="#1e293b"/>
+                  <text x="160" y="33" font-size="11" font-weight="600" text-anchor="middle">(0, 4)</text>
+                  <text x="200" y="191" font-size="11" font-weight="600" text-anchor="middle">1</text>
+                  <text x="260" y="191" font-size="11" font-weight="600" text-anchor="middle">3</text>
+                </svg>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="answer-btn" id="btn-ans-q10" onclick="toggleAnswer('ans-q10')">הצג סיכום תשובות סופיות</button>
+            </div>
+          </article>
+          <div class="pdf-workspace"><span>מקום לפתרון</span></div>
+          <div class="pdf-answers" id="ans-q10" hidden>
+            <div class="answer-heading">סיכום תשובות סופיות — שאלה 10</div>
+            <div class="final-badge">$\text{I} < \text{II} < \text{III}$</div>
+            <div class="answer-step">• $f(x)$ זוגית ולכן $f'(x)$ אי-זוגית, מכאן $\text{I} = \int_{-a}^{a} f'(x)\,dx = 0$.</div>
+            <div class="answer-step">• מאחר ש-$f(x) > 1$, מתקיים $0 < \frac{1}{f(x)} < 1 < \sqrt{f(x)}$, ולכן בקטע $[1,3]$ (אורכו $2$) מתקבל $0 < \text{II} < 2 < \text{III}$.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         TOPIC 2: INEQUALITIES & CONCAVITY (QUESTIONS 11-15)
+         ====================================================== -->
+    <section class="topic-section" id="topic2">
+      <div class="topic-banner t2">
+        <h2>נושא 2: אינטגרלים, אי-שוויון וקעירות (שאלות 11–15)</h2>
+        <p>העריכו את גודל האינטגרל בעזרת קעירות ובניות עזר — נסו תחילה ללא רמז לבחור בעצמכם את בניית העזר המתאימה</p>
+      </div>
+
+      <!-- Q11 -->
+      <div class="pdf-page page-break-before" id="q11">
+        <div class="pdf-page-inner">
+          <article class="question-card">
+            <div class="question-header">
+              <div class="question-title-wrap">
+                <h3 class="question-num">שאלה 11</h3>
+                <span class="question-subtopic">פונקציה עולה ממש – חסימה דו-צדדית</span>
+              </div>
+              <span class="diff-badge diff-1">רמה 1 - בסיסי</span>
+            </div>
+            <div class="question-body">
+              <div class="question-text">
+                <p>בשרטוט מתואר גרף הפונקציה $f(x)$ החיובית והעולה ממש בקטע $[2, 6]$, העוברת בנקודות $A(2, 3)$ ו-$B(6, 7)$.</p>
+                <p><strong>קבעו איזו מן הטענות הבאות נכונה בוודאות ונמקו:</strong></p>
+                <ul class="claims-list">
+                  <li>(1) $\int_2^6 f(x)\,dx < 12$</li>
+                  <li>(2) $12 < \int_2^6 f(x)\,dx < 28$</li>
+                  <li>(3) $\int_2^6 f(x)\,dx > 28$</li>
+                </ul>
+              </div>
+              <div class="svg-box">
+                <svg viewBox="0 0 320 205" role="img" aria-label="גרף פונקציה עולה ממש מ-A(2,3) אל B(6,7)">
+                  <defs><marker id="a11" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#475569"/></marker></defs>
+                  <line x1="20" y1="175" x2="300" y2="175" stroke="#475569" stroke-width="1.5" marker-end="url(#a11)"/>
+                  <line x1="45" y1="194" x2="45" y2="14" stroke="#475569" stroke-width="1.5" marker-end="url(#a11)"/>
+                  <line x1="105" y1="175" x2="105" y2="122" stroke="#94a3b8" stroke-dasharray="4,4"/>
+                  <line x1="245" y1="175" x2="245" y2="48" stroke="#94a3b8" stroke-dasharray="4,4"/>
+                  <path d="M 105 122 C 145 104, 200 72, 245 48" fill="none" stroke="#0d9488" stroke-width="2.7" stroke-linecap="round"/>
+                  <circle cx="105" cy="122" r="3.6" fill="#1e293b"/><circle cx="245" cy="48" r="3.6" fill="#1e293b"/>
+                  <text x="100" y="112" font-size="11.5" font-weight="600" text-anchor="end">A(2, 3)</text>
+                  <text x="245" y="38" font-size="11.5" font-weight="600" text-anchor="middle">B(6, 7)</text>
+                  <text x="105" y="191" font-size="11.5" font-weight="600" text-anchor="middle">2</text>
+                  <text x="245" y="191" font-size="11.5" font-weight="600" text-anchor="middle">6</text>
+                </svg>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="hint-btn" id="btn-hint-q11" onclick="toggleHint('hint-q11')">הצג רמז</button>
+              <button type="button" class="answer-btn" id="btn-ans-q11" onclick="toggleAnswer('ans-q11')">הצג סיכום תשובות סופיות</button>
+            </div>
+            <div class="hint-box" id="hint-q11" hidden>
+              <div class="hint-title">רמז לבניית עזר:</div>
+              בנו שני מלבנים (חסום וחוסם) בעלי בסיס על הקטע $[2, 6]$ והיעזרו בכך שהפונקציה עולה ממש.
+            </div>
+          </article>
+          <div class="pdf-workspace"><span>מקום לפתרון</span></div>
+          <div class="pdf-answers" id="ans-q11" hidden>
+            <div class="answer-heading">סיכום תשובות סופיות — שאלה 11</div>
+            <div class="answer-with-svg">
+              <div>
+                <div class="final-badge">טענה (2) נכונה: $12 < \int_2^6 f(x)\,dx < 28$</div>
+                <div class="answer-step">• <strong>מלבן חסום:</strong> בסיס $6-2=4$ וגובה $3$, שטחו $4 \cdot 3 = 12$. כיוון ש-$f$ עולה ממש, $f(x) > 3$ ב-$(2,6)$ ולכן האינטגרל גדול מ-$12$.</div>
+                <div class="answer-step">• <strong>מלבן חוסם:</strong> בסיס $4$ וגובה $7$, שטחו $4 \cdot 7 = 28$. כיוון ש-$f(x) < 7$ ב-$(2,6)$, האינטגרל קטן מ-$28$.</div>
+              </div>
+              <div class="svg-box">
+                <svg viewBox="0 0 280 185" role="img" aria-label="שרטוט עזר שאלה 11: מלבן חסום 12 ומלבן חוסם 28">
+                  <rect x="85" y="42" width="140" height="120" fill="rgba(99,102,241,0.08)" stroke="#4f46e5" stroke-width="1.5" stroke-dasharray="5,3"/>
+                  <rect x="85" y="112" width="140" height="50" fill="rgba(16,185,129,0.22)" stroke="#059669" stroke-width="1.5"/>
+                  <line x1="18" y1="162" x2="260" y2="162" stroke="#475569" stroke-width="1.4"/>
+                  <line x1="38" y1="176" x2="38" y2="14" stroke="#475569" stroke-width="1.4"/>
+                  <path d="M 85 112 C 125 94, 180 64, 225 42" fill="none" stroke="#0f766e" stroke-width="2.4"/>
+                  <text x="155" y="142" font-size="11" font-weight="700" fill="#047857" text-anchor="middle">מלבן חסום: 12</text>
+                  <text x="155" y="34" font-size="11" font-weight="700" fill="#4338ca" text-anchor="middle">מלבן חוסם: 28</text>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q12 -->
+      <div class="pdf-page page-break-before" id="q12">
+        <div class="pdf-page-inner">
+          <article class="question-card">
+            <div class="question-header">
+              <div class="question-title-wrap">
+                <h3 class="question-num">שאלה 12</h3>
+                <span class="question-subtopic">קעירות כלפי מטה ($f''(x)<0$)</span>
+              </div>
+              <span class="diff-badge diff-2">רמה 2 - בינוני</span>
+            </div>
+            <div class="question-body">
+              <div class="question-text">
+                <p>בשרטוט מתואר גרף הפונקציה $f(x)$, הרציפה והגזירה בתחום $x \ge 0$, העוברת בנקודות $A(0, 8)$ ו-$B(10, 3)$. נתון כי $f''(x) < 0$ לכל $x \in [0, 10]$.</p>
+                <p><strong>קבעו איזו מן הטענות הבאות נכונה ונמקו:</strong></p>
+                <ul class="claims-list">
+                  <li>(1) $\int_0^{10} f(x)\,dx > 55$</li>
+                  <li>(2) $\int_0^{10} f(x)\,dx < 55$</li>
+                </ul>
+              </div>
+              <div class="svg-box">
+                <svg viewBox="0 0 320 205" role="img" aria-label="גרף פונקציה קעורה מטה העוברת ב-A(0,8) ו-B(10,3)">
+                  <defs><marker id="a12" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#475569"/></marker></defs>
+                  <line x1="20" y1="175" x2="300" y2="175" stroke="#475569" stroke-width="1.5" marker-end="url(#a12)"/>
+                  <line x1="48" y1="194" x2="48" y2="14" stroke="#475569" stroke-width="1.5" marker-end="url(#a12)"/>
+                  <line x1="258" y1="175" x2="258" y2="124" stroke="#94a3b8" stroke-dasharray="4,4"/>
+                  <path d="M 48 44 C 122 40, 202 68, 258 124" fill="none" stroke="#0d9488" stroke-width="2.7" stroke-linecap="round"/>
+                  <circle cx="48" cy="44" r="3.6" fill="#1e293b"/><circle cx="258" cy="124" r="3.6" fill="#1e293b"/>
+                  <text x="58" y="38" font-size="11.5" font-weight="600">A(0, 8)</text>
+                  <text x="262" y="118" font-size="11.5" font-weight="600">B(10, 3)</text>
+                  <text x="258" y="191" font-size="11.5" font-weight="600" text-anchor="middle">10</text>
+                </svg>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="hint-btn" id="btn-hint-q12" onclick="toggleHint('hint-q12')">הצג רמז</button>
+              <button type="button" class="answer-btn" id="btn-ans-q12" onclick="toggleAnswer('ans-q12')">הצג סיכום תשובות סופיות</button>
+            </div>
+            <div class="hint-box" id="hint-q12" hidden>
+              <div class="hint-title">רמז לבניית עזר:</div>
+              חברו את הנקודות $A$ ו-$B$ בקטע ישר (מיתר), חשבו את שטח הטרפז ישר-הזווית שמתחתיו, והיעזרו בקעירות הפונקציה.
+            </div>
+          </article>
+          <div class="pdf-workspace"><span>מקום לפתרון</span></div>
+          <div class="pdf-answers" id="ans-q12" hidden>
+            <div class="answer-heading">סיכום תשובות סופיות — שאלה 12</div>
+            <div class="answer-with-svg">
+              <div>
+                <div class="final-badge">טענה (1) נכונה: $\int_0^{10} f(x)\,dx > 55$</div>
+                <div class="answer-step">• <strong>בניית עזר:</strong> טרפז ישר-זווית $OABC$ מתחת למיתר $AB$. שטחו $\frac{8+3}{2}\cdot 10 = 55$.</div>
+                <div class="answer-step">• מאחר ש-$f''(x)<0$ (קעורה כלפי מטה), גרף $f(x)$ נמצא כולו <strong>מעל</strong> המיתר $AB$, ולכן $\int_0^{10} f(x)\,dx > 55$.</div>
+              </div>
+              <div class="svg-box">
+                <svg viewBox="0 0 280 185" role="img" aria-label="שרטוט עזר שאלה 12: טרפז שטחו 55 מתחת לגרף">
+                  <polygon points="40,162 232,162 232,114 40,42" fill="rgba(16,185,129,0.2)" stroke="#059669" stroke-width="1.6" stroke-dasharray="5,3"/>
+                  <line x1="18" y1="162" x2="262" y2="162" stroke="#475569" stroke-width="1.4"/>
+                  <line x1="40" y1="176" x2="40" y2="14" stroke="#475569" stroke-width="1.4"/>
+                  <path d="M 40 42 C 108 38, 180 64, 232 114" fill="none" stroke="#0f766e" stroke-width="2.4"/>
+                  <text x="128" y="136" font-size="11.5" font-weight="700" fill="#047857" text-anchor="middle">טרפז: 55</text>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q13 -->
+      <div class="pdf-page page-break-before" id="q13">
+        <div class="pdf-page-inner">
+          <article class="question-card">
+            <div class="question-header">
+              <div class="question-title-wrap">
+                <h3 class="question-num">שאלה 13</h3>
+                <span class="question-subtopic">קעירות כלפי מעלה ($f''(x)>0$)</span>
+              </div>
+              <span class="diff-badge diff-3">רמה 3 - מתקדם</span>
+            </div>
+            <div class="question-body">
+              <div class="question-text">
+                <p>בשרטוט מתואר גרף הפונקציה $f(x)$ העולה ממש ו<strong>קעורה כלפי מעלה</strong> ($f''(x) > 0$) בקטע $[0, 6]$, העוברת בראשית הצירים $O(0, 0)$ ובנקודה $A(6, 12)$.</p>
+                <p><strong>קבעו האם מתקיים $\int_0^6 f(x)\,dx > 36$ או $\int_0^6 f(x)\,dx < 36$, ונמקו.</strong></p>
+              </div>
+              <div class="svg-box">
+                <svg viewBox="0 0 320 205" role="img" aria-label="גרף פונקציה קעורה מעלה מ-O(0,0) אל A(6,12)">
+                  <defs><marker id="a13" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#475569"/></marker></defs>
+                  <line x1="20" y1="175" x2="300" y2="175" stroke="#475569" stroke-width="1.5" marker-end="url(#a13)"/>
+                  <line x1="48" y1="194" x2="48" y2="14" stroke="#475569" stroke-width="1.5" marker-end="url(#a13)"/>
+                  <path d="M 48 175 C 122 172, 198 134, 252 46" fill="none" stroke="#0d9488" stroke-width="2.7" stroke-linecap="round"/>
+                  <circle cx="48" cy="175" r="3.4" fill="#1e293b"/><circle cx="252" cy="46" r="3.6" fill="#1e293b"/>
+                  <text x="36" y="191" font-size="11" font-weight="600">O(0,0)</text>
+                  <text x="252" y="36" font-size="11.5" font-weight="600" text-anchor="middle">A(6, 12)</text>
+                </svg>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="hint-btn" id="btn-hint-q13" onclick="toggleHint('hint-q13')">הצג רמז</button>
+              <button type="button" class="answer-btn" id="btn-ans-q13" onclick="toggleAnswer('ans-q13')">הצג סיכום תשובות סופיות</button>
+            </div>
+            <div class="hint-box" id="hint-q13" hidden>
+              <div class="hint-title">רמז לבניית עזר:</div>
+              חברו את ראשית הצירים $O(0, 0)$ לנקודה $A(6, 12)$ וחשבו את שטח המשולש ישר-הזווית שנוצר עם ציר ה-$x$.
+            </div>
+          </article>
+          <div class="pdf-workspace"><span>מקום לפתרון</span></div>
+          <div class="pdf-answers" id="ans-q13" hidden>
+            <div class="answer-heading">סיכום תשובות סופיות — שאלה 13</div>
+            <div class="answer-with-svg">
+              <div>
+                <div class="final-badge">$\int_0^6 f(x)\,dx < 36$</div>
+                <div class="answer-step">• <strong>בניית עזר:</strong> משולש ישר-זווית מתחת למיתר $OA$, שטחו $\frac{6 \cdot 12}{2} = 36$.</div>
+                <div class="answer-step">• מאחר ש-$f''(x) > 0$ (קעורה כלפי מעלה), הגרף נמצא <strong>מתחת</strong> למיתר $OA$, ולכן $\int_0^6 f(x)\,dx < 36$.</div>
+              </div>
+              <div class="svg-box">
+                <svg viewBox="0 0 280 185" role="img" aria-label="שרטוט עזר שאלה 13: משולש שטחו 36 מעל הגרף">
+                  <polygon points="40,162 232,162 232,42" fill="rgba(16,185,129,0.2)" stroke="#059669" stroke-width="1.6" stroke-dasharray="5,3"/>
+                  <line x1="18" y1="162" x2="262" y2="162" stroke="#475569" stroke-width="1.4"/>
+                  <line x1="40" y1="176" x2="40" y2="14" stroke="#475569" stroke-width="1.4"/>
+                  <path d="M 40 162 C 110 158, 180 124, 232 42" fill="none" stroke="#0f766e" stroke-width="2.4"/>
+                  <text x="168" y="138" font-size="11.5" font-weight="700" fill="#047857" text-anchor="middle">משולש: 36</text>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q14 -->
+      <div class="pdf-page page-break-before" id="q14">
+        <div class="pdf-page-inner">
+          <article class="question-card">
+            <div class="question-header">
+              <div class="question-title-wrap">
+                <h3 class="question-num">שאלה 14</h3>
+                <span class="question-subtopic">קעירות כלפי מטה ומקסימום – חסימה דו-צדדית</span>
+              </div>
+              <span class="diff-badge diff-4">רמה 4 - מאתגר</span>
+            </div>
+            <div class="question-body">
+              <div class="question-text">
+                <p>בשרטוט מתואר גרף הפונקציה $f(x)$ בקטע $[0, 8]$, העוברת ב-$A(0, 2)$, בנקודת המקסימום $M(4, 6)$ וב-$B(8, 2)$. נתון כי $f''(x) < 0$ לכל $x \in [0, 8]$.</p>
+                <p><strong>הוכיחו כי מתקיים:</strong></p>
+                <div style="text-align: center; font-size: 1.05rem;">$$32 < \int_0^8 f(x)\,dx < 48$$</div>
+              </div>
+              <div class="svg-box">
+                <svg viewBox="0 0 320 205" role="img" aria-label="גרף פונקציה קעורה מטה עם מקסימום M(4,6)">
+                  <defs><marker id="a14" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#475569"/></marker></defs>
+                  <line x1="20" y1="175" x2="300" y2="175" stroke="#475569" stroke-width="1.5" marker-end="url(#a14)"/>
+                  <line x1="48" y1="194" x2="48" y2="14" stroke="#475569" stroke-width="1.5" marker-end="url(#a14)"/>
+                  <path d="M 48 135 Q 152 -25 256 135" fill="none" stroke="#0d9488" stroke-width="2.7" stroke-linecap="round"/>
+                  <circle cx="48" cy="135" r="3.4" fill="#1e293b"/><circle cx="152" cy="55" r="3.6" fill="#1e293b"/><circle cx="256" cy="135" r="3.4" fill="#1e293b"/>
+                  <text x="56" y="130" font-size="11" font-weight="600">A(0,2)</text>
+                  <text x="152" y="44" font-size="11.5" font-weight="600" text-anchor="middle">M(4, 6)</text>
+                  <text x="260" y="130" font-size="11" font-weight="600">B(8,2)</text>
+                </svg>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="hint-btn" id="btn-hint-q14" onclick="toggleHint('hint-q14')">הצג רמז</button>
+              <button type="button" class="answer-btn" id="btn-ans-q14" onclick="toggleAnswer('ans-q14')">הצג סיכום תשובות סופיות</button>
+            </div>
+            <div class="hint-box" id="hint-q14" hidden>
+              <div class="hint-title">רמז לבניית עזר:</div>
+              לחסם התחתון בנו שני טרפזים בעזרת המיתרים $AM$ ו-$MB$; לחסם העליון בנו מלבן חוסם בגובה נקודת המקסימום $M$.
+            </div>
+          </article>
+          <div class="pdf-workspace"><span>מקום לפתרון</span></div>
+          <div class="pdf-answers" id="ans-q14" hidden>
+            <div class="answer-heading">סיכום תשובות סופיות — שאלה 14</div>
+            <div class="answer-with-svg">
+              <div>
+                <div class="final-badge">$32 < \int_0^8 f(x)\,dx < 48$</div>
+                <div class="answer-step">• <strong>חסם תחתון:</strong> כל אחד מהטרפזים תחת $AM$ ו-$MB$ שטחו $\frac{2+6}{2}\cdot 4 = 16$ וסכומם $32$. כיוון ש-$f''<0$, הגרף מעל שני המיתרים $\implies \int_0^8 f(x)\,dx > 32$.</div>
+                <div class="answer-step">• <strong>חסם עליון:</strong> כיוון ש-$M(4,6)$ מקסימום, הגרף מתחת ל-$y=6$ (למעט ב-$M$), לכן האינטגרל קטן משטח המלבן החוסם $8 \cdot 6 = 48$.</div>
+              </div>
+              <div class="svg-box">
+                <svg viewBox="0 0 280 185" role="img" aria-label="שרטוט עזר שאלה 14: שני טרפזים 32 ומלבן חוסם 48">
+                  <rect x="40" y="48" width="192" height="114" fill="rgba(99,102,241,0.08)" stroke="#4f46e5" stroke-width="1.5" stroke-dasharray="5,3"/>
+                  <polygon points="40,162 136,162 136,48 40,124" fill="rgba(16,185,129,0.2)" stroke="#059669" stroke-width="1.4"/>
+                  <polygon points="136,162 232,162 232,124 136,48" fill="rgba(16,185,129,0.2)" stroke="#059669" stroke-width="1.4"/>
+                  <line x1="18" y1="162" x2="262" y2="162" stroke="#475569" stroke-width="1.4"/>
+                  <line x1="40" y1="176" x2="40" y2="14" stroke="#475569" stroke-width="1.4"/>
+                  <path d="M 40 124 Q 136 -28 232 124" fill="none" stroke="#0f766e" stroke-width="2.4"/>
+                  <text x="136" y="140" font-size="11" font-weight="700" fill="#047857" text-anchor="middle">שני טרפזים: 32</text>
+                  <text x="136" y="38" font-size="11" font-weight="700" fill="#4338ca" text-anchor="middle">מלבן: 48</text>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q15 -->
+      <div class="pdf-page page-break-before" id="q15">
+        <div class="pdf-page-inner">
+          <article class="question-card">
+            <div class="question-header">
+              <div class="question-title-wrap">
+                <h3 class="question-num">שאלה 15</h3>
+                <span class="question-subtopic">חסימה בין מיתר למשיק בנקודת אמצע</span>
+              </div>
+              <span class="diff-badge diff-5">רמה 5 - אתגר בגרות</span>
+            </div>
+            <div class="question-body">
+              <div class="question-text">
+                <p>בשרטוט מתואר גרף הפונקציה $f(x)$ החיובית, העולה ממש והקעורה כלפי מטה ($f''(x) < 0$) בקטע $[0, 6]$. הגרף עובר בנקודות $A(0, 1)$, $M(3, 5)$ ו-$B(6, 7)$, ונתון כי שיפוע המשיק לגרף בנקודה $M(3, 5)$ הוא $1$.</p>
+                <p><strong>הוכיחו כי מתקיים:</strong></p>
+                <div style="text-align: center; font-size: 1.05rem;">$$24 < \int_0^6 f(x)\,dx < 30$$</div>
+              </div>
+              <div class="svg-box">
+                <svg viewBox="0 0 320 205" role="img" aria-label="גרף פונקציה קעורה מטה העוברת ב-A(0,1), M(3,5) ו-B(6,7)">
+                  <defs><marker id="a15" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#475569"/></marker></defs>
+                  <line x1="20" y1="175" x2="300" y2="175" stroke="#475569" stroke-width="1.5" marker-end="url(#a15)"/>
+                  <line x1="48" y1="194" x2="48" y2="14" stroke="#475569" stroke-width="1.5" marker-end="url(#a15)"/>
+                  <!-- Scale: x: 48 + 34*x, y: 175 - 18*y -->
+                  <path d="M 48 157 Q 130 92 252 49" fill="none" stroke="#0d9488" stroke-width="2.7" stroke-linecap="round"/>
+                  <circle cx="48" cy="157" r="3.4" fill="#1e293b"/><circle cx="150" cy="85" r="3.6" fill="#1e293b"/><circle cx="252" cy="49" r="3.6" fill="#1e293b"/>
+                  <text x="56" y="164" font-size="11" font-weight="600">A(0,1)</text>
+                  <text x="150" y="74" font-size="11" font-weight="600" text-anchor="middle">M(3,5)</text>
+                  <text x="252" y="38" font-size="11" font-weight="600" text-anchor="middle">B(6,7)</text>
+                </svg>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="hint-btn" id="btn-hint-q15" onclick="toggleHint('hint-q15')">הצג רמז</button>
+              <button type="button" class="answer-btn" id="btn-ans-q15" onclick="toggleAnswer('ans-q15')">הצג סיכום תשובות סופיות</button>
+            </div>
+            <div class="hint-box" id="hint-q15" hidden>
+              <div class="hint-title">רמז לבניית עזר:</div>
+              חסמו את השטח מלמטה באמצעות טרפז הנשען על המיתר $AB$, ומלמעלה באמצעות טרפז הנשען על המשיק לגרף בנקודה $M(3, 5)$ (מצאו את משוואת המשיק ואת שיעורי ה-$y$ שלו ב-$x=0$ וב-$x=6$).
+            </div>
+          </article>
+          <div class="pdf-workspace"><span>מקום לפתרון</span></div>
+          <div class="pdf-answers" id="ans-q15" hidden>
+            <div class="answer-heading">סיכום תשובות סופיות — שאלה 15</div>
+            <div class="answer-with-svg">
+              <div>
+                <div class="final-badge">$24 < \int_0^6 f(x)\,dx < 30$</div>
+                <div class="answer-step">• <strong>חסם תחתון (טרפז מתחת למיתר $AB$):</strong> שטחו $\frac{1+7}{2}\cdot 6 = 24$. כיוון ש-$f''<0$, הגרף מעל המיתר $\implies \int_0^6 f(x)\,dx > 24$.</div>
+                <div class="answer-step">• <strong>חסם עליון (טרפז מתחת למשיק ב-$M$):</strong> משוואת המשיק ב-$M(3,5)$ בשיפוע $1$ היא $y = x + 2$, העוברת ב-$(0,2)$ וב-$(6,8)$. כיוון ש-$f''<0$, הגרף מתחת למשיק, ולכן האינטגרל קטן משטח הטרפז $\frac{2+8}{2}\cdot 6 = 30$.</div>
+              </div>
+              <div class="svg-box">
+                <svg viewBox="0 0 280 185" role="img" aria-label="שרטוט עזר שאלה 15: טרפז מיתר 24 וטרפז משיק 30">
+                  <polygon points="40,162 232,162 232,34 40,130" fill="rgba(245,158,11,0.18)" stroke="#d97706" stroke-width="1.5"/>
+                  <polygon points="40,162 232,162 232,50 40,146" fill="rgba(16,185,129,0.2)" stroke="#059669" stroke-width="1.5" stroke-dasharray="5,3"/>
+                  <line x1="18" y1="162" x2="262" y2="162" stroke="#475569" stroke-width="1.4"/>
+                  <line x1="40" y1="176" x2="40" y2="14" stroke="#475569" stroke-width="1.4"/>
+                  <path d="M 40 146 Q 118 86 232 50" fill="none" stroke="#0f766e" stroke-width="2.4"/>
+                  <text x="150" y="140" font-size="10.5" font-weight="700" fill="#047857" text-anchor="middle">טרפז מיתר: 24</text>
+                  <text x="135" y="42" font-size="10.5" font-weight="700" fill="#b45309" text-anchor="middle">טרפז משיק: 30</text>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         TOPIC 3: TRANSFORMATIONS (QUESTIONS 16-27)
+         ====================================================== -->
+    <section class="topic-section" id="topic3">
+      <div class="topic-banner t3">
+        <h2>נושא 3: חישוב שטחים ואינטגרלים לאחר טרנספורמציות (שאלות 16–27)</h2>
+        <p>שאלות 16–21: טרנספורמציה אחת בכל שאלה (כל 6 הסוגים) | שאלות 22–27: שילוב 2 טרנספורמציות, זוגיות ואי-זוגיות</p>
+      </div>
+
+      <!-- Q16 -->
+      <div class="pdf-page page-break-before" id="q16">
+        <div class="pdf-page-inner">
+          <article class="question-card">
+            <div class="question-header">
+              <div class="question-title-wrap">
+                <h3 class="question-num">שאלה 16</h3>
+                <span class="question-subtopic">הזזה אנכית</span>
+              </div>
+              <span class="diff-badge diff-1">רמה 1 - בסיסי</span>
+            </div>
+            <div class="question-body">
+              <div class="question-text">
+                <p>בשרטוט מתואר גרף הפונקציה החיובית $f(x)$ בקטע $[1, 5]$. השטח הצבוע מתחת לגרף הוא $S = 12$ (כלומר $\int_1^5 f(x)\,dx = 12$), ונתון כי $f(x) > 2$ לכל $x \in [1, 5]$.</p>
+                <ul class="claims-list t3">
+                  <li>א. חשבו את $\int_1^5 (f(x) + 3)\,dx$.</li>
+                  <li>ב. חשבו את השטח המוגבל בין גרף הפונקציה $g(x) = f(x) - 2$, ציר ה-$x$ והישרים $x=1$ ו-$x=5$.</li>
+                </ul>
+              </div>
+              <div class="svg-box">
+                <svg viewBox="0 0 320 205" role="img" aria-label="גרף f(x) מעל y=2 בקטע [1,5] עם שטח S=12">
+                  <defs><marker id="a16" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#475569"/></marker></defs>
+                  <line x1="20" y1="175" x2="300" y2="175" stroke="#475569" stroke-width="1.5" marker-end="url(#a16)"/>
+                  <line x1="45" y1="194" x2="45" y2="14" stroke="#475569" stroke-width="1.5" marker-end="url(#a16)"/>
+                  <path d="M 90 175 L 90 92 C 140 50, 200 105, 250 75 L 250 175 Z" fill="rgba(124,58,237,0.16)"/>
+                  <line x1="45" y1="125" x2="290" y2="125" stroke="#dc2626" stroke-width="1.3" stroke-dasharray="5,4"/>
+                  <text x="36" y="129" font-size="11" font-weight="600" fill="#dc2626" text-anchor="end">2</text>
+                  <path d="M 70 104 C 80 98, 85 95, 90 92 C 140 50, 200 105, 250 75 C 265 66, 275 62, 285 60" fill="none" stroke="#7c3aed" stroke-width="2.6"/>
+                  <line x1="90" y1="175" x2="90" y2="92" stroke="#94a3b8" stroke-dasharray="4,4"/>
+                  <line x1="250" y1="175" x2="250" y2="75" stroke="#94a3b8" stroke-dasharray="4,4"/>
+                  <text x="170" y="148" font-size="13" font-weight="700" fill="#6d28d9" text-anchor="middle">S = 12</text>
+                  <text x="90" y="191" font-size="11.5" font-weight="600" text-anchor="middle">1</text>
+                  <text x="250" y="191" font-size="11.5" font-weight="600" text-anchor="middle">5</text>
+                </svg>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="answer-btn" id="btn-ans-q16" onclick="toggleAnswer('ans-q16')">הצג סיכום תשובות סופיות</button>
+            </div>
+          </article>
+          <div class="pdf-workspace"><span>מקום לפתרון</span></div>
+          <div class="pdf-answers" id="ans-q16" hidden>
+            <div class="answer-heading">סיכום תשובות סופיות — שאלה 16</div>
+            <div class="final-badge">א. $24$ | ב. $4$</div>
+            <div class="answer-step">• <strong>סעיף א':</strong> $\int_1^5 (f(x)+3)\,dx = 12 + 3\cdot(5-1) = 12 + 12 = 24$.</div>
+            <div class="answer-step">• <strong>סעיף ב':</strong> מאחר ש-$f(x) > 2$, מתקיים $g(x) = f(x)-2 > 0$ בקטע, ולכן השטח הוא $\int_1^5 (f(x)-2)\,dx = 12 - 2\cdot 4 = 4$.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q17 -->
+      <div class="pdf-page page-break-before" id="q17">
+        <div class="pdf-page-inner">
+          <article class="question-card">
+            <div class="question-header">
+              <div class="question-title-wrap">
+                <h3 class="question-num">שאלה 17</h3>
+                <span class="question-subtopic">הזזה אופקית</span>
+              </div>
+              <span class="diff-badge diff-1">רמה 1 - בסיסי</span>
+            </div>
+            <div class="question-body">
+              <div class="question-text">
+                <p>בשרטוט מתואר גרף הפונקציה $f(x)$ בקטע $[0, 6]$ החותכת את ציר ה-$x$ ב-$x=4$. השטח מעל ציר ה-$x$ בקטע $[0, 4]$ הוא $S_1 = 9$, והשטח מתחת לציר ה-$x$ בקטע $[4, 6]$ הוא $S_2 = 4$.</p>
+                <ul class="claims-list t3">
+                  <li>א. חשבו את $\int_2^6 f(x - 2)\,dx$.</li>
+                  <li>ב. חשבו את $\int_{-1}^5 f(x + 1)\,dx$.</li>
+                </ul>
+              </div>
+              <div class="svg-box">
+                <svg viewBox="0 0 320 205" role="img" aria-label="גרף f(x) על [0,6] עם S1=9 מעל הציר ו-S2=4 מתחת לציר">
+                  <defs><marker id="a17" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#475569"/></marker></defs>
+                  <line x1="20" y1="115" x2="300" y2="115" stroke="#475569" stroke-width="1.5" marker-end="url(#a17)"/>
+                  <line x1="48" y1="194" x2="48" y2="14" stroke="#475569" stroke-width="1.5" marker-end="url(#a17)"/>
+                  <path d="M 48 115 C 88 30, 148 30, 188 115 Z" fill="rgba(124,58,237,0.16)"/>
+                  <path d="M 188 115 C 210 165, 236 165, 258 115 Z" fill="rgba(239,68,68,0.16)"/>
+                  <path d="M 48 115 C 88 30, 148 30, 188 115 C 210 165, 236 165, 258 115" fill="none" stroke="#7c3aed" stroke-width="2.6"/>
+                  <text x="118" y="88" font-size="12" font-weight="700" fill="#6d28d9" text-anchor="middle">S₁ = 9</text>
+                  <text x="223" y="142" font-size="12" font-weight="700" fill="#dc2626" text-anchor="middle">S₂ = 4</text>
+                  <text x="188" y="132" font-size="11.5" font-weight="600" text-anchor="middle">4</text>
+                  <text x="258" y="106" font-size="11.5" font-weight="600" text-anchor="middle">6</text>
+                </svg>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="answer-btn" id="btn-ans-q17" onclick="toggleAnswer('ans-q17')">הצג סיכום תשובות סופיות</button>
+            </div>
+          </article>
+          <div class="pdf-workspace"><span>מקום לפתרון</span></div>
+          <div class="pdf-answers" id="ans-q17" hidden>
+            <div class="answer-heading">סיכום תשובות סופיות — שאלה 17</div>
+            <div class="final-badge">א. $9$ | ב. $5$</div>
+            <div class="answer-step">• <strong>סעיף א':</strong> הזזה של $2$ יחידות ימינה משמרת את השטח: $\int_2^6 f(x-2)\,dx = \int_0^4 f(t)\,dt = S_1 = 9$.</div>
+            <div class="answer-step">• <strong>סעיף ב':</strong> הזזה של יחידה אחת שמאלה: $\int_{-1}^5 f(x+1)\,dx = \int_0^6 f(t)\,dt = S_1 - S_2 = 9 - 4 = 5$.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q18 -->
+      <div class="pdf-page page-break-before" id="q18">
+        <div class="pdf-page-inner">
+          <article class="question-card">
+            <div class="question-header">
+              <div class="question-title-wrap">
+                <h3 class="question-num">שאלה 18</h3>
+                <span class="question-subtopic">כיווץ ומתיחה אנכית</span>
+              </div>
+              <span class="diff-badge diff-1">רמה 1 - בסיסי</span>
+            </div>
+            <div class="question-body">
+              <div class="question-text">
+                <p>בשרטוט מתואר גרף הפונקציה $f(x)$ החותכת את ציר ה-$x$ ב-$x=-2, 1, 4$. השטח מעל הציר בקטע $[-2, 1]$ הוא $S_1 = 6$, והשטח מתחת לציר בקטע $[1, 4]$ הוא $S_2 = 10$.</p>
+                <ul class="claims-list t3">
+                  <li>א. חשבו את $\int_{-2}^4 \frac{1}{2}f(x)\,dx$.</li>
+                  <li>ב. חשבו את השטח הכולל המוגבל בין גרף הפונקציה $g(x) = 3f(x)$, ציר ה-$x$ והישרים $x=-2$ ו-$x=4$.</li>
+                </ul>
+              </div>
+              <div class="svg-box">
+                <svg viewBox="0 0 320 205" role="img" aria-label="גרף f(x) על [-2,4] עם S1=6 ו-S2=10">
+                  <defs><marker id="a18" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#475569"/></marker></defs>
+                  <line x1="18" y1="100" x2="302" y2="100" stroke="#475569" stroke-width="1.5" marker-end="url(#a18)"/>
+                  <line x1="130" y1="194" x2="130" y2="14" stroke="#475569" stroke-width="1.5" marker-end="url(#a18)"/>
+                  <!-- x=-2 (62), x=1 (164), x=4 (266) -->
+                  <path d="M 62 100 C 92 42, 134 42, 164 100 Z" fill="rgba(124,58,237,0.16)"/>
+                  <path d="M 164 100 C 194 185, 236 185, 266 100 Z" fill="rgba(239,68,68,0.16)"/>
+                  <path d="M 62 100 C 92 42, 134 42, 164 100 C 194 185, 236 185, 266 100" fill="none" stroke="#7c3aed" stroke-width="2.6"/>
+                  <text x="112" y="82" font-size="11.5" font-weight="700" fill="#6d28d9" text-anchor="middle">S₁ = 6</text>
+                  <text x="215" y="142" font-size="11.5" font-weight="700" fill="#dc2626" text-anchor="middle">S₂ = 10</text>
+                  <text x="62" y="117" font-size="11.5" font-weight="600" text-anchor="middle">-2</text>
+                  <text x="164" y="92" font-size="11.5" font-weight="600" text-anchor="middle">1</text>
+                  <text x="266" y="92" font-size="11.5" font-weight="600" text-anchor="middle">4</text>
+                </svg>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="answer-btn" id="btn-ans-q18" onclick="toggleAnswer('ans-q18')">הצג סיכום תשובות סופיות</button>
+            </div>
+          </article>
+          <div class="pdf-workspace"><span>מקום לפתרון</span></div>
+          <div class="pdf-answers" id="ans-q18" hidden>
+            <div class="answer-heading">סיכום תשובות סופיות — שאלה 18</div>
+            <div class="final-badge">א. $-2$ | ב. $48$</div>
+            <div class="answer-step">• <strong>סעיף א':</strong> $\int_{-2}^4 f(x)\,dx = 6 - 10 = -4$, ולכן לאחר כיווץ אנכי פי $2$ מתקבל $\frac{1}{2}(-4) = -2$.</div>
+            <div class="answer-step">• <strong>סעיף ב':</strong> מתיחה אנכית פי $3$ מכפילה כל שטח פי $3$, ולכן השטח הכולל הוא $3(S_1 + S_2) = 3(6 + 10) = 48$.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q19 -->
+      <div class="pdf-page page-break-before" id="q19">
+        <div class="pdf-page-inner">
+          <article class="question-card">
+            <div class="question-header">
+              <div class="question-title-wrap">
+                <h3 class="question-num">שאלה 19</h3>
+                <span class="question-subtopic">כיווץ ומתיחה אופקית</span>
+              </div>
+              <span class="diff-badge diff-2">רמה 2 - בינוני</span>
+            </div>
+            <div class="question-body">
+              <div class="question-text">
+                <p>בשרטוט מתואר גרף הפונקציה החיובית $f(x)$ בקטע $[0, 6]$ עם שטח צבוע $S = 18$ (כלומר $\int_0^6 f(x)\,dx = 18$).</p>
+                <ul class="claims-list t3">
+                  <li>א. חשבו את $\int_0^3 f(2x)\,dx$.</li>
+                  <li>ב. חשבו את $\int_0^{12} f\left(\frac{x}{2}\right)\,dx$.</li>
+                </ul>
+              </div>
+              <div class="svg-box">
+                <svg viewBox="0 0 320 205" role="img" aria-label="גרף f(x) חיובית בקטע [0,6] עם שטח S=18">
+                  <defs><marker id="a19" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#475569"/></marker></defs>
+                  <line x1="20" y1="175" x2="300" y2="175" stroke="#475569" stroke-width="1.5" marker-end="url(#a19)"/>
+                  <line x1="48" y1="194" x2="48" y2="14" stroke="#475569" stroke-width="1.5" marker-end="url(#a19)"/>
+                  <path d="M 48 175 L 48 118 C 110 38, 195 45, 258 108 L 258 175 Z" fill="rgba(124,58,237,0.16)"/>
+                  <path d="M 48 118 C 110 38, 195 45, 258 108" fill="none" stroke="#7c3aed" stroke-width="2.6"/>
+                  <line x1="258" y1="175" x2="258" y2="108" stroke="#94a3b8" stroke-dasharray="4,4"/>
+                  <text x="153" y="135" font-size="13" font-weight="700" fill="#6d28d9" text-anchor="middle">S = 18</text>
+                  <text x="258" y="191" font-size="11.5" font-weight="600" text-anchor="middle">6</text>
+                </svg>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="answer-btn" id="btn-ans-q19" onclick="toggleAnswer('ans-q19')">הצג סיכום תשובות סופיות</button>
+            </div>
+          </article>
+          <div class="pdf-workspace"><span>מקום לפתרון</span></div>
+          <div class="pdf-answers" id="ans-q19" hidden>
+            <div class="answer-heading">סיכום תשובות סופיות — שאלה 19</div>
+            <div class="final-badge">א. $9$ | ב. $36$</div>
+            <div class="answer-step">• <strong>סעיף א':</strong> כיווץ אופקי פי $2$ מקטין את השטח פי $2$: $\int_0^3 f(2x)\,dx = \frac{1}{2}\int_0^6 f(t)\,dt = 9$.</div>
+            <div class="answer-step">• <strong>סעיף ב':</strong> מתיחה אופקית פי $2$ מגדילה את השטח פי $2$: $\int_0^{12} f\left(\frac{x}{2}\right)\,dx = 2\int_0^6 f(t)\,dt = 36$.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q20 -->
+      <div class="pdf-page page-break-before" id="q20">
+        <div class="pdf-page-inner">
+          <article class="question-card">
+            <div class="question-header">
+              <div class="question-title-wrap">
+                <h3 class="question-num">שאלה 20</h3>
+                <span class="question-subtopic">שיקוף ביחס לציר ה-$x$</span>
+              </div>
+              <span class="diff-badge diff-2">רמה 2 - בינוני</span>
+            </div>
+            <div class="question-body">
+              <div class="question-text">
+                <p>בשרטוט מתואר גרף הפונקציה $f(x)$ החותכת את ציר ה-$x$ ב-$x=2$. בקטע $[-1, 2]$ הפונקציה מעל הציר ושטחה $S_1 = 8$; בקטע $[2, 5]$ הפונקציה מתחת לציר ושטחה $S_2 = 5$.</p>
+                <ul class="claims-list t3">
+                  <li>א. חשבו את $\int_{-1}^5 (-f(x))\,dx$.</li>
+                  <li>ב. חשבו את השטח המוגבל בין גרף הפונקציה $f(x)$ לבין גרף הפונקציה $g(x) = -f(x)$ בתחום $-1 \le x \le 2$.</li>
+                </ul>
+              </div>
+              <div class="svg-box">
+                <svg viewBox="0 0 320 205" role="img" aria-label="גרף f(x) על [-1,5] עם S1=8 ו-S2=5">
+                  <defs><marker id="a20" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#475569"/></marker></defs>
+                  <line x1="18" y1="108" x2="302" y2="108" stroke="#475569" stroke-width="1.5" marker-end="url(#a20)"/>
+                  <line x1="100" y1="194" x2="100" y2="14" stroke="#475569" stroke-width="1.5" marker-end="url(#a20)"/>
+                  <path d="M 65 108 C 95 36, 140 36, 170 108 Z" fill="rgba(124,58,237,0.16)"/>
+                  <path d="M 170 108 C 200 165, 240 165, 270 108 Z" fill="rgba(239,68,68,0.16)"/>
+                  <path d="M 65 108 C 95 36, 140 36, 170 108 C 200 165, 240 165, 270 108" fill="none" stroke="#7c3aed" stroke-width="2.6"/>
+                  <text x="122" y="84" font-size="11.5" font-weight="700" fill="#6d28d9" text-anchor="middle">S₁ = 8</text>
+                  <text x="220" y="138" font-size="11.5" font-weight="700" fill="#dc2626" text-anchor="middle">S₂ = 5</text>
+                  <text x="65" y="124" font-size="11" font-weight="600" text-anchor="middle">-1</text>
+                  <text x="170" y="99" font-size="11" font-weight="600" text-anchor="middle">2</text>
+                  <text x="270" y="99" font-size="11" font-weight="600" text-anchor="middle">5</text>
+                </svg>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="answer-btn" id="btn-ans-q20" onclick="toggleAnswer('ans-q20')">הצג סיכום תשובות סופיות</button>
+            </div>
+          </article>
+          <div class="pdf-workspace"><span>מקום לפתרון</span></div>
+          <div class="pdf-answers" id="ans-q20" hidden>
+            <div class="answer-heading">סיכום תשובות סופיות — שאלה 20</div>
+            <div class="final-badge">א. $-3$ | ב. $16$</div>
+            <div class="answer-step">• <strong>סעיף א':</strong> $\int_{-1}^5 f(x)\,dx = 8 - 5 = 3$, ולכן שיקוף ביחס לציר ה-$x$ נותן $-3$.</div>
+            <div class="answer-step">• <strong>סעיף ב':</strong> בקטע $[-1, 2]$ מתקיים $f(x) \ge 0 \ge -f(x)$, ולכן השטח ביניהן הוא $\int_{-1}^2 [f(x) - (-f(x))]\,dx = 2 \cdot 8 = 16$.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q21 -->
+      <div class="pdf-page page-break-before" id="q21">
+        <div class="pdf-page-inner">
+          <article class="question-card">
+            <div class="question-header">
+              <div class="question-title-wrap">
+                <h3 class="question-num">שאלה 21</h3>
+                <span class="question-subtopic">שיקוף ביחס לציר ה-$y$</span>
+              </div>
+              <span class="diff-badge diff-2">רמה 2 - בינוני</span>
+            </div>
+            <div class="question-body">
+              <div class="question-text">
+                <p>בשרטוט מתואר גרף הפונקציה $f(x)$ (שאינה זוגית ואינה אי-זוגית): בקטע $[1, 4]$ הגרף מעל ציר ה-$x$ ושטחו $S_1 = 7$; בקטע $[-4, -1]$ הגרף מתחת לציר ה-$x$ ושטחו $S_2 = 3$.</p>
+                <ul class="claims-list t3">
+                  <li>א. חשבו את $\int_{-4}^{-1} f(-x)\,dx$.</li>
+                  <li>ב. חשבו את $\int_{1}^{4} f(-x)\,dx$.</li>
+                </ul>
+              </div>
+              <div class="svg-box">
+                <svg viewBox="0 0 320 205" role="img" aria-label="גרף f(x) עם S2=3 ב-[-4,-1] ו-S1=7 ב-[1,4]">
+                  <defs><marker id="a21" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#475569"/></marker></defs>
+                  <line x1="18" y1="108" x2="302" y2="108" stroke="#475569" stroke-width="1.5" marker-end="url(#a21)"/>
+                  <line x1="160" y1="194" x2="160" y2="14" stroke="#475569" stroke-width="1.5" marker-end="url(#a21)"/>
+                  <!-- [-4,-1]: 52..133, [1,4]: 187..268 -->
+                  <path d="M 52 108 L 52 146 C 80 162, 108 148, 133 136 L 133 108 Z" fill="rgba(239,68,68,0.16)"/>
+                  <path d="M 187 108 L 187 68 C 215 36, 245 48, 268 72 L 268 108 Z" fill="rgba(124,58,237,0.16)"/>
+                  <path d="M 42 142 C 75 162, 118 144, 160 108 C 192 70, 232 32, 278 78" fill="none" stroke="#7c3aed" stroke-width="2.6"/>
+                  <text x="92" y="135" font-size="11.5" font-weight="700" fill="#dc2626" text-anchor="middle">S₂ = 3</text>
+                  <text x="228" y="88" font-size="11.5" font-weight="700" fill="#6d28d9" text-anchor="middle">S₁ = 7</text>
+                  <text x="52" y="99" font-size="11" font-weight="600" text-anchor="middle">-4</text>
+                  <text x="133" y="99" font-size="11" font-weight="600" text-anchor="middle">-1</text>
+                  <text x="187" y="124" font-size="11" font-weight="600" text-anchor="middle">1</text>
+                  <text x="268" y="124" font-size="11" font-weight="600" text-anchor="middle">4</text>
+                </svg>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="answer-btn" id="btn-ans-q21" onclick="toggleAnswer('ans-q21')">הצג סיכום תשובות סופיות</button>
+            </div>
+          </article>
+          <div class="pdf-workspace"><span>מקום לפתרון</span></div>
+          <div class="pdf-answers" id="ans-q21" hidden>
+            <div class="answer-heading">סיכום תשובות סופיות — שאלה 21</div>
+            <div class="final-badge">א. $7$ | ב. $-3$</div>
+            <div class="answer-step">• <strong>סעיף א':</strong> שיקוף ביחס לציר ה-$y$ מעתיק את הקטע $[1, 4]$ אל $[-4, -1]$ באותו גובה: $\int_{-4}^{-1} f(-x)\,dx = \int_1^4 f(t)\,dt = 7$.</div>
+            <div class="answer-step">• <strong>סעיף ב':</strong> הקטע $[-4, -1]$ משתקף אל $[1, 4]$: $\int_1^4 f(-x)\,dx = \int_{-4}^{-1} f(t)\,dt = -3$.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q22 -->
+      <div class="pdf-page page-break-before" id="q22">
+        <div class="pdf-page-inner">
+          <article class="question-card">
+            <div class="question-header">
+              <div class="question-title-wrap">
+                <h3 class="question-num">שאלה 22</h3>
+                <span class="question-subtopic">הזזה אופקית + הזזה אנכית</span>
+              </div>
+              <span class="diff-badge diff-3">רמה 3 - מתקדם</span>
+            </div>
+            <div class="question-body">
+              <div class="question-text">
+                <p>בשרטוט מתואר גרף הפונקציה $f(x)$ בקטע $[0, 4]$ החותכת את ציר ה-$x$ ב-$x=3$. השטח מעל הציר בקטע $[0, 3]$ הוא $S_1 = 10$, והשטח מתחת לציר בקטע $[3, 4]$ הוא $S_2 = 2$.</p>
+                <ul class="claims-list t3">
+                  <li>א. חשבו את $\int_2^6 (f(x-2) + 4)\,dx$.</li>
+                  <li>ב. מצאו ערך של פרמטר $k$ כך שיתקיים $\int_{-3}^{1} (f(x+3) + k)\,dx = 0$.</li>
+                </ul>
+              </div>
+              <div class="svg-box">
+                <svg viewBox="0 0 320 205" role="img" aria-label="גרף f(x) על [0,4] עם S1=10 ו-S2=2">
+                  <defs><marker id="a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#475569"/></marker></defs>
+                  <line x1="20" y1="125" x2="300" y2="125" stroke="#475569" stroke-width="1.5" marker-end="url(#a22)"/>
+                  <line x1="48" y1="194" x2="48" y2="14" stroke="#475569" stroke-width="1.5" marker-end="url(#a22)"/>
+                  <path d="M 48 125 C 88 26, 165 26, 205 125 Z" fill="rgba(124,58,237,0.16)"/>
+                  <path d="M 205 125 C 222 166, 242 166, 258 125 Z" fill="rgba(239,68,68,0.16)"/>
+                  <path d="M 48 125 C 88 26, 165 26, 205 125 C 222 166, 242 166, 258 125" fill="none" stroke="#7c3aed" stroke-width="2.6"/>
+                  <text x="126" y="92" font-size="12" font-weight="700" fill="#6d28d9" text-anchor="middle">S₁ = 10</text>
+                  <text x="232" y="148" font-size="11.5" font-weight="700" fill="#dc2626" text-anchor="middle">S₂ = 2</text>
+                  <text x="205" y="142" font-size="11.5" font-weight="600" text-anchor="middle">3</text>
+                  <text x="258" y="116" font-size="11.5" font-weight="600" text-anchor="middle">4</text>
+                </svg>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="answer-btn" id="btn-ans-q22" onclick="toggleAnswer('ans-q22')">הצג סיכום תשובות סופיות</button>
+            </div>
+          </article>
+          <div class="pdf-workspace"><span>מקום לפתרון</span></div>
+          <div class="pdf-answers" id="ans-q22" hidden>
+            <div class="answer-heading">סיכום תשובות סופיות — שאלה 22</div>
+            <div class="final-badge">א. $24$ | ב. $k = -2$</div>
+            <div class="answer-step">• תחילה: $\int_0^4 f(t)\,dt = 10 - 2 = 8$.</div>
+            <div class="answer-step">• <strong>סעיף א':</strong> $\int_2^6 f(x-2)\,dx + \int_2^6 4\,dx = 8 + 4\cdot 4 = 24$.</div>
+            <div class="answer-step">• <strong>סעיף ב':</strong> $\int_{-3}^1 f(x+3)\,dx + 4k = 8 + 4k = 0 \implies k = -2$.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q23 -->
+      <div class="pdf-page page-break-before" id="q23">
+        <div class="pdf-page-inner">
+          <article class="question-card">
+            <div class="question-header">
+              <div class="question-title-wrap">
+                <h3 class="question-num">שאלה 23</h3>
+                <span class="question-subtopic">כיווץ אופקי + הזזה אנכית ושיקוף</span>
+              </div>
+              <span class="diff-badge diff-3">רמה 3 - מתקדם</span>
+            </div>
+            <div class="question-body">
+              <div class="question-text">
+                <p>בשרטוט מתואר גרף הפונקציה החיובית $f(x)$ בקטע $[2, 8]$, השטח הצבוע מתחתיה הוא $S = 15$ (כלומר $\int_2^8 f(x)\,dx = 15$), ונתון כי $f(x) < 6$ לכל $x \in [2, 8]$ (קו מקווקו ב-$y=6$).</p>
+                <ul class="claims-list t3">
+                  <li>א. חשבו את $\int_1^4 (f(2x) + 3)\,dx$.</li>
+                  <li>ב. חשבו את השטח המוגבל בין גרף הפונקציה $g(x) = 6 - f(2x)$ לבין ציר ה-$x$ בתחום $1 \le x \le 4$.</li>
+                </ul>
+              </div>
+              <div class="svg-box">
+                <svg viewBox="0 0 320 205" role="img" aria-label="גרף f(x) מתחת ל-y=6 בקטע [2,8] עם שטח S=15">
+                  <defs><marker id="a23" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#475569"/></marker></defs>
+                  <line x1="20" y1="175" x2="300" y2="175" stroke="#475569" stroke-width="1.5" marker-end="url(#a23)"/>
+                  <line x1="45" y1="194" x2="45" y2="14" stroke="#475569" stroke-width="1.5" marker-end="url(#a23)"/>
+                  <line x1="45" y1="52" x2="292" y2="52" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="6,4"/>
+                  <text x="36" y="56" font-size="11.5" font-weight="600" fill="#dc2626" text-anchor="end">6</text>
+                  <path d="M 90 175 L 90 112 C 145 70, 205 74, 256 122 L 256 175 Z" fill="rgba(124,58,237,0.16)"/>
+                  <path d="M 90 112 C 145 70, 205 74, 256 122" fill="none" stroke="#7c3aed" stroke-width="2.6"/>
+                  <text x="173" y="142" font-size="13" font-weight="700" fill="#6d28d9" text-anchor="middle">S = 15</text>
+                  <text x="90" y="191" font-size="11.5" font-weight="600" text-anchor="middle">2</text>
+                  <text x="256" y="191" font-size="11.5" font-weight="600" text-anchor="middle">8</text>
+                </svg>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="answer-btn" id="btn-ans-q23" onclick="toggleAnswer('ans-q23')">הצג סיכום תשובות סופיות</button>
+            </div>
+          </article>
+          <div class="pdf-workspace"><span>מקום לפתרון</span></div>
+          <div class="pdf-answers" id="ans-q23" hidden>
+            <div class="answer-heading">סיכום תשובות סופיות — שאלה 23</div>
+            <div class="final-badge">א. $16.5$ | ב. $10.5$</div>
+            <div class="answer-step">• <strong>סעיף א':</strong> $\int_1^4 f(2x)\,dx = \frac{1}{2}\cdot 15 = 7.5$, בתוספת מלבן $3\cdot(4-1)=9$ מתקבל $16.5$.</div>
+            <div class="answer-step">• <strong>סעיף ב':</strong> מאחר ש-$2x \in [2, 8]$, מתקיים $f(2x) < 6 \implies g(x) > 0$, ולכן השטח הוא $\int_1^4 (6 - f(2x))\,dx = 6\cdot 3 - 7.5 = 10.5$.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q24 -->
+      <div class="pdf-page page-break-before" id="q24">
+        <div class="pdf-page-inner">
+          <article class="question-card">
+            <div class="question-header">
+              <div class="question-title-wrap">
+                <h3 class="question-num">שאלה 24</h3>
+                <span class="question-subtopic">שיקוף ציר $x$, מתיחה אנכית ופונקציה זוגית</span>
+              </div>
+              <span class="diff-badge diff-4">רמה 4 - מאתגר</span>
+            </div>
+            <div class="question-body">
+              <div class="question-text">
+                <p>בשרטוט מתואר חלק מגרף הפונקציה ה<strong>זוגית</strong> $f(x)$ בתחום $x \ge 0$ בלבד: בקטע $[0, 3]$ הגרף מעל ציר ה-$x$ ושטחו $S_1 = 9$, ובקטע $[3, 5]$ הגרף מתחת לציר ה-$x$ ושטחו $S_2 = 4$.</p>
+                <ul class="claims-list t3">
+                  <li>א. חשבו את $\int_{-5}^{5} (-2f(x))\,dx$.</li>
+                  <li>ב. חשבו את $\int_{-3}^{3} (5 - f(x))\,dx$.</li>
+                </ul>
+              </div>
+              <div class="svg-box">
+                <svg viewBox="0 0 320 205" role="img" aria-label="חלק מגרף פונקציה זוגית ב-x>=0 עם S1=9 ו-S2=4">
+                  <defs><marker id="a24" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#475569"/></marker></defs>
+                  <line x1="20" y1="115" x2="300" y2="115" stroke="#475569" stroke-width="1.5" marker-end="url(#a24)"/>
+                  <line x1="56" y1="194" x2="56" y2="14" stroke="#475569" stroke-width="1.5" marker-end="url(#a24)"/>
+                  <path d="M 56 115 L 56 46 C 110 46, 152 74, 188 115 Z" fill="rgba(124,58,237,0.16)"/>
+                  <path d="M 188 115 C 210 165, 238 165, 260 115 Z" fill="rgba(239,68,68,0.16)"/>
+                  <path d="M 56 46 C 110 46, 152 74, 188 115 C 210 165, 238 165, 260 115" fill="none" stroke="#7c3aed" stroke-width="2.6"/>
+                  <text x="112" y="92" font-size="12" font-weight="700" fill="#6d28d9" text-anchor="middle">S₁ = 9</text>
+                  <text x="224" y="142" font-size="11.5" font-weight="700" fill="#dc2626" text-anchor="middle">S₂ = 4</text>
+                  <text x="188" y="106" font-size="11.5" font-weight="600" text-anchor="middle">3</text>
+                  <text x="260" y="106" font-size="11.5" font-weight="600" text-anchor="middle">5</text>
+                </svg>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="answer-btn" id="btn-ans-q24" onclick="toggleAnswer('ans-q24')">הצג סיכום תשובות סופיות</button>
+            </div>
+          </article>
+          <div class="pdf-workspace"><span>מקום לפתרון</span></div>
+          <div class="pdf-answers" id="ans-q24" hidden>
+            <div class="answer-heading">סיכום תשובות סופיות — שאלה 24</div>
+            <div class="final-badge">א. $-20$ | ב. $12$</div>
+            <div class="answer-step">• <strong>סעיף א':</strong> מאחר ש-$f$ זוגית, $\int_{-5}^5 f(x)\,dx = 2(9 - 4) = 10$, ולכן הכפלה ב-$-2$ נותנת $-20$.</div>
+            <div class="answer-step">• <strong>סעיף ב':</strong> $\int_{-3}^3 5\,dx - 2\int_0^3 f(x)\,dx = 5\cdot 6 - 2\cdot 9 = 30 - 18 = 12$.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q25 -->
+      <div class="pdf-page page-break-before" id="q25">
+        <div class="pdf-page-inner">
+          <article class="question-card">
+            <div class="question-header">
+              <div class="question-title-wrap">
+                <h3 class="question-num">שאלה 25</h3>
+                <span class="question-subtopic">כיווץ אופקי + הזזה אופקית ושיקוף ציר $y$</span>
+              </div>
+              <span class="diff-badge diff-4">רמה 4 - מאתגר</span>
+            </div>
+            <div class="question-body">
+              <div class="question-text">
+                <p>בשרטוט מתואר גרף הפונקציה החיובית $f(x)$ בקטע $[0, 6]$ עם שטח צבוע $S = 24$ (כלומר $\int_0^6 f(x)\,dx = 24$).</p>
+                <ul class="claims-list t3">
+                  <li>א. חשבו את $\int_1^4 f(2x - 2)\,dx$.</li>
+                  <li>ב. חשבו את $\int_0^3 f(6 - 2x)\,dx$.</li>
+                </ul>
+              </div>
+              <div class="svg-box">
+                <svg viewBox="0 0 320 205" role="img" aria-label="גרף f(x) חיובית בקטע [0,6] עם שטח S=24">
+                  <defs><marker id="a25" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#475569"/></marker></defs>
+                  <line x1="20" y1="175" x2="300" y2="175" stroke="#475569" stroke-width="1.5" marker-end="url(#a25)"/>
+                  <line x1="48" y1="194" x2="48" y2="14" stroke="#475569" stroke-width="1.5" marker-end="url(#a25)"/>
+                  <path d="M 48 175 L 48 92 C 115 36, 195 54, 258 84 L 258 175 Z" fill="rgba(124,58,237,0.16)"/>
+                  <path d="M 48 92 C 115 36, 195 54, 258 84" fill="none" stroke="#7c3aed" stroke-width="2.6"/>
+                  <line x1="258" y1="175" x2="258" y2="84" stroke="#94a3b8" stroke-dasharray="4,4"/>
+                  <text x="153" y="132" font-size="13" font-weight="700" fill="#6d28d9" text-anchor="middle">S = 24</text>
+                  <text x="258" y="191" font-size="11.5" font-weight="600" text-anchor="middle">6</text>
+                </svg>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="answer-btn" id="btn-ans-q25" onclick="toggleAnswer('ans-q25')">הצג סיכום תשובות סופיות</button>
+            </div>
+          </article>
+          <div class="pdf-workspace"><span>מקום לפתרון</span></div>
+          <div class="pdf-answers" id="ans-q25" hidden>
+            <div class="answer-heading">סיכום תשובות סופיות — שאלה 25</div>
+            <div class="final-badge">א. $12$ | ב. $12$</div>
+            <div class="answer-step">• <strong>סעיף א':</strong> $2x - 2 = 2(x-1)$ — כיווץ אופקי פי $2$ והזזה ימינה ב-$1$; ההזזה משמרת שטח והכיווץ מחלק ב-$2$, ולכן $\frac{24}{2} = 12$.</div>
+            <div class="answer-step">• <strong>סעיף ב':</strong> $6 - 2x = -2(x-3)$ — שיקוף ביחס לציר ה-$y$, כיווץ אופקי פי $2$ והזזה ימינה ב-$3$; השיקוף וההזזה משמרים שטח והכיווץ מחלק ב-$2$, ולכן $\frac{24}{2} = 12$.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q26 -->
+      <div class="pdf-page page-break-before" id="q26">
+        <div class="pdf-page-inner">
+          <article class="question-card">
+            <div class="question-header">
+              <div class="question-title-wrap">
+                <h3 class="question-num">שאלה 26</h3>
+                <span class="question-subtopic">שיקוף ציר $y$, הזזה אופקית ואנכית + פונקציה אי-זוגית</span>
+              </div>
+              <span class="diff-badge diff-5">רמה 5 - אתגר בגרות</span>
+            </div>
+            <div class="question-body">
+              <div class="question-text">
+                <p>בשרטוט מתואר חלק מגרף הפונקציה ה<strong>אי-זוגית</strong> $f(x)$ בתחום $x \ge 0$ בלבד: בקטע $[0, 4]$ הגרף מעל ציר ה-$x$ ושטחו $S_1 = 11$, ובקטע $[4, 7]$ הגרף מתחת לציר ה-$x$ ושטחו $S_2 = 5$.</p>
+                <ul class="claims-list t3">
+                  <li>א. חשבו את $\int_{-7}^{4} f(-x)\,dx$.</li>
+                  <li>ב. חשבו את $\int_{-2}^{9} (f(x - 2) + 2)\,dx$.</li>
+                </ul>
+              </div>
+              <div class="svg-box">
+                <svg viewBox="0 0 320 205" role="img" aria-label="חלק מגרף פונקציה אי-זוגית ב-x>=0 עם S1=11 ו-S2=5">
+                  <defs><marker id="a26" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#475569"/></marker></defs>
+                  <line x1="20" y1="115" x2="300" y2="115" stroke="#475569" stroke-width="1.5" marker-end="url(#a26)"/>
+                  <line x1="48" y1="194" x2="48" y2="14" stroke="#475569" stroke-width="1.5" marker-end="url(#a26)"/>
+                  <path d="M 48 115 C 84 30, 146 30, 182 115 Z" fill="rgba(124,58,237,0.16)"/>
+                  <path d="M 182 115 C 208 168, 240 168, 266 115 Z" fill="rgba(239,68,68,0.16)"/>
+                  <path d="M 48 115 C 84 30, 146 30, 182 115 C 208 168, 240 168, 266 115" fill="none" stroke="#7c3aed" stroke-width="2.6"/>
+                  <text x="115" y="88" font-size="12" font-weight="700" fill="#6d28d9" text-anchor="middle">S₁ = 11</text>
+                  <text x="224" y="142" font-size="11.5" font-weight="700" fill="#dc2626" text-anchor="middle">S₂ = 5</text>
+                  <text x="182" y="106" font-size="11.5" font-weight="600" text-anchor="middle">4</text>
+                  <text x="266" y="106" font-size="11.5" font-weight="600" text-anchor="middle">7</text>
+                </svg>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="answer-btn" id="btn-ans-q26" onclick="toggleAnswer('ans-q26')">הצג סיכום תשובות סופיות</button>
+            </div>
+          </article>
+          <div class="pdf-workspace"><span>מקום לפתרון</span></div>
+          <div class="pdf-answers" id="ans-q26" hidden>
+            <div class="answer-heading">סיכום תשובות סופיות — שאלה 26</div>
+            <div class="final-badge">א. $-5$ | ב. $17$</div>
+            <div class="answer-step">• <strong>סעיף א':</strong> בשיקוף ציר $y$ מתקבל $\int_{-4}^7 f(t)\,dt = \int_{-4}^4 f(t)\,dt + \int_4^7 f(t)\,dt = 0 + (-5) = -5$ (מאי-זוגיות $f$).</div>
+            <div class="answer-step">• <strong>סעיף ב':</strong> בהזזה אופקית $\int_{-2}^9 f(x-2)\,dx = \int_{-4}^7 f(t)\,dt = -5$, ובתוספת הזזה אנכית $\int_{-2}^9 2\,dx = 2\cdot 11 = 22$, סה"כ $-5 + 22 = 17$.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q27 -->
+      <div class="pdf-page page-break-before" id="q27">
+        <div class="pdf-page-inner">
+          <article class="question-card">
+            <div class="question-header">
+              <div class="question-title-wrap">
+                <h3 class="question-num">שאלה 27</h3>
+                <span class="question-subtopic">שילוב כיווץ אופקי, מתיחה אנכית, שיקוף ופונקציה זוגית</span>
+              </div>
+              <span class="diff-badge diff-5">רמה 5 - אתגר בגרות</span>
+            </div>
+            <div class="question-body">
+              <div class="question-text">
+                <p>בשרטוט מתואר חלק מגרף הפונקציה ה<strong>זוגית</strong> $f(x)$ בתחום $x \ge 0$ בלבד, כאשר $f(x) > 0$ לכל $x \in [-6, 6]$. נתון כי השטח בקטע $[0, 2]$ הוא $6$ ($\int_0^2 f(x)\,dx = 6$) והשטח הכולל בקטע $[0, 6]$ הוא $18$ ($\int_0^6 f(x)\,dx = 18$).</p>
+                <ul class="claims-list t3">
+                  <li>א. חשבו את $\int_{-3}^{-1} (2f(2x) - 3)\,dx$.</li>
+                  <li>ב. נתונות הפונקציות $h(x) = f(3x)$ ו-$g(x) = -f(3x)$. חשבו את השטח הכלוא בין גרף הפונקציה $h(x)$ לבין גרף הפונקציה $g(x)$ בתחום $-2 \le x \le 2$.</li>
+                </ul>
+              </div>
+              <div class="svg-box">
+                <svg viewBox="0 0 320 205" role="img" aria-label="חלק מגרף פונקציה זוגית חיובית על [0,6] עם שטח 6 ב-[0,2] ו-18 ב-[0,6]">
+                  <defs><marker id="a27" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#475569"/></marker></defs>
+                  <line x1="20" y1="175" x2="300" y2="175" stroke="#475569" stroke-width="1.5" marker-end="url(#a27)"/>
+                  <line x1="48" y1="194" x2="48" y2="14" stroke="#475569" stroke-width="1.5" marker-end="url(#a27)"/>
+                  <!-- [0,2]: 48..118, [2,6]: 118..258 -->
+                  <path d="M 48 175 L 48 76 C 72 76, 94 84, 118 96 L 118 175 Z" fill="rgba(124,58,237,0.22)"/>
+                  <path d="M 118 175 L 118 96 C 168 62, 218 68, 258 106 L 258 175 Z" fill="rgba(16,185,129,0.16)"/>
+                  <path d="M 48 76 C 72 76, 94 84, 118 96 C 168 62, 218 68, 258 106" fill="none" stroke="#7c3aed" stroke-width="2.6"/>
+                  <line x1="118" y1="175" x2="118" y2="96" stroke="#94a3b8" stroke-dasharray="4,4"/>
+                  <line x1="258" y1="175" x2="258" y2="106" stroke="#94a3b8" stroke-dasharray="4,4"/>
+                  <text x="83" y="142" font-size="11.5" font-weight="700" fill="#6d28d9" text-anchor="middle">6</text>
+                  <text x="188" y="142" font-size="11.5" font-weight="700" fill="#047857" text-anchor="middle">12</text>
+                  <text x="118" y="191" font-size="11.5" font-weight="600" text-anchor="middle">2</text>
+                  <text x="258" y="191" font-size="11.5" font-weight="600" text-anchor="middle">6</text>
+                </svg>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button type="button" class="answer-btn" id="btn-ans-q27" onclick="toggleAnswer('ans-q27')">הצג סיכום תשובות סופיות</button>
+            </div>
+          </article>
+          <div class="pdf-workspace"><span>מקום לפתרון</span></div>
+          <div class="pdf-answers" id="ans-q27" hidden>
+            <div class="answer-heading">סיכום תשובות סופיות — שאלה 27</div>
+            <div class="final-badge">א. $6$ | ב. $24$</div>
+            <div class="answer-step">• <strong>סעיף א':</strong> $\int_{-3}^{-1} 2f(2x)\,dx = 2\cdot\frac{1}{2}\int_{-6}^{-2} f(t)\,dt = \int_2^6 f(t)\,dt = 18 - 6 = 12$ (מזוגיות). מחסירים את המלבן $3\cdot((-1)-(-3)) = 6$ ומקבלים $12 - 6 = 6$.</div>
+            <div class="answer-step">• <strong>סעיף ב':</strong> בתחום $[-2, 2]$ מתקיים $3x \in [-6, 6]$ ולכן $f(3x) > 0 > -f(3x)$. השטח הוא $\int_{-2}^2 2f(3x)\,dx = 4\int_0^2 f(3x)\,dx = 4\cdot\frac{1}{3}\int_0^6 f(t)\,dt = \frac{4}{3}\cdot 18 = 24$.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    // Update --header-height CSS variable dynamically for desktop sticky offset
+    function updateHeaderHeight() {
+      try {
+        var header = document.getElementById('mainHeader');
+        if (header) {
+          var h = header.getBoundingClientRect().height;
+          document.documentElement.style.setProperty('--header-height', Math.ceil(h) + 'px');
+        }
+      } catch (e) {
+        // Fallback handled by CSS default
+      }
+    }
+
+    // Toggle individual answer box
+    function toggleAnswer(ansId) {
+      var ans = document.getElementById(ansId);
+      var btn = document.getElementById('btn-' + ansId);
+      if (!ans || !btn) return;
+      var isHidden = ans.hasAttribute('hidden');
+      if (isHidden) {
+        ans.removeAttribute('hidden');
+        btn.textContent = 'הסתר סיכום תשובות סופיות';
+      } else {
+        ans.setAttribute('hidden', '');
+        btn.textContent = 'הצג סיכום תשובות סופיות';
+      }
+      syncToggleAllLabel();
+    }
+
+    // Sync global toggle button text
+    function syncToggleAllLabel() {
+      var allAns = document.querySelectorAll('.pdf-answers');
+      var allOpen = true;
+      for (var i = 0; i < allAns.length; i++) {
+        if (allAns[i].hasAttribute('hidden')) {
+          allOpen = false;
+          break;
+        }
+      }
+      var globalBtn = document.getElementById('toggleAllBtn');
+      if (globalBtn) {
+        globalBtn.textContent = allOpen ? 'הסתר את כל התשובות' : 'הצג את כל התשובות';
+      }
+    }
+
+    // Toggle all answers globally
+    function toggleAllAnswers() {
+      var allAns = document.querySelectorAll('.pdf-answers');
+      var anyHidden = false;
+      for (var i = 0; i < allAns.length; i++) {
+        if (allAns[i].hasAttribute('hidden')) {
+          anyHidden = true;
+          break;
+        }
+      }
+      for (var j = 0; j < allAns.length; j++) {
+        var ansId = allAns[j].id;
+        var btn = document.getElementById('btn-' + ansId);
+        if (anyHidden) {
+          allAns[j].removeAttribute('hidden');
+          if (btn) btn.textContent = 'הסתר סיכום תשובות סופיות';
+        } else {
+          allAns[j].setAttribute('hidden', '');
+          if (btn) btn.textContent = 'הצג סיכום תשובות סופיות';
+        }
+      }
+      syncToggleAllLabel();
+    }
+
+    // Toggle hint box for Topic 2 questions
+    function toggleHint(hintId) {
+      var box = document.getElementById(hintId);
+      var btn = document.getElementById('btn-' + hintId);
+      if (!box || !btn) return;
+      var isHidden = box.hasAttribute('hidden');
+      if (isHidden) {
+        box.removeAttribute('hidden');
+        btn.textContent = 'הסתר רמז';
+      } else {
+        box.setAttribute('hidden', '');
+        btn.textContent = 'הצג רמז';
+      }
+    }
+
+    // Toggle method highlights accordion
+    function toggleMethodAccordion() {
+      var btn = document.getElementById('methodAccordionBtn');
+      var content = document.getElementById('methodAccordionContent');
+      if (!btn || !content) return;
+      var isHidden = content.hasAttribute('hidden');
+      if (isHidden) {
+        content.removeAttribute('hidden');
+        btn.setAttribute('aria-expanded', 'true');
+      } else {
+        content.setAttribute('hidden', '');
+        btn.setAttribute('aria-expanded', 'false');
+      }
+    }
+
+    // Dual-mode Vector PDF Print handlers
+    function printWithSolutions() {
+      document.body.classList.remove('print-questions-only');
+      window.print();
+    }
+
+    function printQuestionsOnly() {
+      document.body.classList.add('print-questions-only');
+      window.print();
+    }
+
+    window.onafterprint = function () {
+      document.body.classList.remove('print-questions-only');
+    };
+
+    // KaTeX auto-render helper
+    function renderAllMath() {
+      if (typeof renderMathInElement === 'function') {
+        try {
+          renderMathInElement(document.body, {
+            delimiters: [
+              { left: '$$', right: '$$', display: true },
+              { left: '$', right: '$', display: false }
+            ],
+            throwOnError: false
+          });
+        } catch (err) {
+          console.error('KaTeX render error:', err);
+        }
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', function () {
+      updateHeaderHeight();
+      window.addEventListener('resize', updateHeaderHeight);
+      renderAllMath();
+    });
+
+    window.addEventListener('load', function () {
+      updateHeaderHeight();
+      renderAllMath();
+    });
+  </script>
+</body>
+</html>

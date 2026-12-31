@@ -229,16 +229,16 @@ def copy_images():
         print('Warning: images/ directory does not exist. No images copied.')
     log_event('Copied images')
 
-def copy_quizes():
-    """Copy quizes to the output directory."""
-    quizes_dist = os.path.join(DIST_DIR, 'quizes')
-    if os.path.exists(quizes_dist):
-        shutil.rmtree(quizes_dist)
-    if os.path.exists('quizes'):
-        shutil.copytree('quizes', quizes_dist)
+def copy_ext_links():
+    """Copy ext_links to the output directory."""
+    ext_links_dist = os.path.join(DIST_DIR, 'ext_links')
+    if os.path.exists(ext_links_dist):
+        shutil.rmtree(ext_links_dist)
+    if os.path.exists('ext_links'):
+        shutil.copytree('ext_links', ext_links_dist)
     else:
-        print('Warning: quizes/ directory does not exist. No quizes copied.')
-    log_event('Copied quizes')
+        print('Warning: ext_links/ directory does not exist. No ext_links copied.')
+    log_event('Copied ext_links')
 
 
 def main():
@@ -256,7 +256,7 @@ def main():
     generate_calendars(classes)
     copy_static()
     copy_images()
-    copy_quizes()
+    copy_ext_links()
     log_event('Site built successfully!')
     print('site built successfully!')
 
