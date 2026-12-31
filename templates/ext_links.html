@@ -1,0 +1,51 @@
+{% extends 'base.html' %}
+{% from 'base.html' import render_navbar with context %}
+{% block title %}קישורים חיצוניים - שיעורי מתמטיקה{% endblock %}
+{% block content %}
+{{ render_navbar(classes, root_path=root_path) }}
+<main class="site-main">
+  <div class="welcome-block">
+    <h1 class="welcome-title">קישורים חיצוניים</h1>
+    <p class="welcome-desc">כל הקבצים והדפים תחת ext_links</p>
+  </div>
+
+  {% macro render_tree(items) %}
+    <ul class="lesson-list">
+      {% for item in items %}
+        {% if item.type == 'file' %}
+          <li><a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.name }}</a></li>
+        {% elif item.type == 'folder' %}
+          <li class="lesson-folder">
+            <div class="folder-row" tabindex="0">
+              <span class="folder-icon" data-state="closed">
+                <svg class="svg-icon svg-icon-folder icon-folder-closed"><use href="#icon-folder-closed"></use></svg>
+                <svg class="svg-icon svg-icon-folder icon-folder-open" style="display:none;"><use href="#icon-folder-open"></use></svg>
+              </span>
+              <strong class="folder-name">{{ item.name }}</strong>
+            </div>
+            <ul class="folder-content" style="display: none;">
+              {{ render_tree(item.content) }}
+            </ul>
+          </li>
+        {% endif %}
+      {% endfor %}
+    </ul>
+  {% endmacro %}
+
+  <div class="topics-list">
+    {% if root_files %}
+    <section class="topic-section">
+      <h2>כללי</h2>
+      {{ render_tree(root_files) }}
+    </section>
+    {% endif %}
+
+    {% for folder in folders %}
+    <section class="topic-section" id="{{ folder.name }}">
+      <h2>{{ folder.name }}</h2>
+      {{ render_tree(folder.content) }}
+    </section>
+    {% endfor %}
+  </div>
+</main>
+{% endblock %}

@@ -5,7 +5,7 @@
   <title>{% block title %}שיעורי מתמטיקה{% endblock %}</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
-  <link rel="stylesheet" href="static/main.css">
+  <link rel="stylesheet" href="{{ root_path|default('') }}static/main.css">
   {% block head %}{% endblock %}
 </head>
 <body>
@@ -32,7 +32,7 @@
     </symbol>
   </svg>
 
-  {% macro render_navbar(classes, current_class_id=None) %}
+  {% macro render_navbar(classes, current_class_id=None, root_path='') %}
 <header class="site-header">
   <div class="site-header-inner">
     <div class="site-header-left">
@@ -41,7 +41,7 @@
       </span>
     </div>
     <div class="site-header-right">
-      <button class="nav-btn {% if not current_class_id %}active{% endif %}" onclick="window.location='index.html'">
+      <button class="nav-btn {% if not current_class_id %}active{% endif %}" onclick="window.location='{{ root_path }}index.html'">
         <span class="icon-home"></span>
       </button>
       <div class="dropdown">
@@ -63,7 +63,7 @@
             {% if cat_classes %}
               <span class="dropdown-group-title">{{ cat.title }}:</span>
               {% for c in cat_classes %}
-                <a href="class-{{ c.url_name }}.html" {% if current_class_id == c.id %}class="active"{% endif %}>{{ c.name }}</a>
+                <a href="{{ root_path }}class-{{ c.url_name }}.html" {% if current_class_id == c.id %}class="active"{% endif %}>{{ c.name }}</a>
               {% endfor %}
             {% endif %}
           {% endfor %}
@@ -74,6 +74,6 @@
 </header>
 {% endmacro %}
   {% block content %}{% endblock %}
-  <script src="static/main.js"></script>
+  <script src="{{ root_path|default('') }}static/main.js"></script>
 </body>
 </html>

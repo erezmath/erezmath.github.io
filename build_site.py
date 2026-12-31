@@ -240,6 +240,49 @@ def copy_ext_links():
         print('Warning: ext_links/ directory does not exist. No ext_links copied.')
     log_event('Copied ext_links')
 
+def _scan_ext_links_dir(current_dir, base_dir):
+    """Recursively scan ext_links directory and return sorted folders and files."""
+    items = []
+    for entry in sorted(os.listdir(current_dir)):
+        if entry.startswith('.') or entry.lower() == 'index.html':
+            continue
+        full_path = os.path.join(current_dir, entry)
+        rel_path = os.path.relpath(full_path, base_dir).replace(os.sep, '/')
+        if os.path.isdir(full_path):
+            children = _scan_ext_links_dir(full_path, base_dir)
+            if children:
+                items.append({'type': 'folder', 'name': entry, 'content': children})
+        else:
+            display_name = entry[:-5] if entry.lower().endswith('.html') else entry
+            url_path = rel_path[:-5] if rel_path.lower().endswith('.html') else rel_path
+            items.append({'type': 'file', 'name': display_name, 'url': f'{BASE_URL}/ext_links/{url_path}'})
+    return items
+
+def render_ext_links_index(classes):
+    """Render docs/ext_links/index.html listing all folders and files in ext_links/."""
+    ext_links_src = 'ext_links'
+    ext_links_dist = os.path.join(DIST_DIR, 'ext_links')
+    if not os.path.exists(ext_links_src):
+        return
+
+    os.makedirs(ext_links_dist, exist_ok=True)
+    all_items = _scan_ext_links_dir(ext_links_src, ext_links_src)
+    folders = [i for i in all_items if i['type'] == 'folder']
+    root_files = [i for i in all_items if i['type'] == 'file']
+
+    template = env.get_template('ext_links.html')
+    html = template.render(
+        classes=classes,
+        categories=SITE_CATEGORIES,
+        folders=folders,
+        root_files=root_files,
+        root_path='../'
+    )
+    html = minify_html(html)
+    with open(os.path.join(ext_links_dist, 'index.html'), 'w', encoding='utf-8') as f:
+        f.write(html)
+    log_event('Rendered ext_links/index.html')
+
 
 def main():
     """Main build process: cleans output, loads data, renders pages, generates calendars, copies assets."""
@@ -257,6 +300,7 @@ def main():
     copy_static()
     copy_images()
     copy_ext_links()
+    render_ext_links_index(classes)
     log_event('Site built successfully!')
     print('site built successfully!')
 
