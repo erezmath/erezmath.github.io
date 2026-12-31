@@ -39,6 +39,7 @@ let assignmentsClicks = 0;
 // Hover Preview configuration
 const ENABLE_DRIVE_HOVER_PREVIEWS = true;
 const ENABLE_YOUTUBE_HOVER_PREVIEWS = true;
+const ENABLE_EXT_LINKS_HOVER_PREVIEWS = true;
 const HOVER_PREVIEW_DELAY_MS = 300;
 
 const SHARE_ICONS = {
@@ -856,7 +857,7 @@ document.addEventListener('DOMContentLoaded', function() {
   setupShareFooter();
   setupAssignments();
   
-  if (ENABLE_DRIVE_HOVER_PREVIEWS || ENABLE_YOUTUBE_HOVER_PREVIEWS) {
+  if (ENABLE_DRIVE_HOVER_PREVIEWS || ENABLE_YOUTUBE_HOVER_PREVIEWS || ENABLE_EXT_LINKS_HOVER_PREVIEWS) {
     setupHoverPreviews();
   }
   
@@ -921,6 +922,20 @@ function setupHoverPreviews() {
       }
     }
 
+    if (!targetId && ENABLE_EXT_LINKS_HOVER_PREVIEWS) {
+      // Matches HTML pages under /ext_links/... (excluding the /ext_links/ index and non-HTML files)
+      const extMatch = url.match(/\/ext_links\/(.+)/);
+      if (extMatch) {
+        const subPath = extMatch[1].replace(/[?#].*$/, '');
+        const isIndex = !subPath || subPath.endsWith('/') || subPath.toLowerCase() === 'index.html';
+        const hasOtherExt = /\.[a-z0-9]+$/i.test(subPath) && !subPath.toLowerCase().endsWith('.html');
+        if (!isIndex && !hasOtherExt) {
+          targetId = url;
+          previewType = 'ext_link';
+        }
+      }
+    }
+
     if (!targetId) return;
 
     let lastEvent = e;
@@ -969,6 +984,28 @@ function setupHoverPreviews() {
     hoverTimeout = setTimeout(() => {
       if (activePreview !== targetId) {
         activePreview = targetId;
+        
+        if (previewType === 'ext_link') {
+          const wrapper = document.createElement('div');
+          wrapper.className = 'hover-preview-iframe-wrapper';
+          
+          const iframe = document.createElement('iframe');
+          iframe.title = 'Preview';
+          iframe.sandbox = 'allow-scripts allow-same-origin';
+          
+          iframe.onload = () => {
+            if (activePreview === targetId) {
+              positionPreview(lastEvent);
+              previewContainer.classList.add('visible');
+            }
+          };
+          
+          iframe.src = targetId;
+          wrapper.appendChild(iframe);
+          previewContainer.innerHTML = '';
+          previewContainer.appendChild(wrapper);
+          return;
+        }
         
         const img = document.createElement('img');
         img.alt = 'Preview';

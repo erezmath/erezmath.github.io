@@ -1135,6 +1135,28 @@
   object-fit: contain;
 }
 
+.hover-preview-iframe-wrapper {
+  width: 540px;
+  height: 360px;
+  max-width: calc(90vw - 12px);
+  max-height: calc(90vh - 12px);
+  overflow: hidden;
+  border-radius: calc(var(--border-radius-sm) - 4px);
+  background: var(--color-bg);
+  position: relative;
+  direction: ltr;
+}
+
+.hover-preview-iframe-wrapper iframe {
+  width: 1200px;
+  height: 800px;
+  border: none;
+  transform: scale(0.45);
+  transform-origin: top left;
+  pointer-events: none;
+  display: block;
+}
+
 /* ============================================================================
    14. "SUBMIT SOON" CARDS (0-הגשה-בקרוב) - clicking scrolls to the real lesson
    ============================================================================ */
